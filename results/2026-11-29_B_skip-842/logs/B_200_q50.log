@@ -1,0 +1,176 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_200', save_file='Qwen-7B-q50', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+</memory>
+
+<section>
+ an American writer, known for his historical non-fiction publications. Stratton lives in suburban Austin, Texas. 
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+- Charles Craft was one of the main editors on "Meet Corliss Archer", a television series.
+- Janet Waldo, an American radio and voice actress, voiced Josie in "Josie and the Pussycats" and on radio as the title character in "Meet Corliss Archer".
+
+The updated memory now includes information that connects Shannon Elizabeth Fadal to the TV series "Meet Corliss Archer" and that Janet Waldo was the voice actress for the character Corliss Archer in the radio series. This information might be useful in determining the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell", if such information is not already available. However, the memory does not explicitly state the government position held by Janet Waldo.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+- Charles Craft was one of the main editors on "Meet Corliss Archer", a television series.
+- Janet Waldo, an American radio and voice a
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+  1%|          | 1/128 [08:25<17:49:53, 505.46s/it]  2%|▏         | 2/128 [08:25<7:17:43, 208.44s/it]   2%|▏         | 3/128 [08:28<3:58:08, 114.31s/it]  3%|▎         | 4/128 [08:31<2:25:38, 70.48s/it]   4%|▍         | 5/128 [08:32<1:33:14, 45.49s/it]  5%|▌         | 7/128 [08:32<45:17, 22.45s/it]    7%|▋         | 9/128 [08:33<25:54, 13.06s/it]  8%|▊         | 10/128 [08:33<19:50, 10.09s/it]  9%|▊         | 11/128 [08:33<14:54,  7.64s/it]  9%|▉         | 12/128 [08:33<11:00,  5.70s/it] 10%|█         | 13/128 [08:33<08:02,  4.19s/it] 11%|█         | 14/128 [08:34<06:03,  3.19s/it] 12%|█▏        | 15/128 [08:35<04:40,  2.48s/it] 16%|█▋        | 21/128 [08:35<01:19,  1.35it/s] 20%|█▉        | 25/128 [08:35<00:47,  2.16it/s] 23%|██▎       | 30/128 [08:35<00:27,  3.56it/s] 27%|██▋       | 34/128 [08:35<00:18,  5.03it/s] 30%|██▉       | 38/128 [08:36<00:13,  6.61it/s] 34%|███▎      | 43/128 [08:36<00:08,  9.61it/s] 37%|███▋      | 47/128 [08:36<00:07, 11.57it/s] 44%|████▍     | 56/128 [08:36<00:04, 16.96it/s] 47%|████▋     | 60/128 [08:36<00:03, 18.71it/s] 49%|████▉     | 63/128 [08:36<00:03, 19.07it/s] 52%|█████▏    | 66/128 [08:37<00:03, 17.25it/s] 54%|█████▍    | 69/128 [08:37<00:03, 18.73it/s] 59%|█████▊    | 75/128 [08:37<00:02, 23.28it/s] 61%|██████    | 78/128 [08:37<00:02, 22.99it/s] 64%|██████▍   | 82/128 [08:37<00:01, 23.30it/s] 69%|██████▉   | 88/128 [08:37<00:01, 28.91it/s] 73%|███████▎  | 93/128 [08:37<00:01, 33.30it/s] 76%|███████▌  | 97/128 [08:38<00:01, 29.30it/s] 79%|███████▉  | 101/128 [08:38<00:01, 24.98it/s] 83%|████████▎ | 106/128 [08:38<00:00, 25.87it/s] 85%|████████▌ | 109/128 [08:39<00:01, 14.62it/s] 88%|████████▊ | 112/128 [08:39<00:01, 10.03it/s] 89%|████████▉ | 114/128 [08:39<00:01, 10.04it/s] 91%|█████████ | 116/128 [08:40<00:01,  8.29it/s] 92%|█████████▏| 118/128 [08:41<00:02,  3.96it/s] 93%|█████████▎| 119/128 [08:42<00:02,  3.46it/s] 94%|█████████▍| 120/128 [08:44<00:04,  1.60it/s] 95%|█████████▌| 122/128 [08:44<00:02,  2.20it/s] 96%|█████████▌| 123/128 [08:45<00:02,  1.99it/s] 97%|█████████▋| 124/128 [08:45<00:01,  2.18it/s] 98%|█████████▊| 125/128 [08:45<00:01,  2.61it/s] 98%|█████████▊| 126/128 [08:46<00:00,  2.86it/s] 99%|█████████▉| 127/128 [08:46<00:00,  2.89it/s]100%|██████████| 128/128 [08:49<00:00,  1.16s/it]100%|██████████| 128/128 [08:49<00:00,  4.14s/it]
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- "Kiss and Tell" is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer.
+- There is no information in the provided section about any government position held by Shannon Elizabeth Fadal or anyone else associated with the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+- Charles Craft was one of the main editors on "Meet Corliss Archer", a television series.
+- Janet Waldo, an American radio and voice actress, voiced Josie in "Josie and the Pussycats" and on radio as the title character in "Meet Corliss Archer".
+- A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. It is a sequel to the 1945 film "Kiss and Tell".
+
+The provided section does not contain any new information about the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell". The memory still holds the same conclusion that Shannon Elizabeth Fadal, who played Corliss Archer, did not hold any government positions.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, portrayed Corliss Archer in the film "Kiss and Tell".
+- "Kiss and Tell" is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer.
+- There is no information in the provided section about any government position held by Shannon Elizabeth Fadal or anyone else associated with the film "Kiss and Tell".
+- The position of Lord High Treasurer was an English government position and has been a British government position since the Acts of Union of 1707.
+- Shannon Elizabeth Fadal held no government positions; she was an actress.
+- Charles Craft was one of the main editors on "Meet Corliss Archer", a television series.
+- Janet Waldo, an American radio and voice actress, voiced Josie in "Josie and the Pussycats" and on radio as the title character in "Meet Corliss Archer".
+- A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. It is a sequel to the 1945 film "Kiss and Tell".
+
+The provided section does not contain any new information about the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell". The memory still holds the same conclusion that Shannon Elizabeth Fadal, who played Corliss Archer, did not hold any government positions.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that there is no government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell".
+Time taken: 529.7051417827606 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4604.07it/s]
+Time taken: 0.0009832382202148438 seconds
+========================================New Item Start========================================
+Therefore, the answer is that there is no government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell".
+--------------------------------------------------------------------------------
+that there is no government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell"
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 47.23
+em: 32.81
+sub_em: 45.31
+Total: 128
+
+real	8m55.011s
+user	0m34.128s
+sys	0m3.656s

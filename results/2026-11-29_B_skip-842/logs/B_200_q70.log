@@ -1,0 +1,117 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_200', save_file='Qwen-7B-q70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]  1%|          | 1/128 [05:30<11:39:03, 330.27s/it]  2%|▏         | 3/128 [05:30<2:58:30, 85.68s/it]    4%|▍         | 5/128 [05:31<1:25:46, 41.84s/it]  5%|▍         | 6/128 [05:31<1:02:31, 30.75s/it]  5%|▌         | 7/128 [05:31<44:55, 22.27s/it]    6%|▋         | 8/128 [05:32<31:58, 15.99s/it]  9%|▉         | 12/128 [05:32<11:49,  6.11s/it] 12%|█▎        | 16/128 [05:32<06:04,  3.26s/it] 16%|█▌        | 20/128 [05:32<03:32,  1.97s/it] 19%|█▉        | 24/128 [05:32<02:11,  1.26s/it] 23%|██▎       | 30/128 [05:32<01:10,  1.38it/s] 29%|██▉       | 37/128 [05:33<00:39,  2.32it/s] 31%|███▏      | 40/128 [05:33<00:31,  2.83it/s] 34%|███▎      | 43/128 [05:33<00:23,  3.55it/s] 36%|███▌      | 46/128 [05:33<00:18,  4.42it/s] 41%|████      | 52/128 [05:33<00:11,  6.81it/s] 45%|████▍     | 57/128 [05:33<00:07,  9.20it/s] 48%|████▊     | 61/128 [05:34<00:06, 10.29it/s] 50%|█████     | 64/128 [05:34<00:05, 11.90it/s] 55%|█████▌    | 71/128 [05:34<00:03, 16.43it/s] 60%|██████    | 77/128 [05:34<00:02, 18.06it/s] 65%|██████▍   | 83/128 [05:34<00:02, 20.76it/s] 67%|██████▋   | 86/128 [05:34<00:01, 21.67it/s] 71%|███████   | 91/128 [05:35<00:01, 23.73it/s] 75%|███████▌  | 96/128 [05:35<00:01, 28.21it/s] 78%|███████▊  | 100/128 [05:35<00:00, 28.96it/s] 83%|████████▎ | 106/128 [05:35<00:00, 25.44it/s] 85%|████████▌ | 109/128 [05:35<00:00, 22.91it/s] 88%|████████▊ | 112/128 [05:36<00:00, 19.90it/s] 90%|████████▉ | 115/128 [05:36<00:00, 13.01it/s] 91%|█████████▏| 117/128 [05:36<00:01, 10.95it/s] 93%|█████████▎| 119/128 [05:37<00:01,  8.70it/s] 95%|█████████▍| 121/128 [05:38<00:01,  5.11it/s] 95%|█████████▌| 122/128 [05:39<00:02,  2.97it/s] 96%|█████████▌| 123/128 [05:39<00:01,  3.31it/s] 97%|█████████▋| 124/128 [05:40<00:01,  2.49it/s] 98%|█████████▊| 125/128 [05:41<00:01,  1.60it/s] 98%|█████████▊| 126/128 [05:42<00:01,  1.43it/s] 99%|█████████▉| 127/128 [05:43<00:00,  1.26it/s]100%|██████████| 128/128 [05:44<00:00,  1.30it/s]100%|██████████| 128/128 [05:44<00:00,  2.69s/it]
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ an American writer, known for his historical non-fiction publications. Stratton lives in suburban Austin, Texas. (Note: This is "not" the actor W. K. Stratton from the television show Baa Baa Black Sheep.)
+
+Document 74:
+The Farewell Party
+The Farewell Party (Hebrew: מיתה טובה‎ ‎ Mita Tova) is a 2014 Israeli drama film about the use of a euthanasia device, directed by Tal Granit and Sharon Maymon. It was nominated for the Ophir Award for Best Film. The fil
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the television series "Meet Corliss Archer" was Janet Waldo. Janet Waldo was also known for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats". "Meet Corliss Archer" was an American television sitcom that aired from 1951 to 1954. Additionally, the position of Secretary of State for Constitutional Affairs was a British Government position created in 2003, but this information does not pertain to the question at hand.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the television series "Meet Corliss Archer" was Janet Waldo. Janet Waldo was also known for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats". "Meet Corliss Archer" was an American television sitcom that aired from 1951 to 1954. Additionally, the position of Secretary of State for Constitutional Affairs was a British Government position created in 2003, but this information does not pertain 
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the 1945 film "Kiss and Tell" was Shirley Temple. The film "Kiss and Tell" is a comedy starring then 17-year-old Shirley Temple. There is no mention of any government position held by Shirley Temple in the provided section. Therefore, we can conclude that the information about the government position held by the actress who portrayed Corliss Archer is not present in the given section. We will keep the existing information in the memory and add this new fact:
+
+- Shirley Temple portrayed Corliss Archer in the 1945 film "Kiss and Tell".
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the 1945 film "Kiss and Tell" was Shirley Temple. The film "Kiss and Tell" is a comedy starring then 17-year-old Shirley Temple. There is no mention of any government position held by Shirley Temple in the provided section. Therefore, we can conclude that the information about the government position held by the actress who portrayed Corliss Archer is not present in the given section. We will keep the existing information in the memory and add this new fact:
+
+- Shirley Temple portrayed Corliss Archer in the 1945 film "Kiss and Tell".
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that the information about the government position held by Shirley Temple, who portrayed Corliss Archer in the 1945 film "Kiss and Tell", is not available.
+Time taken: 344.46180033683777 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4120.14it/s]
+Time taken: 0.0011622905731201172 seconds
+========================================New Item Start========================================
+Therefore, the answer is that the information about the government position held by Shirley Temple, who portrayed Corliss Archer in the 1945 film "Kiss and Tell", is not available.
+--------------------------------------------------------------------------------
+that the information about the government position held by Shirley Temple, who portrayed Corliss Archer in the 1945 film "Kiss and Tell", is not available
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 46.38
+em: 31.25
+sub_em: 46.09
+Total: 128
+
+real	5m49.742s
+user	0m34.873s
+sys	0m3.475s

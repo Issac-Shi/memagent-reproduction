@@ -1,0 +1,216 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_400', save_file='Qwen-7B-q70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "Shadows of Knight" did not chart and was the last album featuring new material by the group until "A Knight to Remember", a single taken from the effort, "Shake", became a moderate national success in the United States.
+
+Document 36:
+Deep in the Valley
+Deep in the Valley (also known as "American Hot Babes" in the UK) is a 2009 romantic comedy written and directed by Christia
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The film "A Kiss for Corliss," a 1949 American comedy film, is a sequel to the 1945 film "Kiss and Tell."
+- Shirley Temple starred in "A Kiss for Corliss" in her final starring role and final film appearance.
+- The woman who portrayed Corliss Archer in "Kiss and Tell" was likely Shirley Temple, given her role in the sequel.
+- Based on this information, the woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple, and her later career involved a role in the film "A Kiss for Corliss." There is no mention of her holding any government positions, so no new government-related information is added to the memory.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The film "A Kiss for Corliss," a 1949 American comedy film, is a sequel to the 1945 film "Kiss and Tell."
+- Shirley Temple starred in "A Kiss for Corliss" in her final starring role and final film appearance.
+- The woman who portrayed Corliss Archer in "Kiss and Tell" was likely Shirley Temple, given her role in the sequel.
+- Based on this information, the woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple, and her later career involved a role in 
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- The updated information indicates that Janet Waldo was a voice actress, but there is no mention of her having held a government position.
+- Therefore, no new government-related information is added to the memory. Shirley Temple held no government position as per the provided information.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- The updated information indicates that Janet Waldo was a voice actress, but there is no mention of her having held a government position.
+- Therefore, no new government-related information is added to the memory. Shirley Temple held no government position as per the provided information.
+</m
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- Shirley Temple held no government position as per the provided information.
+
+New information:
+- The film "Kiss and Tell" was released in 1945.
+- Shirley Temple starred in the film as the character Corliss Archer.
+- No additional information regarding a government position held by Shirley Temple was provided in the given section.
+user:
+  1%|          | 1/128 [09:39<20:26:30, 579.45s/it]  2%|▏         | 2/128 [09:49<8:33:00, 244.29s/it]   2%|▏         | 3/128 [09:52<4:40:04, 134.43s/it]  3%|▎         | 4/128 [10:01<2:54:55, 84.64s/it]   4%|▍         | 5/128 [10:01<1:51:01, 54.16s/it]  5%|▍         | 6/128 [10:08<1:17:24, 38.07s/it]  5%|▌         | 7/128 [10:16<56:59, 28.26s/it]    6%|▋         | 8/128 [10:21<42:06, 21.06s/it]  7%|▋         | 9/128 [10:22<29:03, 14.65s/it]  8%|▊         | 10/128 [10:24<21:03, 10.71s/it]  9%|▊         | 11/128 [10:24<14:36,  7.49s/it]  9%|▉         | 12/128 [10:32<14:37,  7.57s/it] 10%|█         | 13/128 [10:38<13:59,  7.30s/it] 11%|█         | 14/128 [10:42<11:58,  6.30s/it] 12%|█▏        | 15/128 [10:44<08:58,  4.76s/it] 12%|█▎        | 16/128 [11:16<24:39, 13.21s/it] 13%|█▎        | 17/128 [11:25<22:01, 11.91s/it] 14%|█▍        | 18/128 [11:31<18:17,  9.98s/it] 15%|█▍        | 19/128 [11:34<14:16,  7.86s/it] 16%|█▌        | 20/128 [11:36<11:11,  6.22s/it] 16%|█▋        | 21/128 [11:51<15:47,  8.86s/it] 17%|█▋        | 22/128 [11:52<11:12,  6.35s/it] 18%|█▊        | 23/128 [11:59<11:55,  6.81s/it] 19%|█▉        | 24/128 [12:02<09:43,  5.61s/it] 20%|█▉        | 25/128 [12:04<07:24,  4.31s/it] 20%|██        | 26/128 [12:07<06:45,  3.98s/it] 21%|██        | 27/128 [12:11<06:42,  3.99s/it] 22%|██▏       | 28/128 [12:11<04:57,  2.97s/it] 23%|██▎       | 29/128 [12:11<03:29,  2.11s/it] 23%|██▎       | 30/128 [12:12<02:27,  1.51s/it] 24%|██▍       | 31/128 [12:12<01:50,  1.14s/it] 25%|██▌       | 32/128 [12:12<01:22,  1.17it/s] 26%|██▌       | 33/128 [12:14<01:43,  1.09s/it] 27%|██▋       | 35/128 [12:17<02:03,  1.32s/it] 29%|██▉       | 37/128 [12:17<01:14,  1.22it/s] 30%|██▉       | 38/128 [12:17<00:59,  1.51it/s] 30%|███       | 39/128 [12:17<00:46,  1.90it/s] 33%|███▎      | 42/128 [12:18<00:29,  2.95it/s] 34%|███▎      | 43/128 [12:18<00:24,  3.42it/s] 36%|███▌      | 46/128 [12:18<00:16,  4.87it/s] 37%|███▋      | 47/128 [12:18<00:19,  4.12it/s] 39%|███▉      | 50/128 [12:19<00:12,  6.50it/s] 41%|████      | 52/128 [12:19<00:17,  4.41it/s] 41%|████▏     | 53/128 [12:20<00:16,  4.57it/s] 43%|████▎     | 55/128 [12:20<00:12,  6.01it/s] 45%|████▍     | 57/128 [12:20<00:09,  7.61it/s] 46%|████▌     | 59/128 [12:20<00:07,  8.73it/s] 52%|█████▏    | 66/128 [12:20<00:03, 15.95it/s] 55%|█████▌    | 71/128 [12:21<00:04, 11.56it/s] 57%|█████▋    | 73/128 [12:21<00:05, 10.36it/s] 59%|█████▊    | 75/128 [12:21<00:05, 10.39it/s] 68%|██████▊   | 87/128 [12:21<00:01, 22.50it/s] 71%|███████   | 91/128 [12:22<00:01, 25.00it/s] 76%|███████▌  | 97/128 [12:22<00:01, 30.92it/s] 80%|███████▉  | 102/128 [12:22<00:00, 28.79it/s] 83%|████████▎ | 106/128 [12:22<00:00, 29.75it/s] 87%|████████▋ | 111/128 [12:22<00:00, 25.01it/s] 89%|████████▉ | 114/128 [12:23<00:00, 16.44it/s] 91%|█████████▏| 117/128 [12:23<00:00, 12.01it/s] 93%|█████████▎| 119/128 [12:24<00:00,  9.43it/s] 95%|█████████▌| 122/128 [12:24<00:00,  8.80it/s] 97%|█████████▋| 124/128 [12:25<00:00,  6.32it/s] 98%|█████████▊| 125/128 [12:26<00:00,  3.12it/s] 98%|█████████▊| 126/128 [12:27<00:00,  2.32it/s] 99%|█████████▉| 127/128 [12:28<00:00,  1.75it/s]100%|██████████| 128/128 [12:30<00:00,  1.35it/s]100%|██████████| 128/128 [12:30<00:00,  5.86s/it]
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- Shirley Temple held no government position as per the provided information.
+
+New information:
+- The film "Kiss and Tell" was released in 1945.
+- Shirley Temple starred in the film as the character Corliss Archer.
+- No additional information regarding a government position held by Shirley Tem
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- Shirley Temple held no government position as per the provided information.
+- Additional context: There was a television sitcom titled "Meet Corliss Archer" that aired in the 1950s, but it is unrelated to the 1945 film "Kiss and Tell."
+
+The updated information still does not provide any new details about Shirley Temple holding a government position. Therefore, the memory remains unchanged regarding Shirley Temple's lack of government position.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The film "Kiss and Tell" is a 1945 American comedy film starring Shirley Temple as Corliss Archer.
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Shirley Temple.
+- Shirley Temple held no government position as per the provided information.
+- Additional context: There was a television sitcom titled "Meet Corliss Archer" that aired in the 1950s, but it is unrelated to the 1945 film "Kiss and Tell."
+
+The updated information still does not provide any new details about Shirley Temple holding a government position. Therefore, the memory remains unchanged regarding Shirley Temple's lack of government position.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position.
+Time taken: 750.1277234554291 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4048.56it/s]
+Time taken: 0.0011973381042480469 seconds
+========================================New Item Start========================================
+Therefore, the answer is that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position.
+--------------------------------------------------------------------------------
+that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 39.21
+em: 25.0
+sub_em: 41.41
+Total: 128
+
+real	12m35.586s
+user	1m0.530s
+sys	0m4.685s

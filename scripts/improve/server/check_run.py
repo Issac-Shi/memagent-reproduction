@@ -12,7 +12,7 @@ Checks for every result file:
 Prints a table: accuracy (sub_em, strict, no answer), chunks, chunks read, share skipped, calls, tokens per question
 and wall-clock time. Exit code 1 if any check fails.
 
-Usage: python check_run.py <run dir> [--expect 128] [--eval_dir <memory_eval>] [--imp_dir <improvements>]
+Usage: python check_run.py <run dir> [--expect 128] [--expect_files N] [--eval_dir <memory_eval>] [--imp_dir <improvements>]
 """
 import argparse
 import glob
@@ -43,6 +43,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("run_dir")
     ap.add_argument("--expect", type=int, default=128)
+    ap.add_argument("--expect_files", type=int, default=None, help="number of result files the run should have")
     ap.add_argument("--eval_dir", default="/root/autodl-tmp/MemAgent/taskutils/memory_eval")
     ap.add_argument("--imp_dir", default="/root/autodl-tmp/improvements")
     a = ap.parse_args()
@@ -102,6 +103,8 @@ def main():
             wall_s=round(wall.get((name, L), 0.0)),
         ))
 
+    if a.expect_files is not None and len(rows) != a.expect_files:
+        errors.append(f"{len(rows)} result files, expected {a.expect_files}")
     cols = ["name", "L", "n", "sub_em", "strict", "no_answer", "chunks", "read", "skipped", "calls",
             "prompt_tok", "completion_tok", "wall_s"]
     print("  ".join(cols))

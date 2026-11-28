@@ -225,7 +225,9 @@ for g in $RUN_GROUPS; do
   stop_server
 done
 
-python "$HERE/check_run.py" "$OUT" --expect "$N_EXPECT" --eval_dir "$EVAL_DIR" --imp_dir "$IMP" > "$OUT/summary.txt" 2>&1
+n_files=$(( $(echo $RUN_GROUPS | wc -w) * $(echo $LENS | wc -w) * $(echo $CONFIGS | wc -w) ))
+python "$HERE/check_run.py" "$OUT" --expect "$N_EXPECT" --expect_files "$n_files" --eval_dir "$EVAL_DIR" \
+  --imp_dir "$IMP" > "$OUT/summary.txt" 2>&1
 status=$?
 cat "$OUT/summary.txt" >> "$LOG/run.log"
 if [ "$MODE" = smoke ]; then

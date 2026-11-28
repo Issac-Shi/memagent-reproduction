@@ -91,6 +91,7 @@ def cfg_key(cfg):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("run_dir")
     ap.add_argument("eval_dir")

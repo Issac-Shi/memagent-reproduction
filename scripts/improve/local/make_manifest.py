@@ -230,13 +230,13 @@ def main():
     if a.kind == "skip":
         copy(os.path.join(a.src, "summary.txt"), os.path.join(a.dst, "summary.txt"))
     else:
-        with open(os.path.join(a.dst, "summary.txt"), "w", encoding="utf-8") as f:
+        with open(os.path.join(a.dst, "summary.txt"), "w", encoding="utf-8", newline="\n") as f:
             f.write("name  L  n  sub_em  strict  no_answer\n")
             for rel, prefix, cfg, L, name in files:
                 r = results[rel]
                 f.write(f"{name}  {L}  {r['n']}  {r['sub_em']}  {r['strict']}  {r['no_answer']}\n")
     m["notes"] = a.note
-    with open(os.path.join(a.dst, "manifest.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(a.dst, "manifest.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(m, f, indent=2, ensure_ascii=False)
         f.write("\n")
     print(f"{a.dst}: {len(results)} result files, {len(logs)} logs, {hours:.2f} GPU-hours")

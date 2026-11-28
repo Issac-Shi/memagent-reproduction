@@ -1,0 +1,187 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400', save_file='MemoryAgent-7B-qm70', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "Shadows of Knight" did not chart and was the last album featuring new material by the group until "A Knight to Remember", a single taken from the effort, "Shake", became a moderate national success in the United States.
+
+Document 36:
+Deep in the Valley
+Deep in the Valley (also known as "American Hot Babes" in the UK) is a 2009 romantic comedy written and directed by Christia
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple starred in "A Kiss for Corliss," which is a sequel to "Kiss and Tell." However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Rick Nolan, who is a U.S. Representative, but there is no mention of Shirley Temple's government position. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is not mentioned in this section.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple starred in "A Kiss for Corliss," which is a sequel to "Kiss and Tell." However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Rick Nolan, who is a U.S. Representative, but there is no mention of Shirley Temple's government position. Therefore, the gov
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Rick Nolan, who is a U.S. Representative, but there is no mention of Shirley Temple's government position. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is not mentioned in this section.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the ti
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+  1%|          | 1/128 [14:01<29:41:30, 841.66s/it]  2%|▏         | 2/128 [14:01<12:07:54, 346.63s/it]  2%|▏         | 3/128 [14:02<6:32:40, 188.48s/it]   4%|▍         | 5/128 [14:02<2:47:46, 81.84s/it]   5%|▍         | 6/128 [14:04<1:59:43, 58.88s/it]  5%|▌         | 7/128 [14:04<1:24:11, 41.75s/it]  6%|▋         | 8/128 [14:54<1:28:07, 44.06s/it]  7%|▋         | 9/128 [14:54<1:01:38, 31.08s/it]  8%|▊         | 10/128 [14:55<43:54, 22.33s/it]   9%|▊         | 11/128 [15:30<50:30, 25.90s/it] 10%|█         | 13/128 [15:47<34:23, 17.94s/it] 11%|█         | 14/128 [16:01<32:17, 16.99s/it] 12%|█▏        | 15/128 [16:12<29:18, 15.56s/it] 12%|█▎        | 16/128 [16:23<26:34, 14.24s/it] 13%|█▎        | 17/128 [16:28<21:24, 11.57s/it] 14%|█▍        | 18/128 [16:56<29:58, 16.35s/it] 15%|█▍        | 19/128 [16:59<22:49, 12.56s/it] 16%|█▌        | 20/128 [17:15<24:00, 13.34s/it] 16%|█▋        | 21/128 [17:27<23:23, 13.12s/it] 17%|█▋        | 22/128 [17:29<17:21,  9.83s/it] 18%|█▊        | 23/128 [17:30<12:29,  7.14s/it] 19%|█▉        | 24/128 [17:37<12:09,  7.01s/it] 20%|█▉        | 25/128 [17:47<13:40,  7.96s/it] 20%|██        | 26/128 [17:56<14:06,  8.30s/it] 21%|██        | 27/128 [18:00<11:48,  7.02s/it] 22%|██▏       | 28/128 [18:25<20:25, 12.25s/it] 23%|██▎       | 29/128 [18:26<14:57,  9.06s/it] 25%|██▌       | 32/128 [18:33<08:19,  5.20s/it] 27%|██▋       | 34/128 [18:34<05:31,  3.53s/it] 27%|██▋       | 35/128 [18:34<04:28,  2.88s/it] 28%|██▊       | 36/128 [18:34<03:36,  2.36s/it] 29%|██▉       | 37/128 [18:36<03:08,  2.07s/it] 34%|███▍      | 44/128 [18:36<00:52,  1.59it/s] 38%|███▊      | 49/128 [18:36<00:30,  2.56it/s] 41%|████      | 52/128 [18:36<00:23,  3.28it/s] 42%|████▏     | 54/128 [18:36<00:18,  3.93it/s] 44%|████▍     | 56/128 [18:37<00:15,  4.64it/s] 45%|████▌     | 58/128 [18:37<00:12,  5.51it/s] 47%|████▋     | 60/128 [18:37<00:10,  6.32it/s] 49%|████▉     | 63/128 [18:37<00:08,  8.09it/s] 52%|█████▏    | 66/128 [18:37<00:06,  9.17it/s] 53%|█████▎    | 68/128 [18:37<00:06,  9.55it/s] 55%|█████▍    | 70/128 [18:38<00:06,  8.63it/s] 59%|█████▊    | 75/128 [18:38<00:04, 11.46it/s] 61%|██████    | 78/128 [18:38<00:04, 11.81it/s] 62%|██████▎   | 80/128 [18:38<00:04, 11.11it/s] 64%|██████▍   | 82/128 [18:39<00:06,  6.70it/s] 66%|██████▌   | 84/128 [18:39<00:05,  7.89it/s] 67%|██████▋   | 86/128 [18:39<00:04,  8.53it/s] 70%|██████▉   | 89/128 [18:40<00:04,  9.21it/s] 76%|███████▌  | 97/128 [18:40<00:02, 14.50it/s] 77%|███████▋  | 99/128 [18:40<00:01, 14.57it/s] 80%|████████  | 103/128 [18:40<00:01, 14.98it/s] 84%|████████▎ | 107/128 [18:41<00:01, 18.33it/s] 86%|████████▌ | 110/128 [18:41<00:01, 17.34it/s] 89%|████████▉ | 114/128 [18:41<00:00, 21.13it/s] 91%|█████████▏| 117/128 [18:41<00:00, 18.70it/s] 94%|█████████▍| 120/128 [18:41<00:00, 15.60it/s] 95%|█████████▌| 122/128 [18:42<00:00, 12.50it/s] 97%|█████████▋| 124/128 [18:46<00:02,  1.92it/s] 98%|█████████▊| 126/128 [18:49<00:01,  1.26it/s]100%|██████████| 128/128 [18:51<00:00,  1.15it/s]100%|██████████| 128/128 [18:51<00:00,  8.84s/it]
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Roslyn Dundas, who was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, but there is no mention of Shirley Temple's government position. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is not mentioned in this section.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the ti
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Roslyn Dundas, who was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, but there is no mention of Shirley Temple's government position. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is not mentioned in this section. The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. However, this information is not relevant to the problem at hand.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also provides information about Janet Waldo, who is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". However, there is no information about the government position held by Shirley Temple. The section does provide information about a politician, Roslyn Dundas, who was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, but there is no mention of Shirley Temple's government position. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is not mentioned in this section. The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. However, this information is not relevant to the problem at hand.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is (politician) Roslyn Dundas. However, the question asks about the woman who portrayed Corliss Archer in the film Kiss and Tell, which is Shirley Temple. There is no information provided about her government position.
+Time taken: 1131.6681425571442 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 11037.64it/s]
+Time taken: 0.0004012584686279297 seconds
+========================================New Item Start========================================
+Therefore, the answer is (politician) Roslyn Dundas. However, the question asks about the woman who portrayed Corliss Archer in the film Kiss and Tell, which is Shirley Temple. There is no information provided about her government position.
+--------------------------------------------------------------------------------
+(politician) Roslyn Dundas. However, the question asks about the woman who portrayed Corliss Archer in the film Kiss and Tell, which is Shirley Temple. There is no information provided about her government position
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 57.33
+em: 45.31
+sub_em: 57.81
+Total: 128
+
+real	18m57.673s
+user	1m5.987s
+sys	0m4.934s

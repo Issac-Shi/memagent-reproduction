@@ -1,0 +1,428 @@
+{
+  "run_id": "2026-11-28_AB_skip",
+  "server_run_id": "2026-11-28_AB_skip",
+  "description": "Chunk skipping, first batch: groups A and B at 28K and 56K; full read, question-only (q) and question + memory (qm) queries at 30%, 50% and 70% skip",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "0cf78ad",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "AB",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "RUN_ID=2026-11-28_AB_skip AUTO_SHUTDOWN=1 SHUTDOWN_DELAY_MIN=60 bash /root/autodl-tmp/scripts/improve/run_skip.sh full",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000",
+      "B": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/Qwen2.5-7B-Instruct --served-model-name Qwen/Qwen2.5-7B-Instruct --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-q30 --n_proc 256 --skip_query q --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-q50 --n_proc 256 --skip_query q --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-q70 --n_proc 256 --skip_query q --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-qm30 --n_proc 256 --skip_query qm --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-qm50 --n_proc 256 --skip_query qm --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file MemoryAgent-7B-qm70 --n_proc 256 --skip_query qm --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-q30 --n_proc 256 --skip_query q --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-q50 --n_proc 256 --skip_query q --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-q70 --n_proc 256 --skip_query q --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-qm30 --n_proc 256 --skip_query qm --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-qm50 --n_proc 256 --skip_query qm --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200 --save_file Qwen-7B-qm70 --n_proc 256 --skip_query qm --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-q30 --n_proc 256 --skip_query q --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-q50 --n_proc 256 --skip_query q --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-q70 --n_proc 256 --skip_query q --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-qm30 --n_proc 256 --skip_query qm --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-qm50 --n_proc 256 --skip_query qm --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file MemoryAgent-7B-qm70 --n_proc 256 --skip_query qm --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-q30 --n_proc 256 --skip_query q --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-q50 --n_proc 256 --skip_query q --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-q70 --n_proc 256 --skip_query q --skip_rate 0.70",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-qm30 --n_proc 256 --skip_query qm --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-qm50 --n_proc 256 --skip_query qm --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400 --save_file Qwen-7B-qm70 --n_proc 256 --skip_query qm --skip_rate 0.70"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-28T17:09:38+08:00",
+  "end": "2026-11-29T03:54:49+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-full_200": 1828,
+    "MemoryAgent-7B-q30_200": 1119,
+    "MemoryAgent-7B-qm30_200": 1147,
+    "MemoryAgent-7B-q50_200": 774,
+    "MemoryAgent-7B-qm50_200": 797,
+    "MemoryAgent-7B-q70_200": 510,
+    "MemoryAgent-7B-qm70_200": 496,
+    "MemoryAgent-7B-full_400": 4749,
+    "MemoryAgent-7B-q30_400": 3028,
+    "MemoryAgent-7B-qm30_400": 2995,
+    "MemoryAgent-7B-q50_400": 1922,
+    "MemoryAgent-7B-qm50_400": 1865,
+    "MemoryAgent-7B-q70_400": 1095,
+    "MemoryAgent-7B-qm70_400": 1138,
+    "Qwen-7B-full_200": 1097,
+    "Qwen-7B-q30_200": 729,
+    "Qwen-7B-qm30_200": 772,
+    "Qwen-7B-q50_200": 541,
+    "Qwen-7B-qm50_200": 550,
+    "Qwen-7B-q70_200": 363,
+    "Qwen-7B-qm70_200": 342,
+    "Qwen-7B-full_400": 2332,
+    "Qwen-7B-q30_400": 1723,
+    "Qwen-7B-qm30_400": 1675,
+    "Qwen-7B-q50_400": 1199,
+    "Qwen-7B-qm50_400": 1239,
+    "Qwen-7B-q70_400": 773,
+    "Qwen-7B-qm70_400": 755
+  },
+  "attempts": {
+    "Qwen-7B-q30_400": [
+      {
+        "attempt": 1,
+        "seconds": 1006,
+        "results_after": 0,
+        "counted": false
+      },
+      {
+        "attempt": 2,
+        "seconds": 1723,
+        "results_after": 128,
+        "counted": true
+      }
+    ]
+  },
+  "cost": {
+    "gpu_hours": 10.753,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 23.44,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_200/MemoryAgent-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 75.0,
+      "strict": 66.41,
+      "no_answer": 0,
+      "sha256": "3e5bcbc8ba0eb1b1bf478e4b63cd39713df33f9ca97d79c06b8d95a009cf5730",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-full.jsonl",
+      "trace_sha256": "77de1bac6c17961ebfd4fc38b1f3371a32c03ee03436608e7d05bf7ead633b20"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-q30.jsonl": {
+      "n": 128,
+      "sub_em": 74.22,
+      "strict": 66.41,
+      "no_answer": 0,
+      "sha256": "c2665943f1d87b73c26f39ece206c0b50399be09f60f45c7f897fed77ceb1253",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-q30.jsonl",
+      "trace_sha256": "874c4beda48b985ab414c0552deb1a0946c801b1f0917ca018feb56ccba55f96"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-q50.jsonl": {
+      "n": 128,
+      "sub_em": 68.75,
+      "strict": 60.16,
+      "no_answer": 0,
+      "sha256": "f0abb3c1c4e25d22d9b1a658f9535db3055e22b6212fa79b2d01319b73dbbea9",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-q50.jsonl",
+      "trace_sha256": "8d7feded75e55a0115d8c8cb3f4e2229d1b04c4b3f841cc522540a53322895b5"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-q70.jsonl": {
+      "n": 128,
+      "sub_em": 66.41,
+      "strict": 57.81,
+      "no_answer": 0,
+      "sha256": "254fbb0c94f120a3f8fa4f10d9e01beb044d78e3c276722542e8341fc8f5fdfc",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-q70.jsonl",
+      "trace_sha256": "388e9f722c0567d6a1da5272c3ce35daf5a1b1eae3b26a899531a502178e3968"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-qm30.jsonl": {
+      "n": 128,
+      "sub_em": 75.0,
+      "strict": 66.41,
+      "no_answer": 1,
+      "sha256": "1b669ca459f1e3fd95fe04d57dc590114e586a5a95aae1eb5517001fb66e1598",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-qm30.jsonl",
+      "trace_sha256": "f805db5838695ebd58b3d41402bbf513e8c2215286909c29e07928d705085347"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-qm50.jsonl": {
+      "n": 128,
+      "sub_em": 70.31,
+      "strict": 59.38,
+      "no_answer": 1,
+      "sha256": "a428f0158a30ddb9b6432aaa667ae42f2e30b4756ec4b70bb8ba02a38ac36126",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-qm50.jsonl",
+      "trace_sha256": "70d0426f181b9a0ef84b1e9e4a702a910098f4e457bc5a48fe452c83cc9b688e"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-qm70.jsonl": {
+      "n": 128,
+      "sub_em": 62.5,
+      "strict": 53.91,
+      "no_answer": 0,
+      "sha256": "9c6db3ac6fb6b3ad70ed8ba36dc754e99b68eea48db3fd64b9bfbe2711c2867b",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-qm70.jsonl",
+      "trace_sha256": "2a878882b8d9e6ed440e26341ef03a17261c0d8b34e5edcbbfeb665c1b5ba79c"
+    },
+    "ruler_hqa_200/Qwen-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 44.53,
+      "strict": 39.06,
+      "no_answer": 0,
+      "sha256": "b127f6be73871af311ff8bc5e2dcddadf413488d4f4dea31b633c5e9c10819db",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-full.jsonl",
+      "trace_sha256": "cbff650e5019968f1207011341844763ba6f8052474f6ff783e1d2d1f784b6e5"
+    },
+    "ruler_hqa_200/Qwen-7B-q30.jsonl": {
+      "n": 128,
+      "sub_em": 46.09,
+      "strict": 41.41,
+      "no_answer": 0,
+      "sha256": "71a3d72d038def8a546ae5503b43d7e6b702c584241447f8335bb6e53c258643",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-q30.jsonl",
+      "trace_sha256": "92d604ab2ea9e19e701f2b924905f41deee344c3e3f30ea834ea83b5857d36f8"
+    },
+    "ruler_hqa_200/Qwen-7B-q50.jsonl": {
+      "n": 128,
+      "sub_em": 52.34,
+      "strict": 46.88,
+      "no_answer": 0,
+      "sha256": "4b175f58082a2b7a80dcf46ba04fdc392467de2254d515afd575c83b8f0ae504",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-q50.jsonl",
+      "trace_sha256": "ca542d5d4df11f33cf0fcb845bb73239405e9ae1c77cd95c2f142c671933c485"
+    },
+    "ruler_hqa_200/Qwen-7B-q70.jsonl": {
+      "n": 128,
+      "sub_em": 47.66,
+      "strict": 42.97,
+      "no_answer": 0,
+      "sha256": "d0640d5e20107433d4567e4aff8150aafa15d87f479041d381d74cb2bc45739d",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-q70.jsonl",
+      "trace_sha256": "9535d3e3a4585c3434cf7306e20ad55f2af708102949637e9bfe1b20f31fff1c"
+    },
+    "ruler_hqa_200/Qwen-7B-qm30.jsonl": {
+      "n": 128,
+      "sub_em": 48.44,
+      "strict": 42.97,
+      "no_answer": 0,
+      "sha256": "34e0179157685c97f50d6b1686c1e36b8a2c034d39d45e2756cb91b64d39e3a8",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-qm30.jsonl",
+      "trace_sha256": "da3d5f4f4adf406d8711b12eee1113029f6479cde3938380d9bdee7a10214cc1"
+    },
+    "ruler_hqa_200/Qwen-7B-qm50.jsonl": {
+      "n": 128,
+      "sub_em": 46.88,
+      "strict": 41.41,
+      "no_answer": 1,
+      "sha256": "958c10443153f1f0a158007b0006edb821513c40b27fc8e6ec549da58b519837",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-qm50.jsonl",
+      "trace_sha256": "5bea693fc32dce575bd77d9b49dc587c3141d534dcb7061cec0659a064023dfe"
+    },
+    "ruler_hqa_200/Qwen-7B-qm70.jsonl": {
+      "n": 128,
+      "sub_em": 44.53,
+      "strict": 39.84,
+      "no_answer": 0,
+      "sha256": "2653e195e5d4ae0faae02eedc3d16808e659afba59de2786bc78fa367f14e4f7",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-qm70.jsonl",
+      "trace_sha256": "e470fb1d9527bdb46866de51e8378deb7b8c998ef1f5168444823d217c626fa3"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 77.34,
+      "strict": 70.31,
+      "no_answer": 0,
+      "sha256": "881d9af78fbe06ef1f2ff0f53057cd30d4b9b8843e1e897a014432a79b5bc36e",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-full.jsonl",
+      "trace_sha256": "5311980206dac824ee8c7c330625ad2e52621d656bfc44a986b4f77c119db3a5"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-q30.jsonl": {
+      "n": 128,
+      "sub_em": 77.34,
+      "strict": 70.31,
+      "no_answer": 0,
+      "sha256": "bef3f63d43282cbbe8fbe49c3004da495f807652a1561d8168815c8d0902d860",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-q30.jsonl",
+      "trace_sha256": "0dee4a5539a11c74a5046806ec40fa4a1bed06d6e94205f480fc0cf9609ae45f"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-q50.jsonl": {
+      "n": 128,
+      "sub_em": 67.97,
+      "strict": 59.38,
+      "no_answer": 0,
+      "sha256": "385deadf97d2dd031f02407f2cae72eda7aff65a3c98f70dbe5ef3c5b1ebb0f3",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-q50.jsonl",
+      "trace_sha256": "a4814dc4401cd3e7f4b04a85fc3b480cc3537c3fca9a72c0f7b9caa24c715434"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-q70.jsonl": {
+      "n": 128,
+      "sub_em": 61.72,
+      "strict": 53.91,
+      "no_answer": 0,
+      "sha256": "0faaa05ce3d309026de1563c4aa219f4cef8f8e36fafc56298fa53bee945b4d7",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-q70.jsonl",
+      "trace_sha256": "c67daa609e47b766eb0edc031d25371032593f34cc36fc6d08ec92e1d653acca"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-qm30.jsonl": {
+      "n": 128,
+      "sub_em": 75.78,
+      "strict": 67.19,
+      "no_answer": 0,
+      "sha256": "dab54d18d18c2971d41472d44cf47e5bc2243d25658a1f3193af9cbb43ba69ce",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-qm30.jsonl",
+      "trace_sha256": "a303f9a15d97eb0b9d35334a7dcace6a0f703cc2ac51ba92b7175e100e9d5e58"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-qm50.jsonl": {
+      "n": 128,
+      "sub_em": 67.19,
+      "strict": 59.38,
+      "no_answer": 0,
+      "sha256": "ecd57e514ef1de5cc5d5a12bf2fd75e3d1afb6ed80dd3a2b3470ea2e9cf0fda2",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-qm50.jsonl",
+      "trace_sha256": "ff5268ba0a40da96de27be6fe907c79da9f1150e3ad9ca9a3d1a3d5fab4930de"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-qm70.jsonl": {
+      "n": 128,
+      "sub_em": 57.81,
+      "strict": 52.34,
+      "no_answer": 0,
+      "sha256": "825b155a229e86f8f8694ef5c378edf4f0284700ecda29292c5cf8c38dfcfcb5",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-qm70.jsonl",
+      "trace_sha256": "7cbcd7b0976158c69df7f77d238e4158a82caa0e9c51e8c98ba56d6abad2bdfd"
+    },
+    "ruler_hqa_400/Qwen-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 40.62,
+      "strict": 38.28,
+      "no_answer": 0,
+      "sha256": "cf49151f9a7efa9be299f0693a1d236da9964771dcb0624b1b3c3fb668e01d49",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-full.jsonl",
+      "trace_sha256": "d2f8a17d788554e8f665771fc6a1dd8790c142cab1215f75be09a6008016fbe1"
+    },
+    "ruler_hqa_400/Qwen-7B-q30.jsonl": {
+      "n": 128,
+      "sub_em": 44.53,
+      "strict": 39.06,
+      "no_answer": 0,
+      "sha256": "62515e7f389ed1ed26c8f179cadeeaae9d17e3a20773a55ba1e644a032ec3d89",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-q30.jsonl",
+      "trace_sha256": "0102e1b7a8bc41a146f2285311f55f80b3444736cef5fd23ef485da5d1c1df6d"
+    },
+    "ruler_hqa_400/Qwen-7B-q50.jsonl": {
+      "n": 128,
+      "sub_em": 39.06,
+      "strict": 34.38,
+      "no_answer": 0,
+      "sha256": "84fa2d6e6855aefc16ae7a1dedf728cc4a4f785758e058f14fedc4af0e90c245",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-q50.jsonl",
+      "trace_sha256": "5a961d4293f8aaee3ae6fa7efacffeda3ca947cacd3e321b1e4cee0c4937c3bb"
+    },
+    "ruler_hqa_400/Qwen-7B-q70.jsonl": {
+      "n": 128,
+      "sub_em": 44.53,
+      "strict": 40.62,
+      "no_answer": 0,
+      "sha256": "bab981211b389a6608d0de329b1ae2a59263c5470d005ccea4324bcb7b478013",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-q70.jsonl",
+      "trace_sha256": "adb802f9a993aaf77f30c05d084a4714e89a4d1a7e220d41e9f236fbbb771eac"
+    },
+    "ruler_hqa_400/Qwen-7B-qm30.jsonl": {
+      "n": 128,
+      "sub_em": 43.75,
+      "strict": 39.84,
+      "no_answer": 1,
+      "sha256": "0f5f6f8072bba716215b1b16ff86457aa46987950b3143b64f09711dea2404f8",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-qm30.jsonl",
+      "trace_sha256": "3fd197846d97140a75e9c227765ef816f53524b1cb8bed1fa15900cdcb9048f7"
+    },
+    "ruler_hqa_400/Qwen-7B-qm50.jsonl": {
+      "n": 128,
+      "sub_em": 42.97,
+      "strict": 39.06,
+      "no_answer": 0,
+      "sha256": "06479b93206780a4cf4054a19e871db9ec78b6086e75755484fd9e3f162d419b",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-qm50.jsonl",
+      "trace_sha256": "db361389cdeaf08de72d56339976568b531fb609d976fb39b2b35bd936071cd8"
+    },
+    "ruler_hqa_400/Qwen-7B-qm70.jsonl": {
+      "n": 128,
+      "sub_em": 44.53,
+      "strict": 40.62,
+      "no_answer": 0,
+      "sha256": "93483a8a0bbf907a7910b3087e6a5513b646d5d9e605e48d77ea987da644fe96",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-qm70.jsonl",
+      "trace_sha256": "12dcc6a8b8a76d6a4d1211fe4174add3aa72c4bb483145587b97e5c47ed851f6"
+    }
+  },
+  "logs": [
+    "logs/A_200_full.log",
+    "logs/A_200_q30.log",
+    "logs/A_200_q50.log",
+    "logs/A_200_q70.log",
+    "logs/A_200_qm30.log",
+    "logs/A_200_qm50.log",
+    "logs/A_200_qm70.log",
+    "logs/A_400_full.log",
+    "logs/A_400_q30.log",
+    "logs/A_400_q50.log",
+    "logs/A_400_q70.log",
+    "logs/A_400_qm30.log",
+    "logs/A_400_qm50.log",
+    "logs/A_400_qm70.log",
+    "logs/B_200_full.log",
+    "logs/B_200_q30.log",
+    "logs/B_200_q50.log",
+    "logs/B_200_q70.log",
+    "logs/B_200_qm30.log",
+    "logs/B_200_qm50.log",
+    "logs/B_200_qm70.log",
+    "logs/B_400_full.log",
+    "logs/B_400_q30.log",
+    "logs/B_400_q50.log",
+    "logs/B_400_q70.log",
+    "logs/B_400_qm30.log",
+    "logs/B_400_qm50.log",
+    "logs/B_400_qm70.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "dcba8ef653031e67e2bfb0af9fe0368f367ca67b64f773345b973919462a0899"
+  },
+  "notes": [
+    "Group B used two server sessions. During Qwen-7B-q30 at eval_400, a diagnostic request sent to the running server ran it out of GPU memory; the script restarted the server and re-ran that configuration from the start. Its first attempt (0 results) is not counted in eval_seconds. Group B at eval_200 and Qwen-7B-full at eval_400 come from the first session, the other group-B results at eval_400 from the second.",
+    "The group-B full-read results (44.53 at eval_200, 40.62 at eval_400) are below the reproduction's (53.12, 50.00). Every request matches the authors' loop byte for byte (scripts/improve/server/verify_prompts.py), this machine computes the model bit for bit like the reproduction machine (2026-11-29_B_diag-040, 2026-11-29_B_diag-842), and six group-B full reads at eval_200 range from 44.53 to 53.91: the difference is run-to-run variation of group B."
+  ]
+}

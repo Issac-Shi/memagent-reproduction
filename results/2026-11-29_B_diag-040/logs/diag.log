@@ -1,0 +1,15 @@
+[11-29 03:55:25] ===== diag 2026-11-29_B_diag-040 (040) on autodl-container-6f4147b966-7f169698 =====
+[11-29 03:55:30] server starting (pid 38461)
+[11-29 03:56:10] server ready
+[11-29 03:56:10] probe start
+[11-29 03:56:35] probe done (exit 0)
+[11-29 03:56:35] authors' code, B eval_200, attempt 1 (0 results so far)
+[11-29 04:14:33] authors' code, B eval_200 done: 128/128 results, sub_em 46.09
+[11-29 04:14:37] server stopped; GPU memory 0 MiB
+[11-29 04:14:37] ===== diag 2026-11-29_B_diag-040 (040b) on autodl-container-6f4147b966-7f169698 =====
+[11-29 04:14:41] server starting (pid 39753)
+[11-29 04:15:22] server ready
+[11-29 04:15:22] probe start
+[11-29 04:15:46] probe done (exit 0)
+[11-29 04:15:46] authors' code, B eval_200 done: 128/128 results, sub_em 46.09
+[11-29 04:15:51] server stopped; GPU memory 0 MiB

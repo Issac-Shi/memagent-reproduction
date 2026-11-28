@@ -1,0 +1,77 @@
+{
+  "run_id": "2026-11-29_B_diag-842",
+  "server_run_id": "2026-11-29_B_diag-842",
+  "description": "Machine check: group B at 28K with the authors' unmodified loop (--api recurrent) and the reproduction's command, after a fixed-prompt greedy probe",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "22b3311"
+  },
+  "group": "B",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "gpu": "NVIDIA GeForce RTX 4090, 595.71.05, 24564 MiB",
+    "vllm_use_v1": "0",
+    "host": "AutoDL single-GPU instance of the reproduction (RTX 4090, driver 595.71.05)"
+  },
+  "commands": {
+    "launcher": "bash /root/autodl-tmp/scripts/diag_b.sh 2026-11-29_B_diag-842 842, then bash /root/autodl-tmp/scripts/diag_b.sh 2026-11-29_B_diag-842 842b for a second probe in a new server session (the eval_200 run is complete, so it is skipped)",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "B": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/Qwen2.5-7B-Instruct --served-model-name Qwen/Qwen2.5-7B-Instruct --port 8000"
+    },
+    "eval": [
+      "python ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_B_diag-842/ruler_hqa_200 --save_file Qwen-7B-5k-1k-infty --n_proc 256"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T02:20:09+08:00",
+  "end": "2026-11-29T02:38:55+08:00",
+  "eval_seconds": {
+    "Qwen-7B-5k-1k-infty_200": 1052
+  },
+  "cost": {
+    "gpu_hours": 0.313,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 0.68,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_200/Qwen-7B-5k-1k-infty.jsonl": {
+      "n": 128,
+      "sub_em": 48.44,
+      "strict": 42.97,
+      "no_answer": 1,
+      "sha256": "60af3131b12ebf022e3f8db445abd79fef4a45ebc50eefc1adb9803ed1052428"
+    }
+  },
+  "logs": [
+    "logs/B_200.log",
+    "logs/diag.log",
+    "logs/env.txt",
+    "logs/probe.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "probe_842.json": "6f37b19543dd0b11d09e723f4d410da2a5b2328d3821818bbb9c7cc6008f8ab7",
+    "probe_842b.json": "6f37b19543dd0b11d09e723f4d410da2a5b2328d3821818bbb9c7cc6008f8ab7",
+    "prompts_B200_16.json": "7c49630e3d5b7a74079a2c88a9113e2c8b91a80dac864d1e81a43889f958992a"
+  },
+  "notes": [
+    "probe_842.json: greedy decoding (temperature 0, 64 new tokens, top-5 log-probabilities) of 16 fixed prompts (prompts_B200_16.json: the first-update prompts of 16 eval_200 questions), sent one at a time to an idle server (scripts/improve/server/probe_logprobs.py). probe_842b.json: the same in a second server session. The four probes of the two machines are identical token for token, with identical log-probabilities."
+  ]
+}

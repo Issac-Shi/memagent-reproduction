@@ -1,0 +1,250 @@
+{'DATAROOT': '/root/autodl-tmp/improve_results/2026-11-28_A_skip-smoke-2/data',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-28_A_skip-smoke-2/ruler_hqa_200', save_file='MemoryAgent-7B-full', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 16 examples [00:00, 426.81 examples/s]
+original data len 16
+sampling data len 16
+0
+15
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/16 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+heir troops.
+
+Document 71:
+Addison Baker
+Lieutenant Colonel Addison Earl Baker (January 1, 1907 – August 1, 1943) was commander of the 93rd Bombardment Group (Heavy) in the U.S. Army Air Forces who led the group on the low-altitude Allied bombing mission of oil refineries at Ploieşti, Romania, Operation Tidal Wave. For his actions during World War II he received the United States of America's highest military decoration, the Medal of Honor.
+
+Document 72:
+The Stepford Children
+The Stepford Children is a 1987 American made-for-television science fiction-thriller film inspired by the Ira Levin novel "The Stepford Wives". It was directed by Alan J. Levi with a screenplay by Bill Bleich and starring Barbara Eden, Don Murray, Tammy Lauren, Randall Batinkoff and Pat Corley. It is the second in a series of sequels inspired by the 1972 novel and the original 1975 film "The Stepford Wives".
+
+Document 73:
+W. K. Stratton
+W.K. Stratton (William Kip Stratton) is
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position. The section also mentions that Juliet Weber is a producer, director, writer, and an editor for the film industry, but there is no mention of her portraying Corliss Archer. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+  6%|▋         | 1/16 [02:46<41:40, 166.72s/it] 12%|█▎        | 2/16 [02:51<16:40, 71.48s/it]  19%|█▉        | 3/16 [02:55<08:49, 40.71s/it] 31%|███▏      | 5/16 [02:56<03:17, 17.97s/it] 44%|████▍     | 7/16 [02:57<01:30, 10.01s/it] 50%|█████     | 8/16 [03:04<01:15,  9.39s/it] 56%|█████▋    | 9/16 [03:05<00:49,  7.14s/it] 62%|██████▎   | 10/16 [03:20<00:56,  9.39s/it] 69%|██████▉   | 11/16 [03:20<00:34,  6.84s/it] 75%|███████▌  | 12/16 [03:21<00:20,  5.05s/it] 81%|████████▏ | 13/16 [03:22<00:12,  4.04s/it]Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position. The section also mentions that Kara Kennedy is a member of the American political dynasty, the Kennedy family, and is the oldest of the three children of U.S. Senator Ted Kennedy from Massachusetts and Joan Bennett Kennedy, and a n
+
+...(truncated)
+
+et Corliss Archer". The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that certain functions of the Lord Chancellor which related to the Lord Chancellor's Department were transferred to the Secretary of State. However, there is no mention of Janet Marie Waldo portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position and the Secretary of State for Constitutional Affairs position.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+ witness an Earthrise; escape the gravity of another celestial body (Earth's moon); and re-enter the gravitational well of Earth. The 1968 mission, the third flight of the Saturn V rocket and that rocket's first crewed launch, was also the first human spaceflight launch from the Kennedy Space Center, Florida, located adjacent to Cape Canaveral Air Force Station.
+
+Document 141:
+Race Wars (The Fast and the Furious)
+Race Wars is a drag racing event in the movie "The Fast and the Furious", which describes the underground illegal racing scene in Los Angeles, California, that character Dominic Toretto (Vin Diesel) and his team invent. Race Wars is not mentioned again until they reference it in the seventh installment of the "Fast and Furious" franchise, "Furious 7". The event consists of drag races where racers compete for large amounts of cash or pink slips, while beautiful women dance around the cars and throughout the event. There is a real life event
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position. The section also mentions that Kara Kennedy is a member of the American political dynasty, the Kennedy family, and is the oldest of the three children of U.S. Senator Ted Kennedy from Massachusetts and Joan Bennett Kennedy, and a n
+
+...(truncated)
+
+ional Affairs was a British Government position, created in 2003, and that certain functions of the Lord Chancellor which related to the Lord Chancellor's Department were transferred to the Secretary of State. However, there is no mention of Janet Marie Waldo portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position and the Secretary of State for Constitutional Affairs position. The section also mentions that Bailee Madison is an American actress, known for her role as May Belle Aarons in "Bridge to Terabithia" (2007) and Maryalice in Merry Christmas Drake & Josh. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position and the Secretary of State for Constitutional Affairs position.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+ three regiments known as "1st Arkansas" during the war. The second unit with the designation of "1st Arkansas" was the 1st Infantry, Arkansas State Troops, which was mustered into Confederate service at Pitman's Ferry, Arkansas, on 23 July 1861, under the command of Colonel Patrick Cleburne; this unit was eventually redesignated as the 15th Arkansas Volunteer Infantry. The third unit bearing the title "1st Arkansas" was the 1st Arkansas Volunteer Infantry, which served with the Union Army.
+
+Document 173:
+Robert J. Dole Institute of Politics
+The Robert J. Dole Institute of Politics, often shortened to the Dole Institute, is a nonpartisan political institution housed at the University of Kansas founded by the former U.S. Senator from Kansas and 1996 Republican presidential candidate Bob Dole. Opened on July 22, 2003 - Dole's 80th birthday - the institute's $11 million, 28000 sqft facility houses Dole's papers and hosts frequent political events. The
+</section>
+
+Updated memory:
+
+assistant:
+ 88%|████████▊ | 14/16 [03:35<00:13,  6.59s/it] 94%|█████████▍| 15/16 [03:37<00:05,  5.21s/it]100%|██████████| 16/16 [03:46<00:00,  6.21s/it]100%|██████████| 16/16 [03:46<00:00, 14.14s/it]
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer, but it does provide information about the Lord High Treasurer position. The section also mentions that Kara Kennedy is a member of the American political dynasty, the Kennedy family, and is the oldest of the three children of U.S. Senator Ted Kennedy from Massachusetts and Joan Bennett Kennedy, and a n
+
+...(truncated)
+
+ position and the Secretary of State for Constitutional Affairs position.
+The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. This information suggests that Shirley Temple Black held a government position, specifically as United States ambassador to Ghana and to Czechoslovakia, and as Chief of Protocol of the United States. However, there is no mention of Shirley Temple Black portraying Corliss Archer in the film Kiss and Tell.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is United States ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. It also states that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. This information suggests that Shirley Temple Black held a government position, specifically as United States ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is United States ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. It also states that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. This information suggests that Shirley Temple Black held a government position, specifically as United States ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States. Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is United States ambassador to Ghana and to Czechoslovakia, and also served as Chief of Protocol of the United States.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is United States ambassador to Ghana and to Czechoslovakia.
+Time taken: 226.16695261001587 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3930.93it/s]
+Time taken: 0.0010879039764404297 seconds
+========================================New Item Start========================================
+Therefore, the answer is United States ambassador to Ghana and to Czechoslovakia.
+--------------------------------------------------------------------------------
+United States ambassador to Ghana and to Czechoslovakia
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 81.88
+em: 68.75
+sub_em: 87.5
+Total: 16
+
+real	3m52.565s
+user	0m11.440s
+sys	0m3.252s

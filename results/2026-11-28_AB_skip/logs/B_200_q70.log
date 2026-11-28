@@ -1,0 +1,114 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200', save_file='Qwen-7B-q70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]  1%|          | 1/128 [05:36<11:53:16, 336.98s/it]  2%|▏         | 2/128 [05:37<4:51:37, 138.87s/it]   2%|▏         | 3/128 [05:37<2:37:24, 75.56s/it]   3%|▎         | 4/128 [05:39<1:35:53, 46.40s/it]  6%|▋         | 8/128 [05:39<28:32, 14.27s/it]    8%|▊         | 10/128 [05:39<18:48,  9.56s/it] 10%|█         | 13/128 [05:39<10:46,  5.62s/it] 15%|█▍        | 19/128 [05:39<04:42,  2.59s/it] 19%|█▉        | 24/128 [05:39<02:44,  1.59s/it] 23%|██▎       | 29/128 [05:40<01:41,  1.03s/it] 25%|██▌       | 32/128 [05:40<01:16,  1.25it/s] 27%|██▋       | 35/128 [05:40<00:57,  1.63it/s] 30%|██▉       | 38/128 [05:40<00:41,  2.17it/s] 32%|███▏      | 41/128 [05:40<00:30,  2.89it/s] 36%|███▌      | 46/128 [05:40<00:18,  4.47it/s] 38%|███▊      | 49/128 [05:40<00:14,  5.49it/s] 41%|████      | 52/128 [05:41<00:11,  6.82it/s] 44%|████▍     | 56/128 [05:41<00:08,  8.83it/s] 46%|████▌     | 59/128 [05:41<00:07,  9.23it/s] 49%|████▉     | 63/128 [05:41<00:05, 12.19it/s] 52%|█████▏    | 67/128 [05:41<00:04, 14.43it/s] 55%|█████▌    | 71/128 [05:42<00:03, 15.43it/s] 59%|█████▉    | 76/128 [05:42<00:02, 18.29it/s] 62%|██████▎   | 80/128 [05:42<00:02, 19.01it/s] 65%|██████▍   | 83/128 [05:42<00:02, 19.05it/s] 67%|██████▋   | 86/128 [05:42<00:02, 18.66it/s] 70%|██████▉   | 89/128 [05:42<00:01, 20.17it/s] 72%|███████▏  | 92/128 [05:43<00:01, 19.94it/s] 74%|███████▍  | 95/128 [05:43<00:01, 17.49it/s] 78%|███████▊  | 100/128 [05:43<00:01, 23.65it/s] 80%|████████  | 103/128 [05:43<00:01, 21.58it/s] 83%|████████▎ | 106/128 [05:43<00:00, 22.89it/s] 85%|████████▌ | 109/128 [05:43<00:01, 17.09it/s] 88%|████████▊ | 112/128 [05:44<00:01,  9.82it/s] 89%|████████▉ | 114/128 [05:44<00:01,  9.23it/s] 91%|█████████ | 116/128 [05:45<00:01,  8.45it/s] 92%|█████████▏| 118/128 [05:45<00:01,  6.09it/s] 93%|█████████▎| 119/128 [05:46<00:02,  3.10it/s] 94%|█████████▍| 120/128 [05:47<00:02,  2.80it/s] 95%|█████████▍| 121/128 [05:47<00:02,  2.61it/s] 95%|█████████▌| 122/128 [05:49<00:04,  1.34it/s] 96%|█████████▌| 123/128 [05:50<00:03,  1.35it/s] 98%|█████████▊| 125/128 [05:51<00:01,  1.54it/s] 98%|█████████▊| 126/128 [05:53<00:01,  1.00it/s] 99%|█████████▉| 127/128 [05:55<00:01,  1.15s/it]100%|██████████| 128/128 [05:57<00:00,  1.40s/it]100%|██████████| 128/128 [05:57<00:00,  2.79s/it]
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ an American writer, known for his historical non-fiction publications. Stratton lives in suburban Austin, Texas. (Note: This is "not" the actor W. K. Stratton from the television show Baa Baa Black Sheep.)
+
+Document 74:
+The Farewell Party
+The Farewell Party (Hebrew: מיתה טובה‎ ‎ Mita Tova) is a 2014 Israeli drama film about the use of a euthanasia device, directed by Tal Granit and Sharon Maymon. It was nominated for the Ophir Award for Best Film. The fil
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the TV series "Meet Corliss Archer" was Janet Waldo. "Meet Corliss Archer" is mentioned in Document 96, which states that it is an American television sitcom. Janet Waldo also voiced Judy Jetson in "The Jetsons" and other characters in various animated shows and radio dramas. Since the Secretary of State for Constitutional Affairs was a British government position (mentioned in Document 109), it does not relate to this specific query.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the TV series "Meet Corliss Archer" was Janet Waldo. "Meet Corliss Archer" is mentioned in Document 96, which states that it is an American television sitcom. Janet Waldo also voiced Judy Jetson in "The Jetsons" and other characters in various animated shows and radio dramas. Since the Secretary of State for Constitutional Affairs was a British government position (mentioned in Document 109), it does not relate to this specific query.
+</m
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple. The film had a sequel titled "A Kiss for Corliss" (1949) which was retitled "Almost a Bride" before release. There is no mention of any government position held by Shirley Temple in the provided section, so the previous memory about the Secretary of State for Constitutional Affairs remains unchanged.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple. The film had a sequel titled "A Kiss for Corliss" (1949) which was retitled "Almost a Bride" before release. There is no mention of any government position held by Shirley Temple in the provided section, so the previous memory about the Secretary of State for Constitutional Affairs remains unchanged.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that there is no recorded government position held by Shirley Temple, the actress who portrayed Corliss Archer in "Kiss and Tell."
+Time taken: 357.688280582428 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3705.22it/s]
+Time taken: 0.001216888427734375 seconds
+========================================New Item Start========================================
+Therefore, the answer is that there is no recorded government position held by Shirley Temple, the actress who portrayed Corliss Archer in "Kiss and Tell."
+--------------------------------------------------------------------------------
+that there is no recorded government position held by Shirley Temple, the actress who portrayed Corliss Archer in "Kiss and Tell."
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 44.88
+em: 28.91
+sub_em: 47.66
+Total: 128
+
+real	6m3.318s
+user	0m37.743s
+sys	0m3.790s

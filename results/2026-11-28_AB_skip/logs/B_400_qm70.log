@@ -1,0 +1,189 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400', save_file='Qwen-7B-qm70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "Shadows of Knight" did not chart and was the last album featuring new material by the group until "A Knight to Remember", a single taken from the effort, "Shake", became a moderate national success in the United States.
+
+Document 36:
+Deep in the Valley
+Deep in the Valley (also known as "American Hot Babes" in the UK) is a 2009 romantic comedy written and directed by Christia
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The film "A Kiss for Corliss," a sequel to "Kiss and Tell," was released in 1949. "Kiss and Tell" is mentioned in the context of Shirley Temple's final starring role and her final film appearance. Therefore, the woman who portrayed Corliss Archer in "Kiss and Tell" was likely Shirley Temple. Shirley Temple was a child actress who held the position of "America's Sweetheart" during her career, which included roles in various films. Thus, the government position held by the woman who portrayed Corliss Archer in "Kiss and Tell" is not explicitly stated, but she was a prominent figure in early Hollywood cinema.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The film "A Kiss for Corliss," a sequel to "Kiss and Tell," was released in 1949. "Kiss and Tell" is mentioned in the context of Shirley Temple's final starring role and her final film appearance. Therefore, the woman who portrayed Corliss Archer in "Kiss and Tell" was likely Shirley Temple. Shirley Temple was a child actress who held the position of "America's Sweetheart" during her career, which included roles in various films. Thus, the government position held by the woman wh
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. In the provided section, there is no explicit mention of a government position held by Shirley Temple. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not explicitly stated. However, it is noted that Shirley Temple was a prominent figure in early Hollywood cinema, and she was also known for her work as a diplomat later in life, having been appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire. So, the government position she held was that of U.S. Ambassador.
+   
+Shirley Temple was a renowned child actress and held the position of "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. In the provided section, there is no explicit mention of a government position held by Shirley Temple. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not explicitly stated. However, it is noted that Shirley Temple was a prominent figure in early
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+  1%|          | 1/128 [09:21<19:49:18, 561.88s/it]  2%|▏         | 2/128 [09:45<8:35:20, 245.40s/it]   2%|▏         | 3/128 [10:01<4:52:33, 140.43s/it]  3%|▎         | 4/128 [10:05<2:58:59, 86.61s/it]   4%|▍         | 5/128 [10:08<1:55:45, 56.46s/it]  5%|▍         | 6/128 [10:31<1:31:47, 45.15s/it]  5%|▌         | 7/128 [10:37<1:05:15, 32.36s/it]  6%|▋         | 8/128 [10:42<47:17, 23.64s/it]    7%|▋         | 9/128 [10:48<35:42, 18.00s/it]  8%|▊         | 10/128 [10:54<28:18, 14.39s/it]  9%|▊         | 11/128 [11:03<24:35, 12.61s/it]  9%|▉         | 12/128 [11:04<18:02,  9.33s/it] 10%|█         | 13/128 [11:11<16:17,  8.50s/it] 11%|█         | 14/128 [11:16<14:01,  7.38s/it] 12%|█▏        | 15/128 [11:19<11:16,  5.99s/it] 12%|█▎        | 16/128 [11:22<09:45,  5.23s/it] 13%|█▎        | 17/128 [11:33<13:02,  7.05s/it] 14%|█▍        | 18/128 [11:52<19:26, 10.61s/it] 15%|█▍        | 19/128 [12:02<18:36, 10.25s/it] 16%|█▌        | 20/128 [12:03<13:49,  7.68s/it] 16%|█▋        | 21/128 [12:04<10:07,  5.67s/it] 17%|█▋        | 22/128 [12:05<07:33,  4.28s/it] 18%|█▊        | 23/128 [12:06<05:23,  3.08s/it] 19%|█▉        | 24/128 [12:06<03:50,  2.21s/it] 20%|█▉        | 25/128 [12:08<03:56,  2.30s/it] 20%|██        | 26/128 [12:15<05:59,  3.53s/it] 21%|██        | 27/128 [12:17<05:07,  3.04s/it] 22%|██▏       | 28/128 [12:19<04:38,  2.79s/it] 23%|██▎       | 29/128 [12:19<03:21,  2.04s/it] 24%|██▍       | 31/128 [12:19<01:51,  1.15s/it] 27%|██▋       | 34/128 [12:20<00:58,  1.60it/s] 27%|██▋       | 35/128 [12:20<01:01,  1.51it/s] 28%|██▊       | 36/128 [12:21<00:53,  1.72it/s] 30%|██▉       | 38/128 [12:21<00:36,  2.49it/s] 32%|███▏      | 41/128 [12:21<00:20,  4.22it/s] 34%|███▍      | 44/128 [12:22<00:22,  3.67it/s] 36%|███▌      | 46/128 [12:22<00:17,  4.61it/s] 40%|███▉      | 51/128 [12:22<00:09,  8.33it/s] 45%|████▌     | 58/128 [12:23<00:07,  8.76it/s] 50%|█████     | 64/128 [12:23<00:05, 11.19it/s] 52%|█████▏    | 66/128 [12:23<00:05, 10.83it/s] 54%|█████▍    | 69/128 [12:24<00:04, 12.72it/s] 58%|█████▊    | 74/128 [12:24<00:03, 17.47it/s] 62%|██████▎   | 80/128 [12:24<00:02, 21.54it/s] 66%|██████▋   | 85/128 [12:24<00:01, 25.87it/s] 73%|███████▎  | 93/128 [12:24<00:00, 35.70it/s] 77%|███████▋  | 98/128 [12:24<00:00, 31.93it/s] 80%|████████  | 103/128 [12:24<00:00, 30.62it/s] 84%|████████▍ | 108/128 [12:25<00:00, 33.09it/s] 88%|████████▊ | 112/128 [12:25<00:00, 21.09it/s] 90%|████████▉ | 115/128 [12:25<00:00, 17.31it/s] 92%|█████████▏| 118/128 [12:25<00:00, 18.39it/s] 95%|█████████▍| 121/128 [12:26<00:00,  8.29it/s] 96%|█████████▌| 123/128 [12:27<00:01,  4.89it/s] 98%|█████████▊| 125/128 [12:28<00:00,  4.61it/s] 99%|█████████▉| 127/128 [12:29<00:00,  3.38it/s]100%|██████████| 128/128 [12:29<00:00,  5.86s/it]
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is U.S. Ambassador.
+
+Shirley Temple was a renowned child actress and held the position of "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire, which means the government position she held was that of U.S. Ambassador.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is U.S. Ambassador.
+
+Shirley Temple was a renowned child actress and held the position of "America's Sweetheart" during
+
+...(truncated)
+
+adult fantasy novel written by American writer Victoria Aveyard. It was her first series and her first novel. It was published in February 2015. Its sequels are "Glass Sword" and "King's Cage". Red Queen won the 2015 Goodreads Choice Award for Debut Goodreads Author and was nominated for the 2015 Goodreads Choice Award for Young Adult Fantasy & Science Fiction.
+
+Document 257:
+Chellamae
+Chellamae (Tamil: செல்லமே ; English: Darling ) is a 2004 Tamil film directed by Gandhi Krishna, who directed the critically acclaimed "Nila Kaalam". The film stars Vishal, Reema Sen, Bharath, Bhanupriya and Vivek.Jyothika was initially approached for the Lead role. The film's score and soundtrack are composed by Harris Jayaraj. This film marks the debut of Vishal Krishna as an actor. It was dubbed into Telugu as "Prema Chadaragam".
+
+Document 258:
+The Deep (short story)
+"The Deep" is a science fiction novelette by American writer Isaac Asimov. It was written in July 1
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is U.S. Ambassador.
+
+Shirley Temple was a renowned child actress and held the position of "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire, which means the government position she held was that of U.S. Ambassador. Additionally, the updated information does not provide any new relevant details about Shirley Temple or the film "Kiss and Tell."
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The film "Kiss and Tell," in which Shirley Temple portrayed Corliss Archer, was released in 1945. Shirley Temple held the nickname "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire. Therefore, the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is U.S. Ambassador.
+
+Shirley Temple was a renowned child actress and held the position of "America's Sweetheart" during her career. Later in life, she was appointed as a U.S. Ambassador to Ghana and Côte d'Ivoire, which means the government position she held was that of U.S. Ambassador. Additionally, the updated information does not provide any new relevant details about Shirley Temple or the film "Kiss and Tell."
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is U.S. Ambassador.
+Time taken: 749.6927330493927 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3518.71it/s]
+Time taken: 0.0012440681457519531 seconds
+========================================New Item Start========================================
+Therefore, the answer is U.S. Ambassador.
+--------------------------------------------------------------------------------
+U.S. Ambassador
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 42.98
+em: 28.91
+sub_em: 44.53
+Total: 128
+
+real	12m35.218s
+user	1m8.273s
+sys	0m4.845s

@@ -1,0 +1,9 @@
+[11-29 04:15:55] ===== Start full run 2026-11-29_B_full-repeat: groups B, lengths 200, configurations full =====
+[11-29 04:16:01] Starting group B server: Qwen/Qwen2.5-7B-Instruct
+[11-29 04:16:41] Group B server ready
+[11-29 04:16:41] Group B eval_200 full: attempt 1 (0 results so far)
+[11-29 04:35:23] Group B eval_200 full done: 128/128 results
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+Qwen-7B-full  200  128  50.0  46.09  0  6.05  6.05  0.0  7.05  29812  809  1122
+
+All checks passed (1 result files).

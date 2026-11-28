@@ -1,0 +1,223 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_diag-842/ruler_hqa_200', save_file='Qwen-7B-5k-1k-infty', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent', sampling=1, force=False)
+original data len 128
+sampling data len 128
+0
+127
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." According to Document 10, the Lord High Treasurer was an English government position. Therefore, we can conclude that the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." According to Document 10, the Lord High Treasurer was an English government position. Therefore, we can conclude that the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer.
+</memor
+
+...(truncated)
+
+heir troops.
+
+Document 71:
+Addison Baker
+Lieutenant Colonel Addison Earl Baker (January 1, 1907 – August 1, 1943) was commander of the 93rd Bombardment Group (Heavy) in the U.S. Army Air Forces who led the group on the low-altitude Allied bombing mission of oil refineries at Ploieşti, Romania, Operation Tidal Wave. For his actions during World War II he received the United States of America's highest military decoration, the Medal of Honor.
+
+Document 72:
+The Stepford Children
+The Stepford Children is a 1987 American made-for-television science fiction-thriller film inspired by the Ira Levin novel "The Stepford Wives". It was directed by Alan J. Levi with a screenplay by Bill Bleich and starring Barbara Eden, Don Murray, Tammy Lauren, Randall Batinkoff and Pat Corley. It is the second in a series of sequels inspired by the 1972 novel and the original 1975 film "The Stepford Wives".
+
+Document 73:
+W. K. Stratton
+W.K. Stratton (William Kip Stratton) is
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. Additionally, there is no new information in the provided section that relates to the government position held by the actress.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. Additionally, there is no new information in the provided section that relates to the government position held by the actress
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. In Document 94, it mentions the position of Secretary of State for Constitutional Affairs in the British Government. Since the position is not explicitly linked to Shannon Elizabeth, and the document states that certain functions of the Lord Chancellor's Department were transferred to this position, there is no direct connection made between Shannon Elizabeth and this role. No new information in the provided section directly answers the original question about the government position held by the actress who portrayed Corliss Archer.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. In Document 94, it mentions the position of Secretary of State for Constitutional Affairs in the British Government. Since th
+
+...(truncated)
+
+ witness an Earthrise; escape the gravity of another celestial body (Earth's moon); and re-enter the gravitational well of Earth. The 1968 mission, the third flight of the Saturn V rocket and that rocket's first crewed launch, was also the first human spaceflight launch from the Kennedy Space Center, Florida, located adjacent to Cape Canaveral Air Force Station.
+
+Document 141:
+Race Wars (The Fast and the Furious)
+Race Wars is a drag racing event in the movie "The Fast and the Furious", which describes the underground illegal racing scene in Los Angeles, California, that character Dominic Toretto (Vin Diesel) and his team invent. Race Wars is not mentioned again until they reference it in the seventh installment of the "Fast and Furious" franchise, "Furious 7". The event consists of drag races where racers compete for large amounts of cash or pink slips, while beautiful women dance around the cars and throughout the event. There is a real life event
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. The provided section does not contain any information about a government position held by Shannon Elizabeth. Therefore, the answer to the original question remains unchanged: the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not provided in the given information.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. The provided section does not contain any information about a government position held by Shannon Elizabeth. Therefore, the a
+
+...(truncated)
+
+ three regiments known as "1st Arkansas" during the war. The second unit with the designation of "1st Arkansas" was the 1st Infantry, Arkansas State Troops, which was mustered into Confederate service at Pitman's Ferry, Arkansas, on 23 July 1861, under the command of Colonel Patrick Cleburne; this unit was eventually redesignated as the 15th Arkansas Volunteer Infantry. The third unit bearing the title "1st Arkansas" was the 1st Arkansas Volunteer Infantry, which served with the Union Army.
+
+Document 173:
+Robert J. Dole Institute of Politics
+The Robert J. Dole Institute of Politics, often shortened to the Dole Institute, is a nonpartisan political institution housed at the University of Kansas founded by the former U.S. Senator from Kansas and 1996 Republican presidential candidate Bob Dole. Opened on July 22, 2003 - Dole's 80th birthday - the institute's $11 million, 28000 sqft facility houses Dole's papers and hosts frequent political events. The
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. The provided section does not contain any new information about a government position held by Shannon Elizabeth. Therefore, the answer to the original question remains unchanged: the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not provided in the given information.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not specified in the given documents. However, Shannon Elizabeth is the actress who played Corliss Archer. The provided section does not contain any new information about a government position held by Shannon Elizabeth. Therefore, t
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The 1945 film "Kiss and Tell" starred then 17-year-old Shirley Temple as Corliss Archer, not Shannon Elizabeth. Shannon Elizabeth did not hold any government position related to portraying Corliss Archer in "Kiss and Tell." The information provided in the section does not contain any new details about a government position held by Shannon Elizabeth. Therefore, the answer to the original question remains unchanged: the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not provided in the given information.
+user:
+  1%|          | 1/128 [16:48<35:35:02, 1008.68s/it]  2%|▏         | 2/128 [16:48<14:32:20, 415.40s/it]   2%|▏         | 3/128 [16:50<7:52:16, 226.69s/it]   4%|▍         | 5/128 [16:54<3:23:43, 99.38s/it]   5%|▍         | 6/128 [16:58<2:26:07, 71.87s/it]  6%|▋         | 8/128 [17:01<1:20:15, 40.13s/it]  9%|▊         | 11/128 [17:01<39:50, 20.43s/it]  11%|█         | 14/128 [17:01<22:54, 12.05s/it] 12%|█▎        | 16/128 [17:02<16:17,  8.73s/it] 14%|█▍        | 18/128 [17:02<11:26,  6.25s/it] 15%|█▍        | 19/128 [17:07<10:53,  6.00s/it] 16%|█▌        | 20/128 [17:07<08:45,  4.86s/it] 16%|█▋        | 21/128 [17:07<06:49,  3.83s/it] 17%|█▋        | 22/128 [17:08<05:24,  3.06s/it] 18%|█▊        | 23/128 [17:09<04:26,  2.54s/it] 19%|█▉        | 24/128 [17:11<04:06,  2.37s/it] 20%|██        | 26/128 [17:11<02:21,  1.39s/it] 30%|███       | 39/128 [17:11<00:26,  3.34it/s] 34%|███▎      | 43/128 [17:12<00:19,  4.31it/s] 38%|███▊      | 48/128 [17:12<00:13,  6.06it/s] 41%|████      | 52/128 [17:12<00:10,  7.42it/s] 45%|████▌     | 58/128 [17:12<00:06, 10.05it/s] 48%|████▊     | 61/128 [17:12<00:05, 11.24it/s] 50%|█████     | 64/128 [17:12<00:04, 12.94it/s] 54%|█████▍    | 69/128 [17:12<00:03, 17.38it/s] 57%|█████▋    | 73/128 [17:13<00:03, 13.87it/s] 64%|██████▍   | 82/128 [17:13<00:02, 20.31it/s] 68%|██████▊   | 87/128 [17:13<00:01, 23.46it/s] 71%|███████   | 91/128 [17:13<00:01, 25.06it/s] 74%|███████▍  | 95/128 [17:14<00:01, 24.24it/s] 77%|███████▋  | 98/128 [17:14<00:01, 20.79it/s] 79%|███████▉  | 101/128 [17:14<00:01, 14.83it/s] 80%|████████  | 103/128 [17:14<00:02, 12.36it/s] 82%|████████▏ | 105/128 [17:15<00:01, 13.10it/s] 84%|████████▎ | 107/128 [17:15<00:01, 10.97it/s] 85%|████████▌ | 109/128 [17:15<00:02,  8.54it/s] 87%|████████▋ | 111/128 [17:15<00:02,  7.93it/s] 88%|████████▊ | 112/128 [17:16<00:02,  7.37it/s] 88%|████████▊ | 113/128 [17:16<00:02,  7.35it/s] 89%|████████▉ | 114/128 [17:16<00:02,  6.92it/s] 90%|████████▉ | 115/128 [17:16<00:01,  7.43it/s] 91%|█████████ | 116/128 [17:16<00:01,  6.74it/s] 91%|█████████▏| 117/128 [17:16<00:01,  7.23it/s] 92%|█████████▏| 118/128 [17:17<00:02,  4.89it/s] 93%|█████████▎| 119/128 [17:17<00:01,  4.83it/s] 94%|█████████▍| 120/128 [17:17<00:02,  3.74it/s] 95%|█████████▍| 121/128 [17:18<00:02,  3.32it/s] 95%|█████████▌| 122/128 [17:18<00:02,  2.58it/s] 96%|█████████▌| 123/128 [17:20<00:03,  1.57it/s] 97%|█████████▋| 124/128 [17:21<00:03,  1.12it/s] 98%|█████████▊| 125/128 [17:22<00:02,  1.35it/s] 98%|█████████▊| 126/128 [17:24<00:02,  1.20s/it] 99%|█████████▉| 127/128 [17:26<00:01,  1.57s/it]100%|██████████| 128/128 [17:26<00:00,  1.14s/it]100%|██████████| 128/128 [17:26<00:00,  8.18s/it]
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She portrayed Corliss Archer in the film "Kiss and Tell." The 1945 film "Kiss and Tell" starred then 17-year-old Shirley Temple as Corliss Archer, not Shannon Elizabeth. Shannon Elizabeth did not hold any government position related to portraying Corliss Archer in "Kiss and Tell." The information provided in the section does not contain any new details about a government position held by Shannon Elizabeth. Therefore, the answer to the original question remains unchanged: the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is not provided in the given information.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that the woman who portrayed Corliss Archer in the film "Kiss and Tell," Shannon Elizabeth, did not hold any government position related to her acting role.
+Time taken: 1046.8684499263763 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3318.28it/s]
+Time taken: 0.0014493465423583984 seconds
+========================================New Item Start========================================
+Therefore, the answer is that the woman who portrayed Corliss Archer in the film "Kiss and Tell," Shannon Elizabeth, did not hold any government position related to her acting role.
+--------------------------------------------------------------------------------
+that the woman who portrayed Corliss Archer in the film "Kiss and Tell," Shannon Elizabeth, did not hold any government position related to her acting role
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 45.33
+em: 30.47
+sub_em: 48.44
+Total: 128
+
+real	17m32.131s
+user	0m46.422s
+sys	0m3.254s

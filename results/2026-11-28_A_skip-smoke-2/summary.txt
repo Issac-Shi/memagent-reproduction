@@ -1,0 +1,5 @@
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+MemoryAgent-7B-full  200  16  87.5  68.75  0  6.06  6.06  0.0  7.06  30833  1451  232
+MemoryAgent-7B-qm50  200  16  75.0  62.5  0  6.06  3.0  50.5  4.0  15246  709  119
+
+All checks passed (2 result files).

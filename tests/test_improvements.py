@@ -120,6 +120,39 @@ class TestScoring(unittest.TestCase):
         self.assertNotIn("section", s.memory_terms(mem))     # prompt words are not query terms
 
 
+class TestScorerOptions(unittest.TestCase):
+    CHUNKS = ["Document 1:\nRiver\nIt flows to the sea.",
+              "Document 2:\nKiss and Tell\nA film in which the actress portrays Corliss Archer.",
+              "Document 3:\nPortray Productions\nA river company that films the sea and the river."]
+
+    def test_stemming(self):
+        q = "Who portrayed Corliss?"
+        plain = ChunkScorer(self.CHUNKS, q).chunk_scores()
+        stem = ChunkScorer(self.CHUNKS, q, stem=True).chunk_scores()
+        self.assertEqual(plain[2], 0.0)                     # "portrayed" does not match "portray" ...
+        self.assertGreater(stem[2], 0.0)                    # ... unless both are stemmed
+        self.assertEqual(ChunkScorer(self.CHUNKS, q, stem=True).q_terms, {"portray", "corliss"})
+
+    def test_title_weight(self):
+        q = "river"
+        plain = ChunkScorer(self.CHUNKS, q).chunk_scores()
+        titled = ChunkScorer(self.CHUNKS, q, title_weight=5).chunk_scores()
+        self.assertLess(plain[0], plain[2])                 # "river" is only in the title of document 1,
+                                                            # twice in the body of document 3
+        self.assertGreater(titled[0], titled[2])            # the title of document 1 is "River"
+
+    def test_combine(self):
+        q = "Who portrays Corliss Archer?"
+        mem = "the river and the sea"
+        out = {c: ChunkScorer(self.CHUNKS, q, combine=c).chunk_scores(memory=mem) for c in ("sum", "max", "concat")}
+        self.assertTrue(all(0.0 <= x <= 2.0 for x in out["sum"]))
+        self.assertTrue(all(0.0 <= x <= 1.0 for x in out["max"]))
+        self.assertEqual(max(out["max"]), 1.0)
+        for c in ("sum", "max"):
+            self.assertGreaterEqual(out["sum"][0] + 1e-12, out["max"][0])
+        self.assertGreater(out["concat"][0], 0.0)           # memory words count in the single query
+
+
 class LoopTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

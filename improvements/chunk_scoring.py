@@ -5,11 +5,20 @@ Segments and scores
   "Document k:" paragraph plus the partial paragraphs at the chunk edges. Every segment gets a BM25 score, with
   document frequencies counted over all segments of the same question. A chunk scores as its best segment.
 
+Options (the defaults are the plain scorer above)
+  stem          reduce words to their Porter stems (needs nltk), so that "portrayed" matches "portray".
+  title_weight  count the words of a paragraph's title (the line after "Document k:", an entity name) this many
+                times instead of once; the segment length used by BM25 is unchanged.
+  combine       how the question-plus-memory query scores a segment:
+                  sum     question score and memory score, each divided by its maximum over the segments still to
+                          be read, then added;
+                  max     the larger of the two divided scores;
+                  concat  one BM25 query with the question terms and the memory terms together.
+
 Queries
   q   the question.
   qm  the question plus the current memory. Memory terms that also occur in the question or in the prompt
-      templates are dropped. The question score and the memory score of each segment are divided by their maximum
-      over the segments still to be read, then added.
+      templates are dropped; the two scores are combined as set by `combine`.
 
 Read budget
   With n chunks and target skip rate r, the loop reads n_read = n - round(r * n) chunks (at least one). At chunk i,
@@ -35,33 +44,65 @@ _WORD = re.compile(r"[a-z0-9]+")
 _HEADER = re.compile(r"Document (\d+):\n")
 
 
-def terms(text):
-    """Lower-cased alphanumeric words without stop words."""
-    return [w for w in _WORD.findall(text.lower()) if w not in STOPWORDS]
+def terms(text, stem=False):
+    """Lower-cased alphanumeric words without stop words, optionally stemmed."""
+    words = [w for w in _WORD.findall(text.lower()) if w not in STOPWORDS]
+    return [_stem(w) for w in words] if stem else words
+
+
+_STEM_CACHE = {}
+
+
+def _stem(word):
+    s = _STEM_CACHE.get(word)
+    if s is None:
+        global _STEMMER
+        if "_STEMMER" not in globals():
+            from nltk.stem import PorterStemmer
+            _STEMMER = PorterStemmer()
+        s = _STEM_CACHE[word] = _STEMMER.stem(word)
+    return s
+
+
+def _segment_terms(seg, stem, title_weight):
+    """(term counts, length) of one segment; title words are counted title_weight times."""
+    m = _HEADER.search(seg)
+    body = _HEADER.sub(" ", seg)                      # the "Document k:" header carries no content
+    tf = Counter(terms(body, stem))
+    length = sum(tf.values())
+    if m and title_weight != 1:
+        title = seg[m.end():].split("\n", 1)[0]
+        for w in terms(title, stem):
+            tf[w] += title_weight - 1
+    return tf, length
 
 
 class ChunkScorer:
     """BM25 scores of the chunks of one question."""
 
-    def __init__(self, chunk_texts, question, exclude_text="", k1=1.2, b=0.75):
+    def __init__(self, chunk_texts, question, exclude_text="", k1=1.2, b=0.75,
+                 stem=False, title_weight=1.0, combine="sum"):
+        assert combine in ("sum", "max", "concat")
+        self.stem, self.combine = stem, combine
         self.n_chunks = len(chunk_texts)
         self.seg_chunk = []                       # chunk index of each segment
-        seg_tf = []
+        seg_tf, seg_len = [], []
         for ci, text in enumerate(chunk_texts):
             for seg in text.split("\n\n"):
-                t = terms(_HEADER.sub(" ", seg))  # the "Document k:" header carries no content
-                if t:
+                tf, length = _segment_terms(seg, stem, title_weight)
+                if tf:
                     self.seg_chunk.append(ci)
-                    seg_tf.append(Counter(t))
+                    seg_tf.append(tf)
+                    seg_len.append(length)
         n_seg = len(seg_tf)
         df = Counter()
         for tf in seg_tf:
             df.update(tf.keys())
         self.idf = {w: math.log(1 + (n_seg - d + 0.5) / (d + 0.5)) for w, d in df.items()}
-        avgdl = sum(sum(tf.values()) for tf in seg_tf) / max(n_seg, 1)
+        avgdl = sum(seg_len) / max(n_seg, 1)
         self.postings = defaultdict(list)         # term -> [(segment, BM25 term weight without IDF)]
         for si, tf in enumerate(seg_tf):
-            norm = k1 * (1 - b + b * sum(tf.values()) / avgdl)
+            norm = k1 * (1 - b + b * seg_len[si] / avgdl)
             for w, f in tf.items():
                 self.postings[w].append((si, f * (k1 + 1) / (f + norm)))
         self.first_seg = [len(self.seg_chunk)] * (self.n_chunks + 1)   # first segment of chunk >= c
@@ -69,9 +110,9 @@ class ChunkScorer:
             self.first_seg[self.seg_chunk[si]] = si
         for c in range(self.n_chunks - 1, -1, -1):
             self.first_seg[c] = min(self.first_seg[c], self.first_seg[c + 1])
-        self.q_terms = set(terms(question))
+        self.q_terms = set(terms(question, stem))
         self.q_seg = self._segment_scores(self.q_terms)
-        self.exclude = set(terms(exclude_text)) | self.q_terms
+        self.exclude = set(terms(exclude_text, stem)) | self.q_terms
 
     def _segment_scores(self, query_terms):
         s = [0.0] * len(self.seg_chunk)
@@ -84,7 +125,7 @@ class ChunkScorer:
         return s
 
     def memory_terms(self, memory):
-        return set(terms(memory)) - self.exclude
+        return set(terms(memory, self.stem)) - self.exclude
 
     def chunk_scores(self, memory=None, start=0):
         """Scores of chunks start..n-1: question only if memory is None, else question plus memory."""
@@ -92,13 +133,16 @@ class ChunkScorer:
         segs = range(lo, len(self.seg_chunk))
         if memory is None:
             seg = self.q_seg
+        elif self.combine == "concat":
+            seg = self._segment_scores(self.q_terms | self.memory_terms(memory))
         else:
             m_seg = self._segment_scores(self.memory_terms(memory))
             q_max = max((self.q_seg[i] for i in segs), default=0.0)
             m_max = max((m_seg[i] for i in segs), default=0.0)
+            pick = (lambda a, b: a + b) if self.combine == "sum" else max
             seg = [0.0] * len(self.seg_chunk)
             for i in segs:
-                seg[i] = (self.q_seg[i] / q_max if q_max > 0 else 0.0) + (m_seg[i] / m_max if m_max > 0 else 0.0)
+                seg[i] = pick(self.q_seg[i] / q_max if q_max > 0 else 0.0, m_seg[i] / m_max if m_max > 0 else 0.0)
         out = [0.0] * (self.n_chunks - start)
         for i in segs:
             c = self.seg_chunk[i] - start

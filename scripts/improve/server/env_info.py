@@ -28,7 +28,7 @@ out = sys.argv[1]
 imp = sys.argv[2] if len(sys.argv) > 2 else "/root/autodl-tmp/improvements"
 author = sys.argv[3] if len(sys.argv) > 3 else "/root/autodl-tmp/MemAgent"
 
-import nltk, torch, transformers, vllm  # noqa: E401,E402
+import torch, transformers, vllm  # noqa: E401,E402
 
 info = dict(
     collected_at=datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
@@ -36,7 +36,7 @@ info = dict(
     vllm=vllm.__version__,
     torch=torch.__version__,
     transformers=transformers.__version__,
-    nltk=nltk.__version__,
+    porter_stemmer="improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
     vllm_use_v1=os.environ.get("VLLM_USE_V1"),
     gpu=sh("nvidia-smi --query-gpu=name,memory.total,driver_version,compute_cap --format=csv,noheader"),
     cpu=sh("lscpu | sed -n 's/^Model name: *//p'"),

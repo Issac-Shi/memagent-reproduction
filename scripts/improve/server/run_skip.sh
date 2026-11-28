@@ -12,7 +12,7 @@
 # SHUTDOWN_DELAY_MIN (shut the machine down that many minutes after the run), and RUN_GROUPS / LENS / CONFIGS to
 # run a subset (e.g. to re-run one configuration).
 # Expected layout: ROOT/improvements = improvements/*.py of our repository, ROOT/scripts/improve = this directory,
-# the models, data and MemAgent checkout of the reproduction. Run setup.sh once before.
+# the models, data, Python environment and MemAgent checkout of the reproduction (nothing else is installed).
 # Output: ROOT/improve_results/<RUN_ID>/{ruler_hqa_<L>/, logs/, summary.txt, env_info.json}.
 set -u
 MODE=${1:-}
@@ -102,8 +102,10 @@ precheck() {
   command -v vllm > /dev/null || { echo "✗ vllm command not found"; ok=0; }
   [ "$(python -c 'import vllm; print(vllm.__version__)' 2>/dev/null | tail -1)" = 0.8.2 ] \
     || { echo "✗ vllm is not 0.8.2"; ok=0; }
-  python -c 'from nltk.stem import PorterStemmer; assert PorterStemmer().stem("portrayed") == "portray"' 2>/dev/null \
-    || { echo "✗ nltk stemmer not available; run setup.sh"; ok=0; }
+  python -c 'import sys; sys.path.insert(0, sys.argv[1]); from porter_stemmer import PorterStemmer as P
+words = ["portrayed", "government", "served", "universities", "nationality", "composers"]
+assert [P().stem(w) for w in words] == ["portray", "govern", "serv", "univers", "nation", "compos"]' "$IMP" 2>/dev/null \
+    || { echo "✗ the Porter stemmer in $IMP does not work as expected"; ok=0; }
   [ "$(df -Pk "$ROOT" | awk 'NR==2 {print $4}')" -ge $((5 * 1024 * 1024)) ] || { echo "✗ less than 5 GB free on $ROOT"; ok=0; }
   if ! gpu_used > /dev/null 2>&1; then
     echo "✗ no GPU visible"; ok=0

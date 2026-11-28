@@ -6,7 +6,8 @@ Segments and scores
   document frequencies counted over all segments of the same question. A chunk scores as its best segment.
 
 Options (the defaults are the plain scorer above)
-  stem          reduce words to their Porter stems (needs nltk), so that "portrayed" matches "portray".
+  stem          reduce words to their Porter stems (NLTK 3.8.1's stemmer, copied into porter_stemmer.py), so that
+                "portrayed" matches "portray".
   title_weight  count the words of a paragraph's title (the line after "Document k:", an entity name) this many
                 times instead of once; the segment length used by BM25 is unchanged.
   combine       how the question-plus-memory query scores a segment:
@@ -58,7 +59,7 @@ def _stem(word):
     if s is None:
         global _STEMMER
         if "_STEMMER" not in globals():
-            from nltk.stem import PorterStemmer
+            from porter_stemmer import PorterStemmer
             _STEMMER = PorterStemmer()
         s = _STEM_CACHE[word] = _STEMMER.stem(word)
     return s

@@ -24,7 +24,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, os.path.join(REPO, "third_party", "MemAgent", "taskutils", "memory_eval"))
 from utils import normalize_answer  # noqa: E402
 
@@ -145,7 +145,9 @@ def main():
                             if k not in ("collected_at", "author_commit", "improvements_sha256")}
         lines = open(os.path.join(a.src, "logs", "run.log"), encoding="utf-8").read().splitlines()
         start = log_time(next(l for l in lines if "===== Start" in l), year)
-        end = log_time(next(l for l in reversed(lines) if "===== All done" in l or "Smoke run passed" in l), year)
+        # the last timestamped line ("All done" is written after the archive is packed, so the archived log ends
+        # with the last result line, seconds earlier)
+        end = log_time(next(l for l in reversed(lines) if re.match(r"\[\d\d-\d\d \d\d:\d\d:\d\d\]", l)), year)
     else:
         envtxt = open(os.path.join(a.src, "logs", "env.txt"), encoding="utf-8").read()
         ver = re.search(r"vllm (\S+) torch (\S+) transformers (\S+)", envtxt)

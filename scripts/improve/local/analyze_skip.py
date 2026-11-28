@@ -15,6 +15,8 @@ variation, e.g. the reproduction).
 Usage (repository root):
   python -I scripts/improve/local/analyze_skip.py <run dir> <eval dir> <HotpotQA dev parquet> <Qwen tokenizer.json>
          [--earlier <dir with ruler_hqa_<L>/<file>.jsonl>] [--json <output json>]
+<run dir> is a downloaded run directory or results/<run id>; for the latter, wall-clock times come from its
+manifest.json, which leaves out attempts that produced no results.
 """
 import argparse
 import glob
@@ -76,7 +78,12 @@ def load_run(run_dir):
         runs[(GROUP.get(prefix, prefix), L, cfg)] = dict(rows=rows, traces=traces, name=name)
     timing = defaultdict(float)
     tpath = os.path.join(run_dir, "logs", "timing.tsv")
-    if os.path.isfile(tpath):
+    mpath = os.path.join(run_dir, "manifest.json")
+    if os.path.isfile(mpath):  # results/<run>: attempts that produced nothing (e.g. a crashed server) are left out
+        for key, sec in json.load(open(mpath, encoding="utf-8")).get("eval_seconds", {}).items():
+            name, L = key.rsplit("_", 1)
+            timing[(name, int(L))] = float(sec)
+    elif os.path.isfile(tpath):
         for line in open(tpath, encoding="utf-8"):
             name, L, _, t0, t1, _, _ = line.rstrip("\n").split("\t")
             timing[(name, int(L))] += int(t1) - int(t0)

@@ -17,9 +17,10 @@ versions() {
 before=$(versions)
 echo "vllm torch transformers before: $before"
 if ! python -c 'import nltk' 2>/dev/null; then
-  source /etc/network_turbo            # AutoDL network proxy, used only for the download
-  pip install --no-deps nltk==3.8.1 || { echo "✗ pip install nltk failed"; exit 1; }
-  unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY all_proxy ALL_PROXY
+  # The server's default pip mirror (as in the reproduction's step 1), then the Tsinghua mirror; no proxy.
+  pip install --no-cache-dir --no-deps nltk==3.8.1 \
+    || pip install --no-cache-dir --no-deps nltk==3.8.1 -i https://pypi.tuna.tsinghua.edu.cn/simple \
+    || { echo "✗ pip install nltk failed"; exit 1; }
 fi
 
 python - <<'EOF' || { echo "✗ nltk check failed"; exit 1; }

@@ -7,8 +7,8 @@ alone: for each question, the n_read highest-scoring chunks under BM25 (improvem
 and the same for random skipping at the same rate (mean of 200 random draws per question).
 
 Usage (repository root):
-  python -I scripts/local/offline_skip.py <eval dir> <HotpotQA dev parquet> <Qwen tokenizer.json> [lengths]
-  e.g. python -I scripts/local/offline_skip.py downloads/hotpotqa_eval \
+  python -I scripts/improve/local/offline_skip.py <eval dir> <HotpotQA dev parquet> <Qwen tokenizer.json> [lengths]
+  e.g. python -I scripts/improve/local/offline_skip.py downloads/hotpotqa_eval \
          downloads/hotpot_dev/validation-00000-of-00001.parquet downloads/qwen_tokenizer/tokenizer.json 200 400 800
 """
 import os
@@ -16,7 +16,7 @@ import random
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path[:0] = [HERE, os.path.join(REPO, "improvements")]
 from chunk_scoring import ChunkScorer, n_reads, read_current          # noqa: E402
 from evidence import QwenTokenizer, chunk_offsets, chunk_texts, evidence_chunks, load_dev, load_json   # noqa: E402

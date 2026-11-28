@@ -16,7 +16,7 @@ The output files are named eval_<num_docs>.json, so the evaluation code can read
 output directory.
 
 Usage (repository root):
-  python -I scripts/local/build_validation.py <HotpotQA dev parquet> <test eval dir> <output dir> [num_docs ...]
+  python -I scripts/improve/local/build_validation.py <HotpotQA dev parquet> <test eval dir> <output dir> [num_docs ...]
 """
 import json
 import os

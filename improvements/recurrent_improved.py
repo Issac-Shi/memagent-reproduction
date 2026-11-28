@@ -19,7 +19,8 @@
 #   - Optional chunk skipping: a chunk with a low BM25 score is skipped without a model call, and the memory is
 #     carried over unchanged (see chunk_scoring.py). By default the scorer uses Porter stemming and counts title
 #     words three times, and the question-plus-memory query adds the normalized question and memory scores; these
-#     settings were chosen on a validation set disjoint from the test questions (scripts/local/compare_scorers.py).
+#     settings were chosen on a validation set disjoint from the test questions
+#     (scripts/improve/local/compare_scorers.py).
 #   - Optional multi-head memory (after MHM, arXiv:2607.01523): the memory is split into several heads, the model
 #     sees all of them, and each update rewrites only the head with the fewest updates so far (ties go to the
 #     lowest index); the other heads are kept unchanged.

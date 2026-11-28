@@ -9,13 +9,13 @@ For each variant, length and target skip rate we report the share of supporting 
 (sentence recall) and the share of questions with all supporting sentences in read chunks (all-evidence rate).
 
 Usage (repository root):
-  python -I scripts/local/compare_scorers.py <eval dir> <HotpotQA dev parquet> <Qwen tokenizer.json> [lengths]
+  python -I scripts/improve/local/compare_scorers.py <eval dir> <HotpotQA dev parquet> <Qwen tokenizer.json> [lengths]
 """
 import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(os.path.dirname(HERE))
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path[:0] = [HERE, os.path.join(REPO, "improvements")]
 from chunk_scoring import ChunkScorer, n_reads, read_current                                   # noqa: E402
 from evidence import QwenTokenizer, chunk_offsets, chunk_texts, load_dev, load_json, supporting_sentences  # noqa: E402

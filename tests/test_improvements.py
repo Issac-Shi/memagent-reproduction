@@ -285,6 +285,15 @@ class TestRunner(LoopTests):
                 self.assertGreater(r["prompt_tokens"], 0)
                 self.assertNotIn("context", r)
                 self.assertEqual(r["judge_sub_em"], 1.0)
+            check = [sys.executable, os.path.join(REPO, "scripts", "improve", "server", "check_run.py"),
+                     os.path.join(tmp, "results"), "--expect", str(len(NAMES)),
+                     "--eval_dir", EVAL_DIR, "--imp_dir", IMPROVE_DIR]
+            out = subprocess.run(check, capture_output=True, text=True)
+            self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+            self.assertIn("test  50  6  100.0", out.stdout)
+            with open(res, "a", encoding="utf-8") as f:              # a duplicated line must fail the check
+                f.write(json.dumps(rows[0]) + "\n")
+            self.assertEqual(subprocess.run(check, capture_output=True).returncode, 1)
 
 
 if __name__ == "__main__":

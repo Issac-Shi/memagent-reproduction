@@ -39,6 +39,8 @@ info = dict(
     nltk=nltk.__version__,
     vllm_use_v1=os.environ.get("VLLM_USE_V1"),
     gpu=sh("nvidia-smi --query-gpu=name,memory.total,driver_version,compute_cap --format=csv,noheader"),
+    cpu=sh("lscpu | sed -n 's/^Model name: *//p'"),
+    cpus_available=os.cpu_count(),
     cuda_driver=sh("nvidia-smi | grep -o 'CUDA Version: [0-9.]*'"),
     author_commit=sh(f"git -C {author} rev-parse HEAD"),
     improvements_sha256={f: sha256(os.path.join(imp, f)) for f in sorted(os.listdir(imp)) if f.endswith(".py")},

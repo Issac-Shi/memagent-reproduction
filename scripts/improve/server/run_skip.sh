@@ -8,8 +8,9 @@
 #                            run. Pre-check in the foreground, then continues in the background.
 #                            Progress: tail -n 30 <run dir>/logs/run.log
 #
-# Environment options: RUN_ID (name of the run directory), DRY_RUN=1 (print the plan only), AUTO_SHUTDOWN=1, and
-# RUN_GROUPS / LENS / CONFIGS to run a subset (e.g. to re-run one configuration).
+# Environment options: RUN_ID (name of the run directory), DRY_RUN=1 (print the plan only), AUTO_SHUTDOWN=1 with
+# SHUTDOWN_DELAY_MIN (shut the machine down that many minutes after the run), and RUN_GROUPS / LENS / CONFIGS to
+# run a subset (e.g. to re-run one configuration).
 # Expected layout: ROOT/improvements = improvements/*.py of our repository, ROOT/scripts/improve = this directory,
 # the models, data and MemAgent checkout of the reproduction. Run setup.sh once before.
 # Output: ROOT/improve_results/<RUN_ID>/{ruler_hqa_<L>/, logs/, summary.txt, env_info.json}.
@@ -26,6 +27,7 @@ SELF=$HERE/$(basename "$0")
 PORT=8000
 MAX_TRIES=3                  # a configuration with missing questions is re-run (without --force) up to 3 times
 AUTO_SHUTDOWN=${AUTO_SHUTDOWN:-0}
+SHUTDOWN_DELAY_MIN=${SHUTDOWN_DELAY_MIN:-1}   # with AUTO_SHUTDOWN=1: minutes to wait after the run (time to download)
 DRY_RUN=${DRY_RUN:-0}
 SHUTDOWN_CMD=${SHUTDOWN_CMD:-/usr/bin/shutdown}
 
@@ -122,6 +124,7 @@ if [ "${_RUN_SKIP_BG:-0}" != 1 ]; then
       "$ROOT/hotpotqa/eval_200.json" "$DATAROOT/eval_200.json" || exit 1
   else
     _RUN_SKIP_BG=1 RUN_ID=$RUN_ID RUN_GROUPS=$RUN_GROUPS LENS=$LENS CONFIGS=$CONFIGS \
+      AUTO_SHUTDOWN=$AUTO_SHUTDOWN SHUTDOWN_DELAY_MIN=$SHUTDOWN_DELAY_MIN \
       nohup bash "$SELF" "$MODE" >> "$LOG/run.out" 2>&1 &
     echo $! > "$LOG/run.pid"
     echo "✓ Pre-check passed; running in the background (PID $!)."
@@ -231,8 +234,8 @@ rm -f "$LOG/run.pid"
 cd "$ROOT/improve_results" && tar czf "$RUN_ID.tgz" "$RUN_ID"
 say "===== All done (checks: $([ $status = 0 ] && echo passed || echo FAILED)); archive: $ROOT/improve_results/$RUN_ID.tgz ====="
 if [ "$AUTO_SHUTDOWN" = 1 ]; then
-  say "Shutting down in 1 minute"
+  say "Shutting down in $SHUTDOWN_DELAY_MIN minute(s)"
   sync
-  sleep 60
+  sleep $((SHUTDOWN_DELAY_MIN * 60))
   $SHUTDOWN_CMD
 fi

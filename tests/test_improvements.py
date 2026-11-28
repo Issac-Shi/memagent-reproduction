@@ -199,6 +199,15 @@ class TestLoop(LoopTests):
                     self.assertEqual([u["chunk"] for u in trace["updates"]], read)
                     self.assertEqual(len(self.server.requests), len(read) + 1)
                     self.assertEqual(out, f"Therefore, the answer is ZEBRA{qi}.")   # the evidence chunk is read
+                    self.assertEqual((trace["config"]["skip_stem"], trace["config"]["skip_title_weight"],
+                                      trace["config"]["skip_combine"]), (True, 3.0, "sum"))
+
+    def test_skipping_plain_bm25(self):
+        item = make_item(0)
+        cfg = ri.LoopConfig(skip_query="qm", skip_rate=0.5, skip_stem=False, skip_title_weight=1.0)
+        out, trace = self.run_loop(item, cfg)
+        self.assertEqual(sum(c["read"] for c in trace["chunks"]), n_reads(len(chunks_of(item)), 0.5))
+        self.assertEqual(out, "Therefore, the answer is ZEBRA0.")
 
     def test_multihead_prompts_keep_original_blocks(self):
         def block(t, a, b):

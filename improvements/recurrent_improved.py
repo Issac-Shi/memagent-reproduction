@@ -17,7 +17,9 @@
 #   - Records each question's reading trace: which chunks were read, the memory after every update, and the
 #     tokens and time of every model call.
 #   - Optional chunk skipping: a chunk with a low BM25 score is skipped without a model call, and the memory is
-#     carried over unchanged (see chunk_scoring.py).
+#     carried over unchanged (see chunk_scoring.py). By default the scorer uses Porter stemming and counts title
+#     words three times, and the question-plus-memory query adds the normalized question and memory scores; these
+#     settings were chosen on a validation set disjoint from the test questions (scripts/local/compare_scorers.py).
 #   - Optional multi-head memory (after MHM, arXiv:2607.01523): the memory is split into several heads, the model
 #     sees all of them, and each update rewrites only the head with the fewest updates so far (ties go to the
 #     lowest index); the other heads are kept unchanged.
@@ -80,10 +82,14 @@ class LoopConfig:
     head_tokens: int = RECURRENT_MAX_NEW  # max_tokens of each memory update
     skip_query: str = "none"             # "none" (read every chunk), "q" (question), "qm" (question + memory)
     skip_rate: float = 0.0               # target share of chunks to skip
+    skip_stem: bool = True               # scorer: Porter stemming
+    skip_title_weight: float = 3.0       # scorer: paragraph title words count this many times
+    skip_combine: str = "sum"            # scorer: how the question and memory scores are combined
 
     def __post_init__(self):
         assert self.heads >= 1 and self.head_tokens >= 1
         assert self.skip_query in ("none", "q", "qm")
+        assert self.skip_combine in ("sum", "max", "concat") and self.skip_title_weight >= 1
         assert 0.0 <= self.skip_rate < 1.0
         assert self.skip_query != "none" or self.skip_rate == 0.0
 
@@ -155,7 +161,8 @@ async def async_query_llm(item, model, tokenizer, cfg=LoopConfig(), temperature=
             skipping = cfg.skip_query != "none"
             budget = n_reads(len(chunks), cfg.skip_rate) if skipping else len(chunks)
             if skipping:
-                scorer = ChunkScorer(chunks, prompt, exclude_text=PROMPT_WORDS)
+                scorer = ChunkScorer(chunks, prompt, exclude_text=PROMPT_WORDS, stem=cfg.skip_stem,
+                                     title_weight=cfg.skip_title_weight, combine=cfg.skip_combine)
                 q_scores = scorer.chunk_scores()
             for i, chunk in enumerate(chunks):
                 score, read = None, True

@@ -16,8 +16,8 @@
 # (commit ef4219b). Changes (marked "# [modified]"):
 #   - Run it from MemAgent/taskutils/memory_eval, like the original; the authors' utils package is imported from
 #     the working directory.
-#   - New --api recurrent-improved (recurrent_improved.py) with --heads, --head_tokens, --skip_query and
-#     --skip_rate. It also writes each question's reading trace to <save_dir>/traces/<save_file>.jsonl and adds
+#   - New --api recurrent-improved (recurrent_improved.py) with --heads, --head_tokens, --skip_query,
+#     --skip_rate and the scorer options --skip_stem, --skip_title_weight, --skip_combine. It also writes each question's reading trace to <save_dir>/traces/<save_file>.jsonl and adds
 #     the number of chunks, chunks read, model calls, tokens and seconds to each result line.
 #   - tiktoken is imported only for API models, the unused torch.multiprocessing import is dropped, asyncio is
 #     used where uvloop is not installed (Windows tests), and the output files are closed at the end.
@@ -79,7 +79,9 @@ def get_pred(data, args, out_file):
         from recurrent_improved import LoopConfig, async_query_llm as _query
         from utils import extract_answer
         cfg = LoopConfig(heads=args.heads, head_tokens=args.head_tokens,
-                         skip_query=args.skip_query, skip_rate=args.skip_rate)
+                         skip_query=args.skip_query, skip_rate=args.skip_rate,
+                         skip_stem=bool(args.skip_stem), skip_title_weight=args.skip_title_weight,
+                         skip_combine=args.skip_combine)
         print(f"LoopConfig: {cfg}")
         async_query_llm = functools.partial(_query, cfg=cfg)
         traced = True
@@ -205,6 +207,10 @@ if __name__ == "__main__":
     parser.add_argument("--head_tokens", type=int, default=None, help="max_tokens of each memory update (default RECURRENT_MAX_NEW)")
     parser.add_argument("--skip_query", choices=["none", "q", "qm"], default="none", help="query for chunk skipping")
     parser.add_argument("--skip_rate", type=float, default=0.0, help="target share of chunks to skip")
+    parser.add_argument("--skip_stem", type=int, choices=[0, 1], default=1, help="scorer: Porter stemming")
+    parser.add_argument("--skip_title_weight", type=float, default=3.0, help="scorer: weight of paragraph title words")
+    parser.add_argument("--skip_combine", choices=["sum", "max", "concat"], default="sum",
+                        help="scorer: how question and memory scores are combined")
     args = parser.parse_args()
     if args.head_tokens is None:  # [modified]
         from utils.envs import RECURRENT_MAX_NEW

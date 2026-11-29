@@ -16,7 +16,7 @@ Prints a table: accuracy (sub_em, strict, no answer), chunks, chunks read, share
 and wall-clock time; for multi-head files also a second table: updates that hit their max_tokens (truncated),
 updates containing memory tags (<memory_k>), median update length, and questions with a head never written.
 With --criteria, multi-head files must also pass the pre-registered format criteria of Direction 2: truncated
-updates <= max(5%, the single-memory rate of the same group and length on the test set: A 56K 7.8%), updates with
+updates <= max(5%, the single-memory rate of the same group and length on the test set: A 56K 7.8%, A 112K 17.3%), updates with
 memory tags <= 5%, questions without an answer <= 3 per 32. Exit code 1 if any check fails.
 
 Usage: python check_run.py <run dir> [--expect 128] [--expect_files N] [--eval_dir <memory_eval>] [--imp_dir <improvements>]
@@ -33,9 +33,10 @@ from collections import defaultdict
 
 NAME_RE = re.compile(r"^(full|(qm|q)(\d\d))?(h([1-9]\d?)(t([1-9]\d*))?)?$")
 GROUP = {"MemoryAgent-7B": "A", "Qwen-7B": "B"}
-# single-memory share of updates that hit max_tokens 1,024 on the test set, full read (Direction 1 traces):
-# A 28K 2.3%, A 56K 7.8%, B at most 0.1%; the truncation limit is max(5%, this)
-TRUNC_REF = {("A", 400): 7.8}
+# single-memory share of updates that hit max_tokens 1,024 on the test set, full read: A 28K 2.3%, A 56K 7.8%,
+# B at most 0.1% (Direction 1 traces); A 112K 17.3% (results/2026-11-29_A_mhm-112K, recorded before its h4 file
+# finished); the truncation limit is max(5%, this)
+TRUNC_REF = {("A", 400): 7.8, ("A", 800): 17.3}
 TAG_RE = re.compile(r"</?memory_\d")
 
 

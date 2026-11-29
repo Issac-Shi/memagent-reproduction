@@ -1,0 +1,125 @@
+{
+  "run_id": "2026-11-29_A_mhm",
+  "server_run_id": "2026-11-29_A_mhm",
+  "description": "Multi-head memory (4 heads, least recently updated head rewritten), group A: h4 (full read) and q30h4 (question-only skipping at 30%) at 56K and 28K",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "f586851",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "A",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "DATE=2026-11-29 DEADMAN_MIN=1040 STAGES=\"1 2 3 4\" bash /root/autodl-tmp/scripts/improve/run_mhm.sh (stage 3: RUN_ID=2026-11-29_A_mhm RUN_GROUPS=A LENS=\"400 200\" CONFIGS=\"h4 q30h4\" PROBE=1 FOREGROUND=1 bash /root/autodl-tmp/scripts/improve/run_skip.sh full)",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm/ruler_hqa_200 --save_file MemoryAgent-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm/ruler_hqa_200 --save_file MemoryAgent-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm/ruler_hqa_400 --save_file MemoryAgent-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm/ruler_hqa_400 --save_file MemoryAgent-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T18:49:02+08:00",
+  "end": "2026-11-29T21:44:34+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-h4_400": 4763,
+    "MemoryAgent-7B-q30h4_400": 2817,
+    "MemoryAgent-7B-h4_200": 1774,
+    "MemoryAgent-7B-q30h4_200": 1095
+  },
+  "cost": {
+    "gpu_hours": 2.926,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 6.38,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_200/MemoryAgent-7B-h4.jsonl": {
+      "n": 128,
+      "sub_em": 75.0,
+      "strict": 67.97,
+      "no_answer": 0,
+      "sha256": "5b68ae099cf701821c7f067776c68b875aed5e9739429d4c106f953bc238feb2",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-h4.jsonl",
+      "trace_sha256": "9f997f8a898be15f2dbe4aeccee1611968d6ef168c402d9b8bc1c363acdfce54"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-q30h4.jsonl": {
+      "n": 128,
+      "sub_em": 76.56,
+      "strict": 67.97,
+      "no_answer": 0,
+      "sha256": "ae071ac860bb2426d47bf01f88c89613550ddaf8a0d327391717e263175d17ba",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-q30h4.jsonl",
+      "trace_sha256": "cf0105a0cf4048625a7d1979c9a97f5db13730e6f9a464ed12241723e3203650"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-h4.jsonl": {
+      "n": 128,
+      "sub_em": 75.0,
+      "strict": 67.19,
+      "no_answer": 0,
+      "sha256": "dfef03e2a93aff572c42497f61b83366c52e6a28bbe9ac10d658068a752038c4",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-h4.jsonl",
+      "trace_sha256": "d3500e714d7f03f1ddc9dfdbffa0d54f6191453ebe80b3800a17bb1d49ed42d6"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-q30h4.jsonl": {
+      "n": 128,
+      "sub_em": 75.78,
+      "strict": 68.75,
+      "no_answer": 0,
+      "sha256": "ab954e71d59046ce004d3174f8ecba32d19c86d9067bb63a5517d789995d9928",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-q30h4.jsonl",
+      "trace_sha256": "3cb2d1c9485d7d95a25ef538774fe3da7cc1acfbe5538da2a47f4fd9a1e47af5"
+    }
+  },
+  "logs": [
+    "logs/A_200_h4.log",
+    "logs/A_200_q30h4.log",
+    "logs/A_400_h4.log",
+    "logs/A_400_q30h4.log",
+    "logs/probe.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "4be64149419ffeabe413bbb6090ff1c4b8a2ab4f558a3b4484b66f32b710e37b",
+    "probe_A_1129-184958.json": "c982f08d61439470f4c192a36e82117ed30f82d8f5775a3874036ea7d4e544bf"
+  },
+  "notes": [
+    "Before the evaluations, the fixed-prompt greedy probe of group A was identical byte for byte to the reference (probe_A_1129-160117.json of 2026-11-29_AB_mhm-val).",
+    "The baselines are the full read and q30 of group A in 2026-11-28_AB_skip; group A has one run per configuration."
+  ]
+}

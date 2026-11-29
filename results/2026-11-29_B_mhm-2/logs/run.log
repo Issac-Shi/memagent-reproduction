@@ -1,0 +1,27 @@
+[11-29 17:42:41] ===== Start full run 2026-11-29_B_mhm-2: groups B, lengths 400 200, configurations h4 q30h4 =====
+[11-29 17:42:46] Starting group B server: Qwen/Qwen2.5-7B-Instruct
+[11-29 17:43:26] Group B server ready
+[11-29 17:43:26] Group B probe: 16 fixed prompts, greedy, one at a time
+[11-29 17:43:51] Group B probe identical to the reference
+[11-29 17:43:51] Group B eval_400 h4: attempt 1 (0 results so far)
+[11-29 18:09:11] Group B eval_400 h4 done: 128/128 results
+[11-29 18:09:11] Group B eval_400 q30h4: attempt 1 (0 results so far)
+[11-29 18:27:41] Group B eval_400 q30h4 done: 128/128 results
+[11-29 18:27:41] Group B eval_200 h4: attempt 1 (0 results so far)
+[11-29 18:40:09] Group B eval_200 h4 done: 128/128 results
+[11-29 18:40:09] Group B eval_200 q30h4: attempt 1 (0 results so far)
+[11-29 18:48:48] Group B eval_200 q30h4 done: 128/128 results
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+Qwen-7B-h4  200  128  39.84  34.38  1  6.05  6.05  0.0  7.05  30696  429  748
+Qwen-7B-q30h4  200  128  47.66  44.53  0  6.05  4.05  33.0  5.05  20538  295  519
+Qwen-7B-h4  400  128  32.81  28.12  0  11.8  11.8  0.0  12.8  61635  862  1520
+Qwen-7B-q30h4  400  128  39.06  33.59  0  11.8  8.01  32.1  9.01  43527  596  1110
+
+Multi-head files (truncated and tagged: % of updates; unused_head: questions with a head never written), format criteria applied:
+name  L  heads  head_tokens  updates  truncated  tagged  no_answer  median_update_tok  unused_head
+Qwen-7B-h4  200  4  1024  775  0.0  0.1  1  57  0
+Qwen-7B-q30h4  200  4  1024  519  0.0  0.2  0  57  0
+Qwen-7B-h4  400  4  1024  1510  0.0  0.1  0  62.0  0
+Qwen-7B-q30h4  400  4  1024  1025  0.0  0.1  0  61  0
+
+All checks passed (4 result files).

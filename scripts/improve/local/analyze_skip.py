@@ -31,6 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path[:0] = [HERE, os.path.join(REPO, "third_party", "MemAgent", "taskutils", "memory_eval")]
 from evidence import QwenTokenizer, chunk_offsets, evidence_chunks, load_dev, load_json  # noqa: E402
+from mhm_metrics import cfg_sort_key, parse_cfg  # noqa: E402
 from utils import normalize_answer  # noqa: E402
 
 LABEL = {50: "7K", 100: "14K", 200: "28K", 400: "56K", 800: "112K"}
@@ -91,10 +92,8 @@ def load_run(run_dir):
 
 
 def cfg_key(cfg):
-    if cfg == "full":
-        return (0, 0, "")
-    q = "qm" if cfg.startswith("qm") else "q"
-    return (1, int(cfg[len(q):]), q)
+    """Sort key of a configuration name (full, q30, qm30, ..., h4, q30h4): see mhm_metrics.cfg_sort_key."""
+    return cfg_sort_key(cfg)
 
 
 def main():
@@ -161,9 +160,12 @@ def main():
                     delta = "—"
                 else:
                     common = [i for i in ids if full and i in full["rows"]]
-                    d, dlo, dhi, gain, loss, p = paired([full["rows"][i]["judge_sub_em"] for i in common],
-                                                        [r["rows"][i]["judge_sub_em"] for i in common])
-                    delta = f"{d:+.2f} [{dlo:+.2f}, {dhi:+.2f}] ({gain}/{loss}, p={p:.3f})"
+                    if common:
+                        d, dlo, dhi, gain, loss, p = paired([full["rows"][i]["judge_sub_em"] for i in common],
+                                                            [r["rows"][i]["judge_sub_em"] for i in common])
+                        delta = f"{d:+.2f} [{dlo:+.2f}, {dhi:+.2f}] ({gain}/{loss}, p={p:.3f})"
+                    else:  # no full read in this run directory (multi-head runs: see analyze_mhm.py)
+                        delta = "—"
                 rel = (lambda k: f" ({100 * eff[k] / base_eff[k]:.0f}%)" if base_eff and base_eff[k] else "")
                 split = (f"{100 * sum(acc_all) / len(acc_all):.1f} / "
                          f"{(100 * sum(acc_not) / len(acc_not)) if acc_not else float('nan'):.1f} (n={len(acc_not)})")
@@ -175,7 +177,8 @@ def main():
                                 completion_tokens=ctok, wall_min=wall, sentence_recall=100 * hit / tot,
                                 all_evidence=100 * allev / n))
             # question-only vs question + memory at the same rate
-            rates = sorted({cfg_key(c)[1] for c in cfgs if c != "full"})
+            rates = sorted({round(100 * parse_cfg(c)["skip_rate"]) for c in cfgs
+                            if parse_cfg(c)["skip_query"] != "none" and parse_cfg(c)["heads"] == 1})
             lines = []
             for rate in rates:
                 q, qm = runs.get((g, L, f"q{rate}")), runs.get((g, L, f"qm{rate}"))

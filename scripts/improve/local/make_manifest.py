@@ -56,10 +56,18 @@ def score(path):
 
 
 def config_args(c):
-    if c == "full":
-        return ""
-    q = "qm" if c.startswith("qm") else "q"
-    return f"--skip_query {q} --skip_rate 0.{c[len(q):]}"
+    """The arguments run_skip.sh's config_args gives a configuration name (full, q30, qm50, h4, q30h4, h4t256)."""
+    m = re.match(r"^(full|(qm|q)([0-9]{2}))?(h([1-9][0-9]?)(t([1-9][0-9]*))?)?$", c)
+    if not c or not m or (m.group(1) == "full" and m.group(4)):
+        sys.exit(f"not a configuration name: {c}")
+    out = []
+    if m.group(2):
+        out.append(f"--skip_query {m.group(2)} --skip_rate 0.{m.group(3)}")
+    if m.group(5):
+        out.append(f"--heads {m.group(5)}")
+        if m.group(7):
+            out.append(f"--head_tokens {m.group(7)}")
+    return " ".join(out)
 
 
 def copy(src, dst):

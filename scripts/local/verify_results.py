@@ -49,8 +49,11 @@ for run in sorted(os.listdir(root)):
     summary = {}
     sp = os.path.join(d, 'summary.txt')
     if os.path.isfile(sp):
-        # the first six columns (improvement runs add more columns and a closing line)
+        # the first table only, its first six columns (improvement runs add more columns, and after a blank line
+        # a multi-head table and a closing line)
         for line in open(sp, encoding='utf-8').read().splitlines()[1:]:
+            if not line.strip():
+                break
             p = line.split()
             if len(p) < 6 or not p[1].isdigit():
                 continue

@@ -1,0 +1,14 @@
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+Qwen-7B-h4  200  128  41.41  36.72  1  6.05  6.05  0.0  7.05  30694  432  753
+Qwen-7B-q30h4  200  128  44.53  40.62  0  6.05  4.05  33.0  5.05  20583  310  532
+Qwen-7B-h4  400  128  33.59  28.91  0  11.8  11.8  0.0  12.8  61640  861  1515
+Qwen-7B-q30h4  400  128  36.72  32.81  0  11.8  8.01  32.1  9.01  43443  570  1084
+
+Multi-head files (truncated and tagged: % of updates; unused_head: questions with a head never written), format criteria applied:
+name  L  heads  head_tokens  updates  truncated  tagged  no_answer  median_update_tok  unused_head
+Qwen-7B-h4  200  4  1024  775  0.0  0.0  1  55  0
+Qwen-7B-q30h4  200  4  1024  519  0.0  0.0  0  56  0
+Qwen-7B-h4  400  4  1024  1510  0.0  0.1  0  63.0  0
+Qwen-7B-q30h4  400  4  1024  1025  0.0  0.1  0  56  0
+
+All checks passed (4 result files).

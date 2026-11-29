@@ -1,0 +1,48 @@
+[11-29 16:00:32] ===== Start val run 2026-11-29_AB_mhm-val: groups A B, lengths 400 200, configurations h4 q30h4 =====
+[11-29 16:00:37] Starting group A server: BytedTsinghua-SIA/RL-MemoryAgent-7B
+[11-29 16:01:17] Group A server ready
+[11-29 16:01:17] Group A probe: 16 fixed prompts, greedy, one at a time
+[11-29 16:01:43] Group A probe recorded as the reference: /root/autodl-tmp/improve_results/probe_ref/probe_A.json
+[11-29 16:01:43] Group A eval_400 h4: attempt 1 (0 results so far)
+[11-29 16:12:42] Group A eval_400 h4 done: 16/16 results
+[11-29 16:12:42] Group A eval_400 q30h4: attempt 1 (0 results so far)
+[11-29 16:18:50] Group A eval_400 q30h4 done: 16/16 results
+[11-29 16:18:50] Group A eval_200 h4: attempt 1 (0 results so far)
+[11-29 16:22:38] Group A eval_200 h4 done: 16/16 results
+[11-29 16:22:38] Group A eval_200 q30h4: attempt 1 (0 results so far)
+[11-29 16:24:55] Group A eval_200 q30h4 done: 16/16 results
+[11-29 16:24:59] Starting group B server: Qwen/Qwen2.5-7B-Instruct
+[11-29 16:25:39] Group B server ready
+[11-29 16:25:39] Group B probe: 16 fixed prompts, greedy, one at a time
+[11-29 16:26:04] Group B probe identical to the reference
+[11-29 16:26:04] Group B eval_400 h4: attempt 1 (0 results so far)
+[11-29 16:29:25] Group B eval_400 h4 done: 16/16 results
+[11-29 16:29:25] Group B eval_400 q30h4: attempt 1 (0 results so far)
+[11-29 16:31:37] Group B eval_400 q30h4 done: 16/16 results
+[11-29 16:31:37] Group B eval_200 h4: attempt 1 (0 results so far)
+[11-29 16:33:13] Group B eval_200 h4 done: 16/16 results
+[11-29 16:33:13] Group B eval_200 q30h4: attempt 1 (0 results so far)
+[11-29 16:34:27] Group B eval_200 q30h4 done: 16/16 results
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+MemoryAgent-7B-h4  200  16  87.5  81.25  0  6.0  6.0  0.0  7.0  33420  1327  228
+MemoryAgent-7B-q30h4  200  16  81.25  75.0  0  6.0  4.0  33.3  5.0  21768  806  137
+Qwen-7B-h4  200  16  50.0  43.75  0  6.0  6.0  0.0  7.0  30678  379  96
+Qwen-7B-q30h4  200  16  37.5  31.25  0  6.0  4.0  33.3  5.0  20497  243  74
+MemoryAgent-7B-h4  400  16  87.5  81.25  0  11.75  11.75  0.0  12.75  70112  3401  659
+MemoryAgent-7B-q30h4  400  16  75.0  62.5  0  11.75  8.0  31.9  9.0  47903  2054  368
+Qwen-7B-h4  400  16  43.75  37.5  0  11.75  11.75  0.0  12.75  61506  825  201
+Qwen-7B-q30h4  400  16  31.25  25.0  0  11.75  8.0  31.9  9.0  43102  475  132
+
+Multi-head files (truncated and tagged: % of updates; unused_head: questions with a head never written), format criteria applied:
+name  L  heads  head_tokens  updates  truncated  tagged  no_answer  median_update_tok  unused_head
+MemoryAgent-7B-h4  200  4  1024  96  0.0  0.0  0  187.0  0
+MemoryAgent-7B-q30h4  200  4  1024  64  0.0  0.0  0  178.0  0
+Qwen-7B-h4  200  4  1024  96  0.0  1.0  0  49.5  0
+Qwen-7B-q30h4  200  4  1024  64  0.0  0.0  0  56.0  0
+MemoryAgent-7B-h4  400  4  1024  188  6.4  0.0  0  208.0  0
+MemoryAgent-7B-q30h4  400  4  1024  128  7.0  0.0  0  174.5  0
+Qwen-7B-h4  400  4  1024  188  0.0  0.0  0  55.0  0
+Qwen-7B-q30h4  400  4  1024  128  0.0  0.0  0  47.0  0
+
+All checks passed (8 result files).
+[11-29 16:34:31] Validation run passed

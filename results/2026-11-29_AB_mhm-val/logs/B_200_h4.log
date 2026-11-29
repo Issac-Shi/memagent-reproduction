@@ -1,0 +1,268 @@
+{'DATAROOT': '/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/data',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200', save_file='Qwen-7B-h4', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=4, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 16
+sampling data len 16
+0
+15
+LoopConfig: LoopConfig(heads=4, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/16 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+No previous memory
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memory
+</memory_4>
+
+<section>
+Document 1:
+Norman Police Department (Oklahoma)
+Norman Police Department is the primary law enforcement agency in Norman, Oklahoma. Consisting of over 180 officers and 60 
+
+...(truncated)
+
+ magazine "Modern Mechanix" and, when republished by "The Guardian" in 2013, the caption described it as being "a contraption that looks like an instrument of torture".
+
+Document 34:
+CBS Innertube
+CBS Innertube was a broadband video channel launched by CBS in May 2006. The channel offered original web-only shows, as well as rebroadcasts of CBS's regular shows. The service was only available in the United States. It was rebranded as CBS.com a year later. In 2008, under the CBS.com name, CBS began adding classic television series such as "Hawaii Five-O", "The Ed Sullivan Show" and "The Twilight Zone" to its selection (also including shows such as "Melrose Place", "MacGyver" and "", which never aired on CBS but are owned by CBS Television Distribution).
+
+Document 35:
+Amanda Billing
+Amanda Billing (born 12 April 1976 in New Zealand) is a New Zealand actress best known for her role as Doctor Sarah Potts on New Zealand soap opera "Shortland Street
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England.
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memor
+
+...(truncated)
+
+from the 1979 film "Method Man". In 1996, he won a Grammy Award for Best Rap Performance by a Duo or Group, for "I'll Be There for You/You're All I Need to Get By", with American R&B singer-songwriter Mary J. Blige.
+
+Document 69:
+John Michael Montgomery (album)
+John Michael Montgomery is the third studio album by American country music artist John Michael Montgomery. Singles released from this album include "I Can Love You Like That", "Sold (The Grundy County Auction Incident)", "No Man's Land", "Cowboy Love" and "Long as I Live". Respectively, these reached #1, #1, #3, #4, and #4 on the Hot Country Songs charts; "Sold" was also declared the Number One country song of 1995 by "Billboard".
+
+Document 70:
+Retraction
+A retraction is a public statement made about an earlier statement that withdraws, cancels, refutes, or reverses the original statement or ceases and desists from publishing the original statement. The retraction may be initiated by
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which is a wholly owned subsidiary of the British defence and aerospace company BAE Systems plc. BAE Systems Inc. operates as a semi-autonomous business unit within BAE Systems controlled at a local level by American management. The headquarters of BAE Systems Inc. are located in McLean, Virginia, United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England.
+</memory_1>
+
+<memory_2>
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientifi
+
+...(truncated)
+
+s released in December 1993 on Telstar Records. The album includes the duo's best known track, "Let's Get Ready to Rhumble", which peaked at no. 9 on the UK Singles Chart.
+
+Document 102:
+Stag Inn, Hastings
+The Stag Inn is a public house in the Old Town area of Hastings, a port and seaside resort in East Sussex, England. One of many ancient buildings on All Saints Street, the 16th-century timber-framed inn was refronted in the 18th century, but many of its original features remain. The preserved bodies of two smoke-blackened mummified cats have been displayed on a wall since their discovery in the 19th century; witchcraft has been suggested as an explanation for this "grisly sight". The inn, which claims to be Hastings' oldest surviving pub, is operated as a tied house by the Shepherd Neame Brewery, and has been listed at Grade II by English Heritage for its architectural and historical importance.
+
+Document 103:
+Asian Indoor and Martial Arts
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+Ravi Sethi worked as a computer scientist at BAE Systems Inc., whose headquarters are located in McLean, Virginia, United States.
+user:
+  6%|▋         | 1/16 [01:19<19:47, 79.20s/it] 12%|█▎        | 2/16 [01:19<07:43, 33.07s/it] 19%|█▉        | 3/16 [01:20<03:57, 18.30s/it] 38%|███▊      | 6/16 [01:21<01:02,  6.26s/it] 44%|████▍     | 7/16 [01:21<00:43,  4.87s/it]You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England.
+</memory_1>
+
+<memory_2>
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientifi
+
+...(truncated)
+
+ommons. He was the third son of the 3rd Earl of Bessborough, an Anglo-Irish peer, and the husband of Lady Barbara Ashley-Cooper, one of the co-heirs to the ancient barony by writ of Mauley (or Maulay), which superseded the feudal barony the "caput" of which was at Mulgrave Castle, Yorkshire, which barony by writ had become extinct in 1415. His son, later the second Baron, sat as Member of Parliament for Poole and Dungarvon. s of 2009 the title is held by the latter's great-great-grandson, the seventh Baron, who succeeded his uncle in 2002. He is one of the ninety elected hereditary peers that remain in the House of Lords after the passing of the House of Lords Act 1999, and sits as a Conservative. He was elected in 2005 and thereby became the first hereditary peer having succeeded to his title after the House of Lords Act of 1999, to have obtained an elective hereditary peers seat in the House of Lords. As a descendant of the third Earl of B
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+The headquarters of BAE Systems Inc., where Ravi Sethi worked as a computer scientist, are located in McLean, Virginia, United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England.
+</memory_1>
+
+<memory_2>
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientifi
+
+...(truncated)
+
+by an organization in Italy to write a story to celebrate the fifth centennial of the discovery of the American continent. This would be published in a book, together with stories by Norman Mailer and Carlos Fuentes, which would be handed out to passengers flying between Italy and Central, North and South America in 1992, the year of the fifth centennial. Amado submitted The Discovery of America by the Turks but the Italian book was never published, leaving Amado free to publish the 77-page story as a separate volume.
+
+Document 165:
+Nike Hoop Summit
+The Nike Hoop Summit is an international men's basketball all-star game sponsored by Nike, held once a year since 1995, which features the USA Basketball Men's Junior Select Team against a World Select Team of international players. The players demonstrate their skills and hope to attract attention from either NBA scouts or colleges. A number of current NBA players have participated in this event
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England. Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which is a wholly owned subsidiary of the British defence and aerospace company BAE Systems plc. The headquarters of BAE Systems Inc. are located in McLean, Virginia, United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England. Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which i
+
+...(truncated)
+
+ and first involved himself in electoral politics in high school in 1965, when he worked as a volunteer in a mayoral campaign. He received a Special Baccalaureate Degree from Brooklyn College. He is married to Debra Hicks and they have three children: Erik Martin Dilan (who represents Brooklyn in the City Council), Melissa and Nicole, and one grandchild, Daniel Martin Dilan. Dian vacations in the Catskills.
+
+Document 199:
+Parent show
+Refers to a TV series that has spawned a spin-off. For example, "Buffy the Vampire Slayer" is the parent show of "Angel".
+
+Document 200:
+The Muppets at Walt Disney World
+The Muppets at Walt Disney World is a television special starring Jim Henson's Muppets at Walt Disney World in Lake Buena Vista, Florida. The special aired on NBC as part of "The Magical World of Disney" on May 6, 1990, and turned out to be the last Muppets special that Henson would work on (he would die 10 days following its airing, on May 16).
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which is a wholly owned subsidiary of the British defence and aerospace company BAE Systems plc. The headquarters of BAE Systems Inc. are located in McLean, Virginia, United States.
+user:
+ 56%|█████▋    | 9/16 [01:24<00:25,  3.58s/it] 62%|██████▎   | 10/16 [01:25<00:17,  2.86s/it] 69%|██████▉   | 11/16 [01:25<00:11,  2.22s/it] 75%|███████▌  | 12/16 [01:25<00:06,  1.68s/it] 81%|████████▏ | 13/16 [01:26<00:04,  1.42s/it] 88%|████████▊ | 14/16 [01:27<00:02,  1.21s/it] 94%|█████████▍| 15/16 [01:28<00:01,  1.16s/it]100%|██████████| 16/16 [01:30<00:00,  1.47s/it]100%|██████████| 16/16 [01:30<00:00,  5.64s/it]
+You are presented with a problem and a previous memory that is divided into 4 parts. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Nuria Oliver is a computer scientist. She is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Vodafone's headquarters is located in London, England. Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which is a wholly owned subsidiary of the British defence and aerospace company BAE Systems plc. The headquarters of BAE Systems Inc. are located in McLean, Virginia, United States.
+</memory_1>
+
+<memory_2>
+Updated memory part 2:
+Ravi Sethi worked as a computer scientist at the American research and scientific development company BAE Systems Inc., which is a wholly owned subsidiary of the British defence and aerospace company BAE Systems plc. The headquarters of BAE Systems Inc. are located in McLean, Virginia, United States.
+</memory_2>
+
+<memory_3>
+Updated memory part 3:
+Ravi Sethi worked as a computer scientist at BAE Systems Inc., whose headquarters are located in McLean, Virginia, United States.
+</memory_3>
+
+<memory_4>
+Updated memory part 4:
+The headquarters of BAE Systems Inc., where Ravi Sethi worked as a computer scientist, are located in McLean, Virginia, United States.
+</memory_4>
+
+Your answer:
+
+assistant:
+Therefore, the answer is McLean, Virginia, United States.
+Time taken: 90.26994347572327 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3495.25it/s]
+Time taken: 0.0012753009796142578 seconds
+========================================New Item Start========================================
+Therefore, the answer is McLean, Virginia, United States.
+--------------------------------------------------------------------------------
+McLean, Virginia, United States
+--------------------------------------------------------------------------------
+Murray Hill
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 51.69
+em: 31.25
+sub_em: 50.0
+Total: 16
+
+real	1m35.733s
+user	0m11.180s
+sys	0m3.601s

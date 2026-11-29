@@ -1,0 +1,175 @@
+{
+  "run_id": "2026-11-29_AB_mhm-val",
+  "server_run_id": "2026-11-29_AB_mhm-val",
+  "description": "Multi-head memory format check on the validation set (HotpotQA dev rows disjoint from the test questions): groups A and B, first 16 questions at 56K and 28K, h4 and q30h4; passed the pre-registered format criteria",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "f586851",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "AB",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "PROBE=1 AUTO_SHUTDOWN=0 bash /root/autodl-tmp/scripts/improve/run_skip.sh val",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000",
+      "B": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/Qwen2.5-7B-Instruct --served-model-name Qwen/Qwen2.5-7B-Instruct --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200 --save_file MemoryAgent-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200 --save_file MemoryAgent-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200 --save_file Qwen-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200 --save_file Qwen-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_400 --save_file MemoryAgent-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_400 --save_file MemoryAgent-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_400 --save_file Qwen-7B-h4 --n_proc 256 --heads 4",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 400 --save_dir /root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_400 --save_file Qwen-7B-q30h4 --n_proc 256 --skip_query q --skip_rate 0.30 --heads 4"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/data",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T16:00:32+08:00",
+  "end": "2026-11-29T16:34:31+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-h4_400": 659,
+    "MemoryAgent-7B-q30h4_400": 368,
+    "MemoryAgent-7B-h4_200": 228,
+    "MemoryAgent-7B-q30h4_200": 137,
+    "Qwen-7B-h4_400": 201,
+    "Qwen-7B-q30h4_400": 132,
+    "Qwen-7B-h4_200": 96,
+    "Qwen-7B-q30h4_200": 74
+  },
+  "cost": {
+    "gpu_hours": 0.566,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 1.23,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 16,
+  "results": {
+    "ruler_hqa_200/MemoryAgent-7B-h4.jsonl": {
+      "n": 16,
+      "sub_em": 87.5,
+      "strict": 81.25,
+      "no_answer": 0,
+      "sha256": "7847660c2d6861909f59062726fbbd3f0989e7e462b9540fdd7e3b058a489365",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-h4.jsonl",
+      "trace_sha256": "069c78c18492ddccc2297ff1985c67c53d09a63e88056bb0aadaa33c0e390042"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-q30h4.jsonl": {
+      "n": 16,
+      "sub_em": 81.25,
+      "strict": 75.0,
+      "no_answer": 0,
+      "sha256": "c55dc747385c904bd3b615546c4cfe3c7ad4aa7cea46f1ca7573a9c6232924b8",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-q30h4.jsonl",
+      "trace_sha256": "4f1d26ef876951980c0957b8a3d9cb7d6eda44f2b6172d94ccbab39b81286ec3"
+    },
+    "ruler_hqa_200/Qwen-7B-h4.jsonl": {
+      "n": 16,
+      "sub_em": 50.0,
+      "strict": 43.75,
+      "no_answer": 0,
+      "sha256": "fff72728c3e6f98471275b2ff66819eddf345c2218c42f1b3987b34f6e20b420",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-h4.jsonl",
+      "trace_sha256": "ed08fe07c83f5ef715c3a0090eddf7177f191478bdc4a2e0eb0a9c045604c752"
+    },
+    "ruler_hqa_200/Qwen-7B-q30h4.jsonl": {
+      "n": 16,
+      "sub_em": 37.5,
+      "strict": 31.25,
+      "no_answer": 0,
+      "sha256": "2566f9c944152973da7a5cb52c3b224e1854e278f66d1b7e0df2a6c316c20c0a",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-q30h4.jsonl",
+      "trace_sha256": "3ee5019e0614b6fc3418668bc29b85562acc4ad689b8fc94a0a57b8404a278e1"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-h4.jsonl": {
+      "n": 16,
+      "sub_em": 87.5,
+      "strict": 81.25,
+      "no_answer": 0,
+      "sha256": "759e8dce92de2bcab4ba969088654d46b1ee058bb02ba5d1ad52ee2c8ee2de5d",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-h4.jsonl",
+      "trace_sha256": "7ad7e945a1e86c12ea0813acf2ec12accc0023e36b06b03289247c47ec474821"
+    },
+    "ruler_hqa_400/MemoryAgent-7B-q30h4.jsonl": {
+      "n": 16,
+      "sub_em": 75.0,
+      "strict": 62.5,
+      "no_answer": 0,
+      "sha256": "a8081be613c441bd114ebbd627bb56380d99908118c0a0f308bbc86821c8a537",
+      "trace": "ruler_hqa_400/traces/MemoryAgent-7B-q30h4.jsonl",
+      "trace_sha256": "f62bb3e1cc9519dc694c0bd249ec4148ea46cd38613a9bfc6baf4f6da19ac9ac"
+    },
+    "ruler_hqa_400/Qwen-7B-h4.jsonl": {
+      "n": 16,
+      "sub_em": 43.75,
+      "strict": 37.5,
+      "no_answer": 0,
+      "sha256": "51e89949154b6ea492723c6e522846cdbde7bf29012075c0cb2df69d5665d168",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-h4.jsonl",
+      "trace_sha256": "6a9cfd538c8ee7feef87ae208fcd713012a6dc031a58f3f9cc3c10e55ac4ff28"
+    },
+    "ruler_hqa_400/Qwen-7B-q30h4.jsonl": {
+      "n": 16,
+      "sub_em": 31.25,
+      "strict": 25.0,
+      "no_answer": 0,
+      "sha256": "9aede6440750a0e2828597c54c16049c9f9afb67fffff331434af59a9d5cebde",
+      "trace": "ruler_hqa_400/traces/Qwen-7B-q30h4.jsonl",
+      "trace_sha256": "f9e6b580825acf2db1e3d74846d73fce8e75f4dd1a297c7427240e151f5cd751"
+    }
+  },
+  "logs": [
+    "logs/A_200_h4.log",
+    "logs/A_200_q30h4.log",
+    "logs/A_400_h4.log",
+    "logs/A_400_q30h4.log",
+    "logs/B_200_h4.log",
+    "logs/B_200_q30h4.log",
+    "logs/B_400_h4.log",
+    "logs/B_400_q30h4.log",
+    "logs/probe.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "6f86a4fc0afe443148150d0ef6fa09c0086d284531bb6735170e6c3ea96e642d",
+    "probe_A_1129-160117.json": "c982f08d61439470f4c192a36e82117ed30f82d8f5775a3874036ea7d4e544bf",
+    "probe_B_1129-162539.json": "6f37b19543dd0b11d09e723f4d410da2a5b2328d3821818bbb9c7cc6008f8ab7"
+  },
+  "notes": [
+    "Validation questions: downloads/hotpotqa_val (scripts/local/build_validation.py), the first 16 of eval_400.json and eval_200.json, copied into the run directory's data/.",
+    "Group A's fixed-prompt probe was recorded here as the reference for later group-A runs; group B's was identical to probe_842.json."
+  ]
+}

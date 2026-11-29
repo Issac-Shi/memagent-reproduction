@@ -1,0 +1,180 @@
+{'DATAROOT': '/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/data',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_200', save_file='MemoryAgent-7B-q30h4', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 16
+sampling data len 16
+0
+15
+LoopConfig: LoopConfig(heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/16 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+No previous memory
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memory
+</memory_4>
+
+<section>
+Document 1:
+Norman Police Department (Oklahoma)
+Norman Police Department is the primary law enforcement agency in Norman, Oklahoma. Consisting of over 180 officers and 60 
+
+...(truncated)
+
+ magazine "Modern Mechanix" and, when republished by "The Guardian" in 2013, the caption described it as being "a contraption that looks like an instrument of torture".
+
+Document 34:
+CBS Innertube
+CBS Innertube was a broadband video channel launched by CBS in May 2006. The channel offered original web-only shows, as well as rebroadcasts of CBS's regular shows. The service was only available in the United States. It was rebranded as CBS.com a year later. In 2008, under the CBS.com name, CBS began adding classic television series such as "Hawaii Five-O", "The Ed Sullivan Show" and "The Twilight Zone" to its selection (also including shows such as "Melrose Place", "MacGyver" and "", which never aired on CBS but are owned by CBS Television Distribution).
+
+Document 35:
+Amanda Billing
+Amanda Billing (born 12 April 1976 in New Zealand) is a New Zealand actress best known for her role as Doctor Sarah Potts on New Zealand soap opera "Shortland Street
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nuria Oliver is a computer scientist who is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Previously, she was Scientific Director at Telefónica and a researcher at Microsoft Research. However, there is no mention of Ravi Sethi or any specific company's headquarters location. The section does provide information about Tempe, Arizona, which is a city in Maricopa County, Arizona, United States, with a population of 161,719. The section also mentions that Franz Josef Och is a German computer scientist who is currently working at Grail (an Illumina company) as Head of Data Science. Prior to this, he was Chief Data Scientist at Human Longevity Inc., and earlier worked for Google as a Distinguished Research Scientist and head of machine translation based at Google's Mountain View, California, headquarters south of San Francisco. However, there is no information connecting Ravi Sethi to any of these locations.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nuria Oliver is a computer scientist who is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Previou
+
+...(truncated)
+
+s released in December 1993 on Telstar Records. The album includes the duo's best known track, "Let's Get Ready to Rhumble", which peaked at no. 9 on the UK Singles Chart.
+
+Document 102:
+Stag Inn, Hastings
+The Stag Inn is a public house in the Old Town area of Hastings, a port and seaside resort in East Sussex, England. One of many ancient buildings on All Saints Street, the 16th-century timber-framed inn was refronted in the 18th century, but many of its original features remain. The preserved bodies of two smoke-blackened mummified cats have been displayed on a wall since their discovery in the 19th century; witchcraft has been suggested as an explanation for this "grisly sight". The inn, which claims to be Hastings' oldest surviving pub, is operated as a tied house by the Shepherd Neame Brewery, and has been listed at Grade II by English Heritage for its architectural and historical importance.
+
+Document 103:
+Asian Indoor and Martial Arts
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Ravi Sethi is a computer scientist who is retired from Bell Labs and is the president of Avaya Labs Research. It also states that MTV, an American cable and satellite television channel, is headquartered in New York City. However, there is no mention of Bell Labs or Avaya Labs Research's headquarters location. The section does provide information about New York City, which is a city, and is the headquarters of MTV, an American cable and satellite television channel. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in New York City.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nuria Oliver is a computer scientist who is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Previou
+
+...(truncated)
+
+ommons. He was the third son of the 3rd Earl of Bessborough, an Anglo-Irish peer, and the husband of Lady Barbara Ashley-Cooper, one of the co-heirs to the ancient barony by writ of Mauley (or Maulay), which superseded the feudal barony the "caput" of which was at Mulgrave Castle, Yorkshire, which barony by writ had become extinct in 1415. His son, later the second Baron, sat as Member of Parliament for Poole and Dungarvon. s of 2009 the title is held by the latter's great-great-grandson, the seventh Baron, who succeeded his uncle in 2002. He is one of the ninety elected hereditary peers that remain in the House of Lords after the passing of the House of Lords Act 1999, and sits as a Conservative. He was elected in 2005 and thereby became the first hereditary peer having succeeded to his title after the House of Lords Act of 1999, to have obtained an elective hereditary peers seat in the House of Lords. As a descendant of the third Earl of B
+</section>
+
+Updated memory part 3:
+
+assistant:
+  6%|▋         | 1/16 [01:40<25:05, 100.34s/it] 12%|█▎        | 2/16 [01:52<11:22, 48.72s/it]  19%|█▉        | 3/16 [01:55<05:58, 27.57s/it] 25%|██▌       | 4/16 [01:56<03:27, 17.31s/it] 38%|███▊      | 6/16 [01:57<01:21,  8.16s/it] 50%|█████     | 8/16 [02:00<00:43,  5.44s/it] 56%|█████▋    | 9/16 [02:02<00:32,  4.68s/it] 62%|██████▎   | 10/16 [02:03<00:21,  3.66s/it] 69%|██████▉   | 11/16 [02:04<00:14,  2.98s/it] 75%|███████▌  | 12/16 [02:06<00:10,  2.61s/it] 88%|████████▊ | 14/16 [02:07<00:03,  1.75s/it] 94%|█████████▍| 15/16 [02:10<00:02,  2.07s/it]100%|██████████| 16/16 [02:11<00:00,  1.66s/it]100%|██████████| 16/16 [02:11<00:00,  8.19s/it]
+Updated memory part 3:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs (formerly named AT&T Bell Laboratories, Bell Telephone Laboratories and Bell Labs) is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey, in addition to other laboratories around the rest of the United States and in other countries. Since Ravi Sethi is a computer scientist who is retired from Bell Labs and is the president of Avaya Labs Research, it can be inferred that the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nuria Oliver is a computer scientist who is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Previou
+
+...(truncated)
+
+by an organization in Italy to write a story to celebrate the fifth centennial of the discovery of the American continent. This would be published in a book, together with stories by Norman Mailer and Carlos Fuentes, which would be handed out to passengers flying between Italy and Central, North and South America in 1992, the year of the fifth centennial. Amado submitted The Discovery of America by the Turks but the Italian book was never published, leaving Amado free to publish the 77-page story as a separate volume.
+
+Document 165:
+Nike Hoop Summit
+The Nike Hoop Summit is an international men's basketball all-star game sponsored by Nike, held once a year since 1995, which features the USA Basketball Men's Junior Select Team against a World Select Team of international players. The players demonstrate their skills and hope to attract attention from either NBA scouts or colleges. A number of current NBA players have participated in this event
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs (formerly named AT&T Bell Laboratories, Bell Telephone Laboratories and Bell Labs) is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey, in addition to other laboratories around the rest of the United States and in other countries. Since Ravi Sethi is a computer scientist who is retired from Bell Labs and is the president of Avaya Labs Research, it can be inferred that the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey. The section also mentions that Pharma Medica Research Inc. is an American research and development company that works with pharmaceutical companies and performs clinical trials in the pharmaceutical and biotechnology industry. The company is based in Toronto, Canada with headquarters in Mississauga, Ontario. However, this information does not affect the location of the headquarters of Nokia Bell Labs. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem and a previous memory that is divided into 4 parts. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nuria Oliver is a computer scientist who is Director of Data Science Research at Vodafone and Chief Data Scientist at DataPop Alliance. Previously, she was Scientific Director at Telefónica and a researcher at Microsoft Research. However, there is no mention of Ravi Sethi or any specific company's headquarters location. The section does provide information about Tempe, Arizona, w
+
+...(truncated)
+
+n to other laboratories around the rest of the United States and in other countries. Since Ravi Sethi is a computer scientist who is retired from Bell Labs and is the president of Avaya Labs Research, it can be inferred that the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey. The section also mentions that Pharma Medica Research Inc. is an American research and development company that works with pharmaceutical companies and performs clinical trials in the pharmaceutical and biotechnology industry. The company is based in Toronto, Canada with headquarters in Mississauga, Ontario. However, this information does not affect the location of the headquarters of Nokia Bell Labs. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+</memory_4>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Murray Hill, New Jersey.
+Time taken: 131.10618686676025 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3816.47it/s]
+Time taken: 0.0010707378387451172 seconds
+========================================New Item Start========================================
+Therefore, the answer is Murray Hill, New Jersey.
+--------------------------------------------------------------------------------
+Murray Hill, New Jersey
+--------------------------------------------------------------------------------
+Murray Hill
+--------------------------------------------------------------------------------
+1.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 78.31
+em: 68.75
+sub_em: 81.25
+Total: 16
+
+real	2m16.380s
+user	0m11.657s
+sys	0m3.300s

@@ -1,0 +1,401 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=800, save_dir='/root/autodl-tmp/improve_results/2026-12-08_A_skip-112K/ruler_hqa_800', save_file='MemoryAgent-7B-q50', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+A Kiss for Corliss
+A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. It stars Shirley Temple in her final starring role as well as her final film appearance. It is a sequel to the 1945 film "Kiss and Tell". "A Kiss for Corliss" was retitled "Almost a Bride" before release and this title appears in the title sequence. The film was released on November 25, 1949, by United Artists.
+
+Docum
+
+...(truncated)
+
+lan Conservatory. She made her Metropolitan Opera debut in 1995 as Micaela in "Carmen" and has gone on to sing in over 80 performances there including Donna Elvira in "Don Giovanni", Fiordiligi in "Così fan tutte", Angelica in "Suor Angelica", Desdemona in "Otello", the title role in "Luisa Miller", Amelia in "Simon Boccanegra", Vitellia in "La clemenza di Tito" and Alicia Ford in "Falstaff".
+
+Document 37:
+The Lego Ninjago Movie
+The Lego Ninjago Movie is a 2017 3D computer-animated action comedy martial arts film produced by Warner Animation Group. Co-directed by Charlie Bean, Paul Fisher and Bob Logan, the film was co-written by Logan, Fisher, William Wheeler, Tom Wheeler, Jared Stern and John Whittington. The film stars the voices of Dave Franco, Justin Theroux, Fred Armisen, Abbi Jacobson, Olivia Munn, Kumail Nanjiani, Michael Peña, Zach Woods and Jackie Chan. The story within a story focuses on Lloyd Garmadon, a teenage ninja, as he attempts to
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided does not contain any specific information about the woman who portrayed Corliss Archer in the film Kiss and Tell or her government position. However, it does mention that "A Kiss for Corliss" is a 1949 American comedy film, which is a sequel to "Kiss and Tell." The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided does not contain any specific information about the woman who portrayed Corliss Archer in the film Kiss and Tell or her government position. However, it does mention that "A Kiss for Corliss" is a 1949 American comedy film, which is a sequel to "Kiss and Tell." The section does not provide the name of the actress who portrayed Corliss Archer, nor does it men
+
+...(truncated)
+
+s metafiction, including real-time intrusions by the narrator who explicitly sets the novel in a "parallel" Chicago.
+
+Document 146:
+The Human Life Review
+The Human Life Review is a quarterly journal published by the Human Life Foundation since 1975. It is devoted to explorations of life issues, primarily abortion, as well as neonaticide, medical genetics, prenatal testing, human cloning, fetal tissue experimentation, euthanasia and assisted suicide, and also publishes articles dealing with more general questions of family and society. It was founded by James Patrick McFadden, formerly associate publisher of "National Review", who had also founded the Human Life Foundation, and is now edited by his daughter, Maria McFadden. It was launched from the offices of "National Review", with the support of William F. Buckley.
+
+Document 147:
+The Lion King
+The Lion King is a 1994 American animated epic musical film produced by Walt Disney Feature Animation and
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided does not contain any specific information about the woman who portrayed Corliss Archer in the film Kiss and Tell or her government position. However, it does mention that "A Kiss for Corliss" is a 1949 American comedy film, which is a sequel to "Kiss and Tell." The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section also mentions that Elizabeth M. Ramsey was an American physician, placentologist, and embryologist, but there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided does not contain any specific information about the woman who portrayed Corliss Archer in the film Kiss and Tell or her government position. However, it does mention that "A Kiss for Corliss" is a 1949 American comedy film, which is a sequel to "Kiss and Tell." The section does not provide the name of the actress who portrayed Corliss Archer, nor does it men
+
+...(truncated)
+
+teams, which took him to Malaysia to Perlis F.C for his first international trials. He came to Ghana to continue his career and later landed a big contract in Thailand Premiere League. His speed, pace and skills made him break into the first team. He was awarded players player of his team on his first season in the Thai Premieer League
+
+Document 212:
+Sean Tully
+Sean Tully is a fictional character from the British ITV soap opera, "Coronation Street". Portrayed by Antony Cotton, the character first appeared on 13 July 2003 for one episode, before returning full-time on 12 April 2004.
+
+Document 213:
+Colin Kaepernick
+Colin Rand Kaepernick ( ; born November 3, 1987) is an American football quarterback who is currently a free agent. Kaepernick played college football at the University of Nevada, where he was named the Western Athletic Conference (WAC) Offensive Player of the Year twice and became the only player in NCAA Division I FBS history to amass 10
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Shannyn Sossamon is an American actress and musician who has appeared in several films, including "Kiss Kiss Bang Bang" (2005) and "The Holiday" (2006). However, there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section also mentions that Elizabeth M. Ramsey was an American physician, placentologist, and embryologist, but there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Shannyn Sossamon is an American actress and musician who has appeared in several films, including "Kiss Kiss Bang Bang" (2005) and "The Holiday" (2006). However, there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section also mentions that Elizabeth M. Ramsey was an American physician, placentolo
+
+...(truncated)
+
+ James MacArthur.
+
+Document 281:
+Destroy the Opposition
+Destroy the Opposition is the third album by the Maryland, USA, death metal band Dying Fetus. It was produced by the band and Steve Carr. This album marks a change in Dying Fetus's direction, with political themes becoming dominant, which has continued in all of their subsequent albums.
+
+Document 282:
+Rogers baronets
+The Rogers Baronetcy, of Wisdome in the County of Devon, was a title in the Baronetage of England. It was created in 1699 for John Rogers, a merchant and Member of Parliament for Plymouth. His son, the second Baronet, and grandson, the third Baronet, also represented Plymouth in Parliament. The latter was childless and was succeeded by his younger brother, the fourth Baron. He was a Captain in the Royal Navy. His son, the fifth Baronet, sat as Member of Parliament for Plymouth. He was succeeded by his eldest son, the sixth Baronet. He sat as Member of Parliament for Callington and
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Shannyn Sossamon is an American actress and musician who has appeared in several films, including "Kiss Kiss Bang Bang" (2005) and "The Holiday" (2006). However, there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section also mentions that Elizabeth M. Ramsey was an American physician, placentologist, and embryologist, but there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section does, however, mention that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Shannyn Sossamon is an American actress and musician who has appeared in several films, including "Kiss Kiss Bang Bang" (2005) and "The Holiday" (2006). However, there is no information connecting her to the role of Corliss Archer in the film Kiss and Tell. The section also mentions that Elizabeth M. Ramsey was an American physician, placentolo
+
+...(truncated)
+
+neighborhoods Orangery, Santa Luzia and Boa Vista Jardim Catarina.
+
+Document 378:
+Cherokee Heritage Center
+The Cherokee Heritage Center is a non-profit historical society and museum campus that seeks to preserve the historical and cultural artifacts, language, and traditional crafts of the Cherokee. The Heritage center also hosts the central genealogy database and genealogy research center for the Cherokee People. The Heritage Center is located on the site of the mid-19th century Cherokee Seminary building in Park Hill, Oklahoma, a suburb of Tahlequah, and was constructed near the old structure. It is a unit of the Cherokee National Historical Society and is sponsored by the Cherokee Nation, the United Keetoowah Band of Cherokee Indians, and other area tribes. The center was originally known as Tsa-La-Gi but is now known as the Cherokee Heritage Center.
+
+Document 379:
+Evolution (Paul van Dyk album)
+Evolution is the sixth studio album by Paul van Dy
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Gayle Chaneyfield-Jenkins is an American politician in Newark, New Jersey, serving on the Municipal Council of Newark. She had previously served from 1995 to 2006, and ran on the slate of Ras J. Baraka, a candidate in the 2014 Newark mayoral election, for the city's Central Ward. She was sworn in on July 1, 2014. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section does, however, mention that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Gayle Chaneyfield-Jenkins is an American politician in Newark, New Jersey, serving on the Municipal Council of Newar
+
+...(truncated)
+
+ 2011, it was announced that Series 3 would begin airing on 8 February 2011. Similar to series 2, this series was split into two airing blocks with a hiatus in the middle.
+
+Document 490:
+Chaerophyllum elegans
+Chaerophyllum elegans is a flowering plant species in the genus "Chaerophyllum" found in the Alps from Switzerland, France and Italy.
+
+Document 491:
+Bald Knob Cross
+Bald Knob Cross, officially known as the Bald Knob Cross of Peace, is a large white cross located in Alto Pass, Illinois, United States. The structure is 111 ft tall. The base of the cross is 1,034 feet above sea level and overlooks the Shawnee National Forest. Originally completed in 1963, the cross itself stands 111 feet tall, is 22 feet square at the base, 16 feet square at the top and its arms extend 63 feet horizontally. The exterior white panels covering the cross are 4-inch architectural flat insulated metal panels while the base portion is covered in granite approximately 4
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Gayle Chaneyfield-Jenkins is an American politician in Newark, New Jersey, serving on the Municipal Council of Newark. She had previously served from 1995 to 2006, and ran on the slate of Ras J. Baraka, a candidate in the 2014 Newark mayoral election, for the city's Central Ward. She was sworn in on July 1, 2014. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section does, however, mention that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+The section also mentions that Meet Corliss Archer is a program that ran from January 7, 1943 to September 30, 1956, and that Bill Pullman is an American actor who has starred in several films and television shows. However, there is no information connecting Bill Pullman to a specific government position. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Gayle Chaneyfield-Jenkins is an American politician in Newark, New Jersey, serving on the Municipal Council of Newar
+
+...(truncated)
+
+comedian, known for his gruff voice and for his work as Bender from the television show "Futurama", Jake the Dog on "Adventure Time", and Marcus Fenix in the hit Xbox video game "Gears Of War". Other voice-over roles of his include Dr. Drakken and Motor Ed on "Kim Possible", Brother Blood on "Teen Titans", Aquaman in "", Rico in "The Penguins of Madagascar", and Ogre In "", Niblet on "Pound Puppies", the Scotsman on "Samurai Jack", and Shnitzel on "Chowder".
+
+Document 530:
+Samuel Brenton
+Samuel Brenton (November 22, 1810 – March 29, 1857) was a U.S. Representative from Indiana; born in Gallatin County, Kentucky. Attended the public schools; was ordained to the Methodist ministry in 1830 and served as a minister; located at Danville, Indiana., in 1834 because of ill health, and studied law; member of the Indiana General Assembly in the Indiana House of Representatives (1838–1841); in 1841, returned to the ministry and served at Crawfordsville, Perry
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". This information suggests that Janet Waldo may have been involved in a government position related to her work, but the specific position is not mentioned. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor. However, there is no information connecting Janet Waldo to this position. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is be
+
+...(truncated)
+
+anetti (born July 23, 1947) is an American actor best known for his role as Orville Wilbur Richard "Rick" Wright on the long-running CBS television series "Magnum P.I." which starred Tom Selleck as the title character. He also starred as Maj. Pappy Boyington's (played by Robert Conrad) pilot partner 1LT Robert A. "Bob/Bobby" Boyle in "Baa Baa Black Sheep".
+
+Document 568:
+Fictional portrayals of psychopaths
+Fictional portrayals of psychopaths, or sociopaths, are some of the most notorious in film and literature but may only vaguely or partly relate to the concept of psychopathy, which is itself used with varying definitions by mental health professionals, criminologists and others. The character may be identified as a diagnosed/assessed psychopath or sociopath within the fictional work itself, or by its creator when discussing their intentions with the work, which might be distinguished from opinions of audiences or critics based only on a character
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". This information suggests that Janet Waldo may have been involved in a government position related to her work, but the specific position is not mentioned. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor. However, there is no information connecting Janet Waldo to this position. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. This information is relevant to the context of the show, but does not affect the answer to the problem.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is be
+
+...(truncated)
+
+version of the album, and has not been released in any other territories. The music video for the song features Carter performing the song with the backdrop of a motorway system. The music video also featured Canadian pop star Shawn Desman, who co-wrote the song. The single peaked at #2 on the Canadian Singles Chart, based entirely on download sales. Carter ran a competition for amateur mixers to remix the track, with the winning remixer earning $1500 and their remix appearing on Carter's remix album, "I'm Taking Off: Relaunched and Remixed".
+
+Document 606:
+Marquess Camden
+Marquess Camden is a title in the Peerage of the United Kingdom. It was created in 1812 for the politician John Pratt, 2nd Earl Camden. The Pratt family descends from Sir John Pratt, Lord Chief Justice from 1718 to 1725. His third son from his second marriage, Sir Charles Pratt, was also a prominent lawyer and politician and served as Lord Chancellor between 1766 and 1770. In 176
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". This information suggests that Janet Waldo may have been involved in a government position related to her work, but the specific position is not mentioned. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British governmen
+
+...(truncated)
+
+itions she may have held. The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. This information is relevant to the context of the show, but does not affect the answer to the problem. The section also mentions that Leslie Barbara Knope, portrayed by Amy Poehler, serves as Deputy Director of the Parks and Recreation Department of the fictional city of Pawnee, Indiana. This information suggests that Amy Poehler, who may have portrayed Corliss Archer in another context, could potentially hold a government position, but the specific position is not mentioned. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is be
+
+...(truncated)
+
+w Zealand sports teams, such as the cricket team, the Silver Ferns and the All Blacks, use similar silver fern flags as part of their official merchandise. The All Whites association football team use a white background and a black version of the fern.
+
+Document 671:
+Complete Works of Shakespeare
+Complete Works of William Shakespeare is the standard name given to any volume containing all the plays and poems of William Shakespeare. Some editions include several works which were not completely of Shakespeare's authorship (collaborative writings), such as "The Two Noble Kinsmen", a collaboration with John Fletcher, "Pericles, Prince of Tyre" or "Edward III".
+
+Document 672:
+New York City Ballet
+New York City Ballet (NYCB) is a ballet company founded in 1948 by choreographer George Balanchine and Lincoln Kirstein. Léon Barzin was the company's first music director. Balanchine and Jerome Robbins are considered the founding choreographers of the company.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". This information suggests that Janet Waldo may have been involved in a government position related to her work, but the specific position is not mentioned. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British governmen
+
+...(truncated)
+
+the context of the show, but does not affect the answer to the problem. The section also mentions that Leslie Barbara Knope, portrayed by Amy Poehler, serves as Deputy Director of the Parks and Recreation Department of the fictional city of Pawnee, Indiana. This information suggests that Amy Poehler, who may have portrayed Corliss Archer in another context, could potentially hold a government position, but the specific position is not mentioned. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section also mentions that David Devine is a film director and producer, and that he has been the CEO of both public and private companies. This information is relevant to the context of the show, but does not affect the answer to the problem. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is be
+
+...(truncated)
+
+evelopment and in deployed products in the field, such as the entertainment systems on the Airbus A380s and Delta's Boeing 767.
+
+Document 775:
+Soul to Preach To
+"Soul to Preach To" is the first single released from Fuel's album "Puppet Strings". It is also the first single released featuring original lead singer Brett Scallions since Fuel's 2003 studio album "Natural Selection".
+
+Document 776:
+Higher (The Overtones album)
+Higher is the second studio album by the five-piece British-Irish doo-wop boy band The Overtones. The album was released on October 1, 2012 in the UK via Rhino Entertainment. The album was preceded by the release of the lead single, "Loving the Sound". The band worked with a number of well-known producers on the album, including Trevor Horn, Walter Afanasieff and Steve Robson, as well as production team Future Cut, who produced most of the original tracks on the album.
+
+Document 777:
+King Crimson Live in Mainz
+King Crimson Live in
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". This information suggests that Janet Waldo may have been involved in a government position related to her work, but the specific position is not mentioned. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British governmen
+
+...(truncated)
+
+This information is relevant to the context of the show, but does not affect the answer to the problem. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003. Certain functions of the Lord Chancellor which related to the Lord Chancellor's Department were transferred to the Secretary of State. At a later date further functions were also transferred to the Secretary of State for Constitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister. This information is relevant to the context of the show, but does not affect the answer to the problem. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+user:
+  1%|          | 1/128 [1:17:42<164:29:17, 4662.66s/it]  2%|▏         | 2/128 [1:17:50<67:21:41, 1924.62s/it]   2%|▏         | 3/128 [1:17:56<36:24:04, 1048.35s/it]  4%|▍         | 5/128 [1:18:19<15:45:48, 461.37s/it]   5%|▍         | 6/128 [1:18:32<11:15:34, 332.25s/it]  5%|▌         | 7/128 [1:18:40<7:59:48, 237.92s/it]   6%|▋         | 8/128 [1:18:53<5:43:18, 171.66s/it]  8%|▊         | 10/128 [1:18:53<3:03:36, 93.36s/it]  9%|▊         | 11/128 [1:19:03<2:22:00, 72.82s/it]  9%|▉         | 12/128 [1:19:18<1:52:04, 57.97s/it] 10%|█         | 13/128 [1:19:19<1:21:07, 42.33s/it] 12%|█▏        | 15/128 [1:19:43<54:52, 29.14s/it]   12%|█▎        | 16/128 [1:19:43<41:34, 22.27s/it] 13%|█▎        | 17/128 [1:20:05<40:55, 22.12s/it] 15%|█▍        | 19/128 [1:20:05<23:21, 12.85s/it] 16%|█▋        | 21/128 [1:20:05<14:21,  8.05s/it] 19%|█▉        | 24/128 [1:20:06<07:58,  4.60s/it] 20%|█▉        | 25/128 [1:20:06<06:34,  3.83s/it] 23%|██▎       | 29/128 [1:20:06<03:12,  1.94s/it] 24%|██▍       | 31/128 [1:20:06<02:21,  1.45s/it] 26%|██▌       | 33/128 [1:20:07<01:44,  1.10s/it] 27%|██▋       | 34/128 [1:20:08<01:43,  1.10s/it] 27%|██▋       | 35/128 [1:20:08<01:26,  1.08it/s] 29%|██▉       | 37/128 [1:20:09<01:08,  1.32it/s] 30%|██▉       | 38/128 [1:20:09<00:56,  1.59it/s] 30%|███       | 39/128 [1:20:10<00:57,  1.55it/s] 33%|███▎      | 42/128 [1:20:10<00:31,  2.75it/s] 35%|███▌      | 45/128 [1:20:11<00:25,  3.25it/s] 37%|███▋      | 47/128 [1:20:11<00:19,  4.21it/s] 38%|███▊      | 49/128 [1:20:11<00:14,  5.42it/s] 40%|███▉      | 51/128 [1:20:11<00:11,  6.79it/s] 41%|████▏     | 53/128 [1:20:11<00:09,  7.73it/s] 43%|████▎     | 55/128 [1:20:11<00:07,  9.36it/s] 45%|████▍     | 57/128 [1:20:13<00:19,  3.74it/s] 46%|████▌     | 59/128 [1:20:15<00:37,  1.84it/s] 47%|████▋     | 60/128 [1:20:30<03:35,  3.17s/it] 49%|████▉     | 63/128 [1:20:31<01:59,  1.84s/it] 51%|█████     | 65/128 [1:20:31<01:23,  1.32s/it] 52%|█████▏    | 67/128 [1:20:31<01:01,  1.00s/it] 53%|█████▎    | 68/128 [1:20:31<00:51,  1.16it/s] 54%|█████▍    | 69/128 [1:20:32<00:42,  1.39it/s] 56%|█████▋    | 72/128 [1:20:32<00:23,  2.40it/s] 58%|█████▊    | 74/128 [1:20:32<00:18,  2.88it/s] 59%|█████▊    | 75/128 [1:20:32<00:16,  3.27it/s] 60%|██████    | 77/128 [1:20:32<00:12,  4.19it/s] 62%|██████▏   | 79/128 [1:20:33<00:09,  5.17it/s] 62%|██████▎   | 80/128 [1:20:33<00:08,  5.66it/s] 64%|██████▍   | 82/128 [1:20:33<00:06,  6.58it/s] 66%|██████▋   | 85/128 [1:20:34<00:07,  6.00it/s] 69%|██████▉   | 88/128 [1:20:34<00:05,  7.58it/s] 70%|██████▉   | 89/128 [1:20:34<00:05,  7.21it/s] 73%|███████▎  | 94/128 [1:20:34<00:02, 12.93it/s] 76%|███████▌  | 97/128 [1:20:35<00:03,  7.92it/s] 77%|███████▋  | 99/128 [1:20:35<00:03,  8.28it/s] 79%|███████▉  | 101/128 [1:20:35<00:03,  8.67it/s] 80%|████████  | 103/128 [1:20:40<00:16,  1.49it/s] 83%|████████▎ | 106/128 [1:20:40<00:10,  2.16it/s] 84%|████████▎ | 107/128 [1:20:40<00:08,  2.42it/s] 84%|████████▍ | 108/128 [1:20:40<00:07,  2.57it/s] 85%|████████▌ | 109/128 [1:20:40<00:06,  2.99it/s] 87%|████████▋ | 111/128 [1:20:41<00:04,  3.50it/s] 88%|████████▊ | 113/128 [1:20:41<00:03,  4.81it/s] 90%|████████▉ | 115/128 [1:20:41<00:02,  4.59it/s] 91%|█████████ | 116/128 [1:20:42<00:03,  3.67it/s] 92%|█████████▏| 118/128 [1:20:42<00:02,  4.72it/s] 94%|█████████▍| 120/128 [1:20:42<00:01,  5.26it/s] 95%|█████████▌| 122/128 [1:20:45<00:02,  2.13it/s] 96%|█████████▌| 123/128 [1:20:49<00:06,  1.23s/it] 97%|█████████▋| 124/128 [1:20:52<00:06,  1.52s/it] 98%|█████████▊| 125/128 [1:20:52<00:03,  1.29s/it] 98%|█████████▊| 126/128 [1:20:54<00:02,  1.33s/it] 99%|█████████▉| 127/128 [1:21:00<00:02,  2.69s/it]100%|██████████| 128/128 [1:21:03<00:00,  2.74s/it]100%|██████████| 128/128 [1:21:03<00:00, 38.00s/it]
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section provided mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. However, there is no information connecting Shirley Temple to a specific government position. The section also mentions that Janet Waldo, born on February 4, 1920, and died on June 12, 2016, was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title characte
+
+...(truncated)
+
+ant to the context of the show, but does not affect the answer to the problem. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003. Certain functions of the Lord Chancellor which related to the Lord Chancellor's Department were transferred to the Secretary of State. At a later date further functions were also transferred to the Secretary of State for Constitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister. This information is relevant to the context of the show, but does not affect the answer to the problem. The section does not provide the name of the actress who portrayed Corliss Archer, nor does it mention any government positions she may have held.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Lord High Treasurer or Lord Treasurer.
+Time taken: 4863.520352125168 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 5059.47it/s]
+Time taken: 0.0008997917175292969 seconds
+========================================New Item Start========================================
+Therefore, the answer is Lord High Treasurer or Lord Treasurer.
+--------------------------------------------------------------------------------
+Lord High Treasurer or Lord Treasurer
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [800]
+f1: 69.54
+em: 57.03
+sub_em: 74.22
+Total: 128
+
+real	81m10.216s
+user	2m43.998s
+sys	0m8.875s

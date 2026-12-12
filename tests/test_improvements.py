@@ -264,15 +264,15 @@ class TestRunner(LoopTests):
             env = dict(os.environ, DATAROOT=tmp, RECURRENT_CHUNK_SIZE="300", PYTHONIOENCODING="utf-8")
             cmd = [sys.executable, os.path.join(IMPROVE_DIR, "ruler_hqa.py"), "--model", "mock",
                    "--tokenizer", tok_dir, "--api", "recurrent-improved", "--length", "50",
-                   "--save_dir", save_dir, "--save_file", "test", "--n_proc", "4",
+                   "--save_dir", save_dir, "--save_file", "test-qm50h2", "--n_proc", "4",
                    "--heads", "2", "--skip_query", "qm", "--skip_rate", "0.5"]
             def read_jsonl(p):
                 with open(p, encoding="utf-8") as f:
                     return [json.loads(l) for l in f]
             self.server.fail_words.add("Kappa")
             subprocess.run(cmd, cwd=EVAL_DIR, env=env, check=True, capture_output=True)
-            res = os.path.join(save_dir, "test.jsonl")
-            tr = os.path.join(save_dir, "traces", "test.jsonl")
+            res = os.path.join(save_dir, "test-qm50h2.jsonl")
+            tr = os.path.join(save_dir, "traces", "test-qm50h2.jsonl")
             self.assertEqual(len(read_jsonl(res)), len(NAMES) - 1)
             self.server.fail_words.clear()
             subprocess.run(cmd, cwd=EVAL_DIR, env=env, check=True, capture_output=True)   # fills in the missing one
@@ -290,7 +290,7 @@ class TestRunner(LoopTests):
                      "--eval_dir", EVAL_DIR, "--imp_dir", IMPROVE_DIR]
             out = subprocess.run(check, capture_output=True, text=True)
             self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
-            self.assertIn("test  50  6  100.0", out.stdout)
+            self.assertIn("test-qm50h2  50  6  100.0", out.stdout)
             with open(res, "a", encoding="utf-8") as f:              # a duplicated line must fail the check
                 f.write(json.dumps(rows[0]) + "\n")
             self.assertEqual(subprocess.run(check, capture_output=True).returncode, 1)

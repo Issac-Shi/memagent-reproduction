@@ -39,5 +39,5 @@ The paper configures the full-context baseline for 120K input and 10K output tok
 Our compute is a single rented RTX 4090 (24 GB), so we run a reduced scope:
 
 - Groups A and B run at 7K–56K, group C at 7K–28K.
-- Nothing at 112K or above.
+- For the improvements we also ran group A at 112K with our traced loop, which sends the same requests as the authors' code: 77.34 (paper: 79.69). Longer documents are not run.
 - No other RULER tasks, LongBench, or RL training.

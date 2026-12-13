@@ -11,7 +11,7 @@ This repository has two parts:
 
 | What | Where | Origin |
 | --- | --- | --- |
-| MemAgent evaluation code | [`third_party/MemAgent`](third_party/MemAgent) | Authors (submodule at `ef4219b`, unmodified) |
+| MemAgent evaluation code | [`third_party/MemAgent`](https://github.com/BytedTsinghua-SIA/MemAgent/tree/ef4219b23499a069cb00e5daff4c426d4c600851) | Authors (submodule at `ef4219b`, unmodified) |
 | Improved reading loop | [`improvements/`](improvements/README.md) | **Ours**; two files are modified copies of the authors' files, marked in their headers |
 | Run, analysis and report scripts, tests | `run_all.sh`, `scripts/`, `tests/` | **Ours** |
 | Model outputs and scores | [`results/`](results/README.md) | **Ours** |

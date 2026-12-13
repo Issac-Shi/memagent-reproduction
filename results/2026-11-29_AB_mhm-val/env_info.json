@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-11-29T16:00:36+08:00",
+  "python": "3.12.3",
+  "vllm": "0.8.2",
+  "torch": "2.6.0+cu124",
+  "transformers": "4.50.1",
+  "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+  "vllm_use_v1": "0",
+  "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+  "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+  "cpus_available": 128,
+  "cuda_driver": "CUDA Version: 13.0",
+  "author_commit": "ef4219b23499a069cb00e5daff4c426d4c600851",
+  "improvements_sha256": {
+    "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+    "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+    "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+    "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+  }
+}

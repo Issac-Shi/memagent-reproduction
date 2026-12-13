@@ -1,0 +1,308 @@
+{'DATAROOT': '/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/data',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-29_AB_mhm-val/ruler_hqa_400', save_file='MemoryAgent-7B-q30h4', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 16
+sampling data len 16
+0
+15
+LoopConfig: LoopConfig(heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/16 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+No previous memory
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memory
+</memory_4>
+
+<section>
+Document 1:
+CzechBoys
+CzechBoys is an adult film studio, adult website and adult content provider in the gay pornography niche. CzechBoys was founded in 1999 by Pavel Rada
+
+...(truncated)
+
+jazz harmony and improvisation with styles such as funk, rock, rhythm and blues, and Latin jazz. During this time many jazz musicians began experimenting with electric instruments and amplified sound for the first time, as well as electronic effects and synthesizers. Many of the developments during the late 1960s and early 1970s have since become established elements of jazz fusion musical practice.
+
+Document 40:
+David H. Bailey
+David Harold Bailey (born 1948) is a mathematician and computer scientist. He received his B.S. in mathematics from Brigham Young University in 1972 and his Ph.D. in mathematics from Stanford University in 1976. He worked for 14 years as a computer scientist at NASA Ames Research Center, but since 1998 has been at the Lawrence Berkeley National Laboratory. He is now officially retired, but continues as an active researcher. He is also a Research Associate at the University of California, Davis, Department of Computer
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi worked as a computer scientist, but does not provide the specific company he worked for. However, the information about the headquarters of Nokia Bell Labs is provided. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+ were the Red Army, fighting for the Bolshevik form of socialism led by Vladimir Lenin, and the loosely allied forces known as the White Army, which included diverse interests favoring monarchism, capitalism and alternative forms of socialism, each with democratic and antidemocratic variants. In addition, rival militant socialists and nonideological Green armies fought against both the Bolsheviks and the Whites. Eight foreign nations intervened against the Red Army, notably the Allied Forces and the pro-German armies. The Red Army defeated the White Armed Forces of South Russia in Ukraine and the army led by Admiral Aleksandr Kolchak in Siberia in 1919. The remains of the White forces commanded by Pyotr Nikolayevich Wrangel were beaten in Crimea and evacuated in late 1920. Lesser battles of the war continued on the periphery for two more years, and minor skirmishes with the remnants of the White forces in the Far East continued well into 192
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi worked as a computer scientist, but does not provide the specific company he worked for. However, the information about the headquarters of Nokia Bell Labs is provided. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey. The section also mentions that Tempe, Arizona is a city where the main campus of Arizona State University is located, but this information is not relevant to the problem.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+to develop and enhance all joint networking waveforms with common network managers. Scalable Network Technologies first developed the project as the JTRS Network Emulator before the official project expired and the company continued its development of radio technologies with PMJTN.
+
+Document 113:
+Neresheim Abbey
+Neresheim Abbey or the Abbey of Saints Ulrich and Afra, Neresheim (German: "Abtei Neresheim" or Abtei der heiligen Ulrich und Afra ) is located above the town of Neresheim in Baden-Württemberg, southern Germany. It is now a Benedictine monastery and is part of the Beuronese Congregation.
+
+Document 114:
+Subatomic Sound System
+Founded in 1999 by John Emch and Noah Shachtman, Subatomic Sound System brought together musicians, producers, DJs and visual artists from a variety of backgrounds and traditions primarily based in New York City and Brooklyn to form a record label and collective that built on a combination of new music technology
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi worked as a computer scientist, but does not provide the specific company he worked for. However, the information about the headquarters of Nokia Bell Labs is provided. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+ in New Zealand
+Whaling in New Zealand dates back to the late 18th century, and ended in 1964 since it was no longer economic. Nineteenth-century whaling was based on the southern right whale, and 20th-century whaling on the humpback whale. There is now an established industry for whale watching based in the South Island town of Kaikoura.
+
+Document 141:
+Cathedral School of Vilnius
+The Cathedral School of Vilnius was a cathedral school attached to the Vilnius Cathedral. It is believed to be the earliest school in the Grand Duchy of Lithuania. For about a hundred years it was the only Catholic school in Vilnius (possibly due to a royal privilege prohibiting establishment of other schools). The cathedral school was merged with Vilnius Academy (now Vilnius University), established by the Jesuits in 1570.
+
+Document 142:
+Third Man on the Mountain
+Third Man on the Mountain is a 1959 American Walt Disney Productions film set during the golden age of
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. It also states that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia, and its headquarters are located in Murray Hill, New Jersey. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+phy (VGIK), but was made at the Mosfilm studio.
+
+Document 175:
+Saul V. Levine
+Saul V. Levine (born 1938) is a Canadian psychiatrist and author, professor emeritus of the University of California, San Diego, School of Medicine. Residency in Adult and Child and Adolescent Psychiatry at Stanford University Medical School. Instructor, Dept of Psychiatry, Stanford Professor of Psychiatry, University of Toronto, 1970–1993. Professor, Chairman of Psychiatry, Sunnybrook Health Science Center, Toronto. Professor of Psychiatry, Director, Division of Child and Adolescent Psychiatry, University of California, San Diego (UCSD), 1993–2011. Chairman, Department of Psychiatry, Rady Children’s Hospital, San Diego, 1993–2011. He was department head of psychiatry at Sunnybrook Medical Center in Toronto, Ontario, Canada.
+
+Document 176:
+Toyota FJ Cruiser
+The Toyota FJ Cruiser is a retro style, mid-size SUV with styling and off road performance reminiscent of the
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+ market.
+
+Document 241:
+Shasta Cascade Broadcasting Corporation
+Shasta Cascade Broadcasting Corporation is a small independent broadcast company based in Mount Shasta, California. It used to own KWSD-AM 620 (now KMJC, a Jefferson Public Radio-owned station) and KEDY-FM 95.3 (now KKLC, a repeater station for K-LOVE). The company was founded on July 25, 1946, by David H. Rees, Sr., who applied for domestic corporation on that date and KWSD-AM began to broadcast the following year in 1947. It remains an active business. David H. Rees, Jr., is the owner/president. Robert D. Winston is the registered agent.
+
+Document 242:
+Portugal Colonial
+Portugal Colonial : revista de expansão e propaganda colonial (Portuguese for "Colonial Portugal: Review on Colonial Expansion and Propaganda") was a magazine related to events in the colonies of the Portuguese Empire outside the Portuguese Main (which also included the Azores and Madeira). Publication began on
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey. The section also mentions that Tempe, Arizona is a city where the main campus of Arizona State University is located, but this information is not relevant to the problem. Additionally, the section mentions that Franz Josef Och is a German computer scientist who currently works at Grail (an Illumina company) as Head of Data Science, and prior to this he was Chief Data Scientist at Human Longevity Inc., and earlier worked for Google as a Distinguished Research Scientist and head of machine translation based at Google's Mountain View, California, headquarters south of San Francisco. This information is not relevant to the problem either.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+elonged to the San Antonio Spurs and went to the Pistons in the Dennis Rodman trade), he played four-plus years with the Pistons, becoming one of their key reserves. He was a fan favorite during his days playing for the Toronto Raptors due to his tenacious efforts on the court.
+
+Document 310:
+Roy Shepherd (pianist)
+Roy Shepherd MBE (190720 June 1986) was an Australian pianist who is most renowned as a piano teacher at the University of Melbourne Conservatorium.
+
+Document 311:
+Fash FC
+Fash FC was a weekly UK television programme: a reality/documentary show following ex-professional footballer John Fashanu as he goes back to the grassroots of football, managing a team of amateur players in a Sunday League. The show was launched in September 2003, and was broadcast throughout the 2003–2004 football season on Bravo. The show received a re-run on Loaded TV, the Sky satellite platform Channel 200 and online. Broadcasts are weekly at 11pm on Wednes
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Mur
+
+...(truncated)
+
+Rambeaux. It was first recorded in 1992 by country band Zaca Creek on their album, "Broken Heartland", and country band Evangeline on their 1993 album, "French Quarter Moon". Faith Hill later covered the song on her 1993 debut album, "Take Me as I Am", and released it in late 1993 as her debut single. Hill's rendition was also her first Number One, spending the first four chart weeks of 1994 at the top of the "Billboard" Hot Country Singles & Tracks chart.
+
+Document 377:
+Kansas–Nebraska Act
+The Kansas–Nebraska Act of 1854 (10 Stat. 277 ) created the territories of Kansas and Nebraska and was drafted by Democratic Senator Stephen A. Douglas of Illinois and President Franklin Pierce. The initial purpose of the Kansas–Nebraska Act was to open up thousands of new farms and make feasible a Midwestern Transcontinental Railroad. The popular sovereignty clause of the law led pro- and anti-slavery elements to flood into Kansas with the goal of voting
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+user:
+  6%|▋         | 1/16 [04:09<1:02:22, 249.52s/it] 12%|█▎        | 2/16 [04:23<25:57, 111.22s/it]   31%|███▏      | 5/16 [04:24<05:47, 31.61s/it]  50%|█████     | 8/16 [04:38<02:23, 17.99s/it] 56%|█████▋    | 9/16 [04:40<01:44, 14.88s/it] 69%|██████▉   | 11/16 [04:47<00:54, 10.93s/it] 75%|███████▌  | 12/16 [05:23<01:03, 15.90s/it] 81%|████████▏ | 13/16 [05:30<00:42, 14.03s/it] 88%|████████▊ | 14/16 [05:33<00:22, 11.34s/it] 94%|█████████▍| 15/16 [05:59<00:15, 15.21s/it]100%|██████████| 16/16 [06:02<00:00, 11.79s/it]100%|██████████| 16/16 [06:02<00:00, 22.65s/it]
+You are presented with a problem and a previous memory that is divided into 4 parts. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development
+
+...(truncated)
+
+a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+</memory_3>
+
+<memory_4>
+Updated memory part 4:
+In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?
+The section mentions that Nokia Bell Labs is an American research and scientific development company, owned by Finnish company Nokia. Its headquarters are located in Murray Hill, New Jersey. The section also mentions that Ravi Sethi is a computer scientist who retired from Bell Labs and is now president of Avaya Labs Research. Therefore, the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist is located in Murray Hill, New Jersey.
+</memory_4>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Murray Hill, New Jersey.
+Time taken: 362.4411144256592 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 5302.53it/s]
+Time taken: 0.0007994174957275391 seconds
+========================================New Item Start========================================
+Therefore, the answer is Murray Hill, New Jersey.
+--------------------------------------------------------------------------------
+Murray Hill, New Jersey
+--------------------------------------------------------------------------------
+Murray Hill
+--------------------------------------------------------------------------------
+1.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 70.81
+em: 56.25
+sub_em: 75.0
+Total: 16
+
+real	6m8.242s
+user	0m15.128s
+sys	0m3.549s

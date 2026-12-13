@@ -1,0 +1,863 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=800, save_dir='/root/autodl-tmp/improve_results/2026-11-29_A_mhm-112K/ruler_hqa_800', save_file='MemoryAgent-7B-h4', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=4, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=4, head_tokens=1024, skip_query='none', skip_rate=0.0, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+No previous memory
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memory
+</memory_4>
+
+<section>
+Document 1:
+A Kiss for Corliss
+A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. It stars Shirley Temple in her final starring role as well as her final film 
+
+...(truncated)
+
+servatory. She made her Metropolitan Opera debut in 1995 as Micaela in "Carmen" and has gone on to sing in over 80 performances there including Donna Elvira in "Don Giovanni", Fiordiligi in "Così fan tutte", Angelica in "Suor Angelica", Desdemona in "Otello", the title role in "Luisa Miller", Amelia in "Simon Boccanegra", Vitellia in "La clemenza di Tito" and Alicia Ford in "Falstaff".
+
+Document 37:
+The Lego Ninjago Movie
+The Lego Ninjago Movie is a 2017 3D computer-animated action comedy martial arts film produced by Warner Animation Group. Co-directed by Charlie Bean, Paul Fisher and Bob Logan, the film was co-written by Logan, Fisher, William Wheeler, Tom Wheeler, Jared Stern and John Whittington. The film stars the voices of Dave Franco, Justin Theroux, Fred Armisen, Abbi Jacobson, Olivia Munn, Kumail Nanjiani, Michael Peña, Zach Woods and Jackie Chan. The story within a story focuses on Lloyd Garmadon, a teenage ninja, as he attempts to
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section does not contain the required information.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+itory of Bermuda. It was part of the land leased to the United States Government in 1941 for ninety-nine years for the construction of the Naval Operating Base Bermuda, a joint shipping base and naval air station. Tucker's Island was joined by infilling to nearby Morgan's Island, and the two were connected to the Main Island by a narrow infilling, creating a peninsula. The base, by then designated the "Naval Air Station Bermuda Annex", was closed in 1995 along with other US bases in Bermuda. After a delay while the issue of toxic waste deposits was argued between the British/Bermudian and US Governments, the land was handed back to the Government of Bermuda and allowed to return to nature pending the clean-up of toxins and a decision on its future. The only user of the area was the Royal Bermuda Regiment, which had begun training there when it was still a US base. Following public outrage at plans to develop a Jumeirah resort hotel at "South
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section does not contain the required information.
+The section also mentions that Hugh Laurie, whose full name is James Hugh Calum Laurie, is an English actor, director, musician, singer, comedian, and author. He became known as one half of the Fry and Laurie double act with his friend and comedy partner Stephen Fry, whom he joined in the cast of "A Bit of Fry & Laurie", "Blackadder", and "Jeeves and Wooster" in the 1980s and 1990s. However, there is no mention of him having a government position.
+The section does not provide any information about the woman who portrayed Corliss Archer in the film Kiss and Tell and her government position.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+ck Elam. The movie was directed by Robert Aldrich from a story by Borden Chase. The picture's amoral characters and cynical attitude toward violence (including a scene where Lancaster's character threatens to murder child hostages) were considered shocking at the time and influenced future Westerns such as "The Magnificent Seven", "The Professionals", Sam Peckinpah's "The Wild Bunch", and the films of Sergio Leone, which often featured supporting cast members from "Vera Cruz" in similar roles.
+
+Document 109:
+A Walk in the Woods (film)
+A Walk in the Woods is a 2015 American biographical comedy-drama film directed by Ken Kwapis, based on the 1998 book/memoir of the same name by Bill Bryson. The film stars Robert Redford, Nick Nolte and Emma Thompson. The film was released on September 2, 2015, by Broad Green Pictures.
+
+Document 110:
+So Much Water So Close to Home
+So Much Water So Close to Home is an album by Australian rock band Paul Kelly and
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Hugh Laurie, whose full name is James Hugh Calum Laurie, is an English actor, director, musician, singer, comedian, and author. He became known as one half of the Fry and Laurie double act with his friend and comedy partner Stephen Fry, whom he joined in the cast of "A Bit of Fry & Laurie", "Blackadder", and "Jeeves and Wooster" in the 1980s and 1990s. However, there is no mention of him having a government position.
+The section does not provide any information about the woman who portrayed Corliss Archer in the film Kiss and Tell and her government position.
+The section also mentions that Vanessa Hudgens, who is an American actress, has a discography that includes two studio albums, one extended play, four singles, two tours and four music videos. However, there is no mention of her having a government position.
+The section does not contain the required information about the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+iction, including real-time intrusions by the narrator who explicitly sets the novel in a "parallel" Chicago.
+
+Document 146:
+The Human Life Review
+The Human Life Review is a quarterly journal published by the Human Life Foundation since 1975. It is devoted to explorations of life issues, primarily abortion, as well as neonaticide, medical genetics, prenatal testing, human cloning, fetal tissue experimentation, euthanasia and assisted suicide, and also publishes articles dealing with more general questions of family and society. It was founded by James Patrick McFadden, formerly associate publisher of "National Review", who had also founded the Human Life Foundation, and is now edited by his daughter, Maria McFadden. It was launched from the offices of "National Review", with the support of William F. Buckley.
+
+Document 147:
+The Lion King
+The Lion King is a 1994 American animated epic musical film produced by Walt Disney Feature Animation and
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Hugh Laurie, whose full name is James Hugh Calum Laurie, is an English actor, director, musician, singer, comedian, and author. He became known as one half of the Fry and Laurie double act with his friend and comedy partner Stephen Fry, whom he joined in the cast of "A Bit of Fry & Laurie", "Blackadder", and "Jeeves and Wooster" in the 1980s and 1990s. However, there is no mention of him having a government position.
+The section does not provide any information a
+
+...(truncated)
+
+, there is no mention of her having a government position.
+The section does not contain the required information about the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+worked on the NBC drama series "Friday Night Lights". She was nominated for a Writers Guild of America Award for Best New Series at the February 2007 ceremony for her work on the first season of "Friday Night Lights". She was nominated for the WGA Award for Best Dramatic Series the following year at the February 2008 ceremony for her work on the second season of "Friday Night Lights". Heldens was nominated for Best Dramatic Series a second time at the February 2009 ceremony for her work on the third season of "Friday Night Lights". She was nominated for the WGA Award for Best Drama Series for the third consecutive year at the February 2010 ceremony for her work on the fourth season.
+
+Document 182:
+Wallace Civic Center
+The George R. Wallace Jr. Civic Center, more commonly known as the Wallace Civic Center, or just simply the Civic Center, is a 1,000-seat multi-purpose arena in Fitchburg, Massachusetts and has an end-stage concert capacity of 
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+which took him to Malaysia to Perlis F.C for his first international trials. He came to Ghana to continue his career and later landed a big contract in Thailand Premiere League. His speed, pace and skills made him break into the first team. He was awarded players player of his team on his first season in the Thai Premieer League
+
+Document 212:
+Sean Tully
+Sean Tully is a fictional character from the British ITV soap opera, "Coronation Street". Portrayed by Antony Cotton, the character first appeared on 13 July 2003 for one episode, before returning full-time on 12 April 2004.
+
+Document 213:
+Colin Kaepernick
+Colin Rand Kaepernick ( ; born November 3, 1987) is an American football quarterback who is currently a free agent. Kaepernick played college football at the University of Nevada, where he was named the Western Athletic Conference (WAC) Offensive Player of the Year twice and became the only player in NCAA Division I FBS history to amass 10
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+ments of the language.
+
+Document 248:
+Saif Ali Khan
+Saif Ali Khan (] ; born Sajid Ali Khan on 16 August 1970) is an Indian film actor and producer. The son of actress Sharmila Tagore and the late cricketer Mansoor Ali Khan Pataudi, Khan made his acting debut in Yash Chopra's unsuccessful drama "Parampara" (1993), but achieved success with his roles in the romantic drama "Yeh Dillagi" and the action film "Main Khiladi Tu Anari" (both 1994). Khan's career prospect declined through much of the 1990s, and his biggest commercial success of the decade came with the ensemble drama "Hum Saath-Saath Hain" (1999). He rose to prominence with roles in two ensemble comedy-dramas"Dil Chahta Hai" (2001) and "Kal Ho Naa Ho" (2003).
+
+Document 249:
+Karachi Kings in 2016
+The Karachi Kings is a franchise cricket team that represents Karachi in the Pakistan Super League. They are one of the five teams that had a competition in the 2016 Pakistan Super League. The
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Hugh Laurie, whose full name is James Hugh Calum Laurie, is an English actor, director, musician, singer, comedian, and author. He became known as one half of the Fry and Laurie double act with his friend and comedy partner Stephen Fry, whom he joined in the cast of "A Bit of Fry & Laurie", "Blackadder", and "Jeeves and Wooster" in the 1980s and 1990s. However, there is no mention of him having a government position.
+The section does not provide any information a
+
+...(truncated)
+
+, there is no mention of her having a government position.
+The section does not contain the required information about the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+MacArthur.
+
+Document 281:
+Destroy the Opposition
+Destroy the Opposition is the third album by the Maryland, USA, death metal band Dying Fetus. It was produced by the band and Steve Carr. This album marks a change in Dying Fetus's direction, with political themes becoming dominant, which has continued in all of their subsequent albums.
+
+Document 282:
+Rogers baronets
+The Rogers Baronetcy, of Wisdome in the County of Devon, was a title in the Baronetage of England. It was created in 1699 for John Rogers, a merchant and Member of Parliament for Plymouth. His son, the second Baronet, and grandson, the third Baronet, also represented Plymouth in Parliament. The latter was childless and was succeeded by his younger brother, the fourth Baron. He was a Captain in the Royal Navy. His son, the fifth Baronet, sat as Member of Parliament for Plymouth. He was succeeded by his eldest son, the sixth Baronet. He sat as Member of Parliament for Callington and
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Hugh Laurie, whose full name is James Hugh Calum Laurie, is an English actor, director, musician, singer, comedian, and author. He became known as one half of the Fry and Laurie double act with his friend and comedy partner Stephen Fry, whom he joined in the cast of "A Bit of Fry & Laurie", "Blackadder", and "Jeeves and Wooster" in the 1980s and 1990s. However, there is no mention of him having a government position.
+The section does not provide any information a
+
+...(truncated)
+
+s a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+on adventure film directed by Francis Lawrence with a screenplay by Peter Craig and Danny Strong. It is the first of two films based on Suzanne Collins' novel " Mockingjay", the final book in "The Hunger Games" trilogy, and the third installment in "The Hunger Games" film series, produced by Nina Jacobson and Jon Kilik and distributed by Lionsgate. The film features an ensemble cast that includes Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth, Woody Harrelson, Elizabeth Banks, Julianne Moore, Philip Seymour Hoffman, Jeffrey Wright, Stanley Tucci, and Donald Sutherland. Principal photography for both parts of the film began on September 23, 2013, in Atlanta, before moving to Paris for two weeks of filming and officially concluding on June 20, 2014, in Berlin.
+
+Document 316:
+Hibbing, Minnesota
+Hibbing is a city in Saint Louis County, Minnesota, United States. The population was 16,361 at the 2010 census. The city was built on the rich iron
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+ll items, is usually red or brown in color. Also known as zisha () ware, they are typically left unglazed and use clays that are very cohesive and can form coils, slabs and most commonly slip casts. These clays can also be formed by throwing. The best known wares made from Yixing clay are Yixing clay teapots, tea pets, and other teaware.
+
+Document 349:
+Aethiopis
+The Aethiopis or Aithiopis (Greek: Αἰθιοπίς , "Aithiopis"; Latin: "Aethiopis" ) is a lost epic of ancient Greek literature. It was one of the Epic Cycle, that is, the "Trojan" cycle, which told the entire history of the Trojan War in epic verse. The story of the "Aethiopis" comes chronologically immediately after that of the Homeric "Iliad", and is followed by that of the "Little Iliad". The "Aethiopis" was sometimes attributed by ancient writers to Arctinus of Miletus (see Cyclic poets). The poem comprised five books of verse in dactylic hexameter.
+
+Document 350:
+Big Painting No. 6
+
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is an American film director and screenwriter, but there is no mention of her having a government position. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+rhoods Orangery, Santa Luzia and Boa Vista Jardim Catarina.
+
+Document 378:
+Cherokee Heritage Center
+The Cherokee Heritage Center is a non-profit historical society and museum campus that seeks to preserve the historical and cultural artifacts, language, and traditional crafts of the Cherokee. The Heritage center also hosts the central genealogy database and genealogy research center for the Cherokee People. The Heritage Center is located on the site of the mid-19th century Cherokee Seminary building in Park Hill, Oklahoma, a suburb of Tahlequah, and was constructed near the old structure. It is a unit of the Cherokee National Historical Society and is sponsored by the Cherokee Nation, the United Keetoowah Band of Cherokee Indians, and other area tribes. The center was originally known as Tsa-La-Gi but is now known as the Cherokee Heritage Center.
+
+Document 379:
+Evolution (Paul van Dyk album)
+Evolution is the sixth studio album by Paul van Dy
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+Per K. Sørensen
+Per Kjeld Sørensen (born 18 December 1950) is a prominent Danish Tibetologist who specialises in Tibetan and Himalayan history, literature and culture. Since 1994 he has been Professor of Central Asian Studies (Zentralasienwissenschaften, Tibetology and Mongol Studies) at Leipzig University, Germany.
+
+Document 416:
+Mimi Smith (artist)
+Mimi Smith (born May 13, 1942) is an American visual artist. She is a pioneer in early feminist and conceptual art focusing on clothing sculpture and drawing installation. She lives and works in New York City.
+
+Document 417:
+Purple drank
+Purple drank is a slang term for a concoction which includes a prescription-strength cough syrup used in a manner inconsistent with its labeling, thus making it a recreational drug. The mixture became popular in the hip hop community in the southern United States in the 1990s, originating in Houston.
+
+Document 418:
+Kanmon Bridge
+The Kanmon Bridge (関門橋 , Kanmonky
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that "A Kiss for Corliss" is a 1949 American comedy film, but does not provide any information about the actress who portrayed Corliss Archer or her government position. However, the section does provide a reference to Patty Jenkins, who is a
+
+...(truncated)
+
+ene College, 1954–1963). He is best known for his works of fiction, especially "The Screwtape Letters", "The Chronicles of Narnia", and "The Space Trilogy", and for his non-fiction Christian apologetics, such as "Mere Christianity", "Miracles", and "The Problem of Pain".
+
+Document 455:
+Gawker
+Gawker was an American blog founded by Nick Denton and Elizabeth Spiers and based in New York City focusing on celebrities and the media industry. The blog promoted itself as "the source for daily Manhattan media news and gossip." According to third-party web analytics provider SimilarWeb, the site had over 23 million visits per month as of 2015. Founded in 2003, Gawker was the flagship blog for Denton's Gawker Media. Gawker Media also managed other blogs such as Jezebel, io9, Deadspin and Kotaku.
+
+Document 456:
+Cantor–Bernstein theorem
+In set theory and order theory, the Cantor–Bernstein theorem states that the cardinality of the second type class, the
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+it was announced that Series 3 would begin airing on 8 February 2011. Similar to series 2, this series was split into two airing blocks with a hiatus in the middle.
+
+Document 490:
+Chaerophyllum elegans
+Chaerophyllum elegans is a flowering plant species in the genus "Chaerophyllum" found in the Alps from Switzerland, France and Italy.
+
+Document 491:
+Bald Knob Cross
+Bald Knob Cross, officially known as the Bald Knob Cross of Peace, is a large white cross located in Alto Pass, Illinois, United States. The structure is 111 ft tall. The base of the cross is 1,034 feet above sea level and overlooks the Shawnee National Forest. Originally completed in 1963, the cross itself stands 111 feet tall, is 22 feet square at the base, 16 feet square at the top and its arms extend 63 feet horizontally. The exterior white panels covering the cross are 4-inch architectural flat insulated metal panels while the base portion is covered in granite approximately 4
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist.
+The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+n, known for his gruff voice and for his work as Bender from the television show "Futurama", Jake the Dog on "Adventure Time", and Marcus Fenix in the hit Xbox video game "Gears Of War". Other voice-over roles of his include Dr. Drakken and Motor Ed on "Kim Possible", Brother Blood on "Teen Titans", Aquaman in "", Rico in "The Penguins of Madagascar", and Ogre In "", Niblet on "Pound Puppies", the Scotsman on "Samurai Jack", and Shnitzel on "Chowder".
+
+Document 530:
+Samuel Brenton
+Samuel Brenton (November 22, 1810 – March 29, 1857) was a U.S. Representative from Indiana; born in Gallatin County, Kentucky. Attended the public schools; was ordained to the Methodist ministry in 1830 and served as a minister; located at Danville, Indiana., in 1834 because of ill health, and studied law; member of the Indiana General Assembly in the Indiana House of Representatives (1838–1841); in 1841, returned to the ministry and served at Crawfordsville, Perry
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+e Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Janet Marie Waldo (February 4, 1920 – June 12, 2016) was an American radio and voice actress. She is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer".
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Janet Waldo, is a radio and voice actress, and the government position she held is not mentioned in the provided section. However, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+(born July 23, 1947) is an American actor best known for his role as Orville Wilbur Richard "Rick" Wright on the long-running CBS television series "Magnum P.I." which starred Tom Selleck as the title character. He also starred as Maj. Pappy Boyington's (played by Robert Conrad) pilot partner 1LT Robert A. "Bob/Bobby" Boyle in "Baa Baa Black Sheep".
+
+Document 568:
+Fictional portrayals of psychopaths
+Fictional portrayals of psychopaths, or sociopaths, are some of the most notorious in film and literature but may only vaguely or partly relate to the concept of psychopathy, which is itself used with varying definitions by mental health professionals, criminologists and others. The character may be identified as a diagnosed/assessed psychopath or sociopath within the fictional work itself, or by its creator when discussing their intentions with the work, which might be distinguished from opinions of audiences or critics based only on a character
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+urer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, is not related to the television sitcom Meet Corliss Archer. The government position she held is still physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+ of the album, and has not been released in any other territories. The music video for the song features Carter performing the song with the backdrop of a motorway system. The music video also featured Canadian pop star Shawn Desman, who co-wrote the song. The single peaked at #2 on the Canadian Singles Chart, based entirely on download sales. Carter ran a competition for amateur mixers to remix the track, with the winning remixer earning $1500 and their remix appearing on Carter's remix album, "I'm Taking Off: Relaunched and Remixed".
+
+Document 606:
+Marquess Camden
+Marquess Camden is a title in the Peerage of the United Kingdom. It was created in 1812 for the politician John Pratt, 2nd Earl Camden. The Pratt family descends from Sir John Pratt, Lord Chief Justice from 1718 to 1725. His third son from his second marriage, Sir Charles Pratt, was also a prominent lawyer and politician and served as Lord Chancellor between 1766 and 1770. In 176
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+ Barbara Knope ( ) is a fictional character and the protagonist of the NBC comedy "Parks and Recreation". She is portrayed by Amy Poehler. For most of the show's run, she serves as Deputy Director of the Parks and Recreation Department of the fictional city of Pawnee, Indiana. An over-achiever, Knope believes the government should serve the people.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+allying a mark of 1–7–2. He was the athletic director at Texas Tech from 1927 to 1929. Higginbotham played college football and college baseball at Texas A&M University. After graduating, he played in minor league baseball or several years. He was the older brother of Roswell G. Higginbotham, who also played at Texas A&M and became a college baseball coach.
+
+Document 640:
+Pyramid Valley
+Pyramid Valley is a limestone rock formation near Waikari in the North Canterbury region of New Zealand. It lies 80 km north-west of Christchurch. On the foot of the valley is a swamp which became notable in 1939 as New Zealand's largest paleontological site for moa fossils. In 1938 the landowners Joseph and Rob Hodgen found three large bones of Dinornis giganteus while they buried a dead horse in the swamp. They opened this area for excavations and in the early 1940s fossil hunters like Robert Falla, Roger Duff, Robert Cushman Murphy, Jim Eyles, Ron Scarlett
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Deborah Russell (born 14 January 1966) is a New Zealand academic and politician. She is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist, and the woman who portrayed Corliss Archer in the television sitcom Meet Corliss Archer, Janet Waldo, is a radio and voice actress, and the government position she held is not mentioned in the provided section. However, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist. Additionally, Deborah Russell is a New Zealand academic and politician, who is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+nd sports teams, such as the cricket team, the Silver Ferns and the All Blacks, use similar silver fern flags as part of their official merchandise. The All Whites association football team use a white background and a black version of the fern.
+
+Document 671:
+Complete Works of Shakespeare
+Complete Works of William Shakespeare is the standard name given to any volume containing all the plays and poems of William Shakespeare. Some editions include several works which were not completely of Shakespeare's authorship (collaborative writings), such as "The Two Noble Kinsmen", a collaboration with John Fletcher, "Pericles, Prince of Tyre" or "Edward III".
+
+Document 672:
+New York City Ballet
+New York City Ballet (NYCB) is a ballet company founded in 1948 by choreographer George Balanchine and Lincoln Kirstein. Léon Barzin was the company's first music director. Balanchine and Jerome Robbins are considered the founding choreographers of the company.
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+n, placentologist, and embryologist, and the woman who portrayed Corliss Archer in the television sitcom Meet Corliss Archer, Janet Waldo, is a radio and voice actress, and the government position she held is not mentioned in the provided section. However, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist. Additionally, Deborah Russell is a New Zealand academic and politician, who is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+The section also mentions that Charles Craft (May 9, 1902 – September 19, 1968) was an English-born American film and television editor. Born in the county of Hampshire in England on May 9, 1902, Craft would enter the film industry in Hollywood in 1927. The first film he edited was the Universal Pictures silent film, "Painting the Town". Over the next 25 years, Craft would edit 90 feature-length films. In the early 1950s he
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+ateraled to WR Tony Nathan who ran the ball in for Touchdown. The play sparked the Dolphins who came back, and took a lead in the 4th Quarter. However, the Killer Bees could not contain Chargers QB Dan Fouts who tied the game, and forced overtime where the Chargers won the game on a Rolf Bernershka Field Goal in the 14th minute of overtime.
+
+Document 702:
+Pseudoalleles
+Pseudoallelism is a state in which two genes with similar functions are located so close to one another on a chromosome that they are genetically linked. This means that the two genes (pseudoalleles) are nearly always inherited together. Since the two genes have related functions, they may appear to act as a single gene. In rare cases, the two linked pseudoalleles can be separated, or recombined. One hypothesis is that pseudoalleles are formed as a result of gene duplication events, and the duplicated genes can undergo gene evolution to develop new functions.
+
+Document 703:
+Cy
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+urer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, is not related to the television sitcom Meet Corliss Archer. The government position she held is still physician, placentologist, and embryologist.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+ple of chance-based music. The tubes or rods may sound either indistinct pitches, or fairly distinct pitches. Wind chimes that sound fairly distinct pitches can, through the chance movement of air, create simple melodies or broken chords.
+
+Document 736:
+Gordon Cobbledick
+Gordon Cobbledick (December 31, 1898 – October 2, 1969), was an American sports journalist and author in Cleveland, Ohio. He was a journalist for the Cleveland "Plain Dealer" and "Cleveland Times" from 1923 to 1964. He served as a war correspondent during World War II, and his account of the Battle of Okinawa written on V-E Day has been frequently reprinted and cited as an example of excellent war reporting. In 1947, Cobbledick became the sports editor of the "Plain Dealer". His works were frequently published in "The Sporting News", "Sports Illustrated", and "Baseball Digest". In 1977, he received the J. G. Taylor Spink Award from the Baseball Writers Association of America
+</section>
+
+Updated memory part 1:
+
+assistant:
+  1%|          | 1/128 [3:41:01<467:50:13, 13261.52s/it]  2%|▏         | 2/128 [3:42:24<192:49:49, 5509.44s/it]   2%|▏         | 3/128 [3:43:31<105:00:20, 3024.16s/it]  3%|▎         | 4/128 [3:45:50<64:55:48, 1885.07s/it]   4%|▍         | 5/128 [3:45:58<41:16:51, 1208.22s/it]  5%|▍         | 6/128 [3:47:07<27:49:12, 820.92s/it]   5%|▌         | 7/128 [3:47:07<18:34:28, 552.63s/it]  6%|▋         | 8/128 [3:47:45<12:57:16, 388.64s/it]  7%|▋         | 9/128 [3:48:00<8:59:41, 272.11s/it]   8%|▊         | 10/128 [3:48:04<6:12:05, 189.20s/it]  9%|▊         | 11/128 [3:48:17<4:23:34, 135.17s/it]  9%|▉         | 12/128 [3:48:22<3:04:53, 95.63s/it]  10%|█         | 13/128 [3:48:28<2:11:21, 68.54s/it] 11%|█         | 14/128 [3:48:57<1:47:21, 56.50s/it] 12%|█▏        | 15/128 [3:49:12<1:22:54, 44.03s/it] 12%|█▎        | 16/128 [3:50:56<1:55:52, 62.08s/it] 13%|█▎        | 17/128 [3:51:13<1:29:59, 48.64s/it] 14%|█▍        | 18/128 [3:51:14<1:02:42, 34.21s/it] 15%|█▍        | 19/128 [3:51:44<1:00:07, 33.10s/it] 16%|█▌        | 20/128 [3:51:49<44:03, 24.48s/it]   16%|█▋        | 21/128 [3:51:50<31:25, 17.62s/it] 17%|█▋        | 22/128 [3:51:51<21:56, 12.42s/it] 18%|█▊        | 23/128 [3:52:19<30:03, 17.18s/it] 19%|█▉        | 24/128 [3:52:19<21:06, 12.18s/it] 20%|█▉        | 25/128 [3:52:36<23:14, 13.54s/it] 20%|██        | 26/128 [3:52:39<17:34, 10.34s/it] 21%|██        | 27/128 [3:52:39<12:17,  7.30s/it] 22%|██▏       | 28/128 [3:53:07<22:13, 13.34s/it] 23%|██▎       | 29/128 [3:53:08<16:16,  9.86s/it] 23%|██▎       | 30/128 [3:53:19<16:22, 10.03s/it] 24%|██▍       | 31/128 [3:53:19<11:24,  7.06s/it] 27%|██▋       | 34/128 [3:53:19<04:58,  3.17s/it] 27%|██▋       | 35/128 [3:53:20<04:04,  2.63s/it] 28%|██▊       | 36/128 [3:53:23<04:04,  2.65s/it]Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Deborah Russell (born 14 January 1966) is a New Zealand academic and politician. She is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of physician, placentologist, and embryologist, and the woman who portrayed Corliss Archer in the television sitcom Meet Corliss Archer, Janet Waldo, is a radio and voice actress, and the government position she held is not mentioned in the provided section. However, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist. Additionally, Deborah Russell is a New Zealand academic and politician, who is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+ent and in deployed products in the field, such as the entertainment systems on the Airbus A380s and Delta's Boeing 767.
+
+Document 775:
+Soul to Preach To
+"Soul to Preach To" is the first single released from Fuel's album "Puppet Strings". It is also the first single released featuring original lead singer Brett Scallions since Fuel's 2003 studio album "Natural Selection".
+
+Document 776:
+Higher (The Overtones album)
+Higher is the second studio album by the five-piece British-Irish doo-wop boy band The Overtones. The album was released on October 1, 2012 in the UK via Rhino Entertainment. The album was preceded by the release of the lead single, "Loving the Sound". The band worked with a number of well-known producers on the album, including Trevor Horn, Walter Afanasieff and Steve Robson, as well as production team Future Cut, who produced most of the original tracks on the album.
+
+Document 777:
+King Crimson Live in Mainz
+King Crimson Live in
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+n, placentologist, and embryologist, and the woman who portrayed Corliss Archer in the television sitcom Meet Corliss Archer, Janet Waldo, is a radio and voice actress, and the government position she held is not mentioned in the provided section. However, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist. Additionally, Deborah Russell is a New Zealand academic and politician, who is a to-be Member of Parliament in the House of Representatives for the Labour Party.
+The section also mentions that Charles Craft (May 9, 1902 – September 19, 1968) was an English-born American film and television editor. Born in the county of Hampshire in England on May 9, 1902, Craft would enter the film industry in Hollywood in 1927. The first film he edited was the Universal Pictures silent film, "Painting the Town". Over the next 25 years, Craft would edit 90 feature-length films. In the early 1950s he
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist,
+
+...(truncated)
+
+Tenerife airport disaster in 1977, the worst aviation accident in history.
+
+Document 800:
+Mongolian writing systems
+Many alphabets have been devised for the Mongolian language over the centuries, and from a variety of scripts. The oldest, called simply the Mongolian script, has been the predominant script during most of Mongolian history, and is still in active use today in the Inner Mongolia region of China and de facto use in Mongolia. It has spawned several alphabets, either as attempts to fix its perceived shortcomings, or to allow the notation of other languages, such as Sanskrit and Tibetan. In the 20th century, Mongolia first switched to the Latin script, and then almost immediately replaced it with the Cyrillic script for compatibility with the Soviet Union, its political ally of the time. Mongol Chinese in Inner Mongolia and other parts of China, on the other hand, continue to use alphabets based on the traditional Mongolian script.
+</section>
+
+Updated memory part 3:
+
+assistant:
+ 29%|██▉       | 37/128 [3:53:45<11:17,  7.44s/it] 30%|██▉       | 38/128 [3:53:45<08:16,  5.52s/it] 30%|███       | 39/128 [3:54:00<12:15,  8.26s/it] 31%|███▏      | 40/128 [3:54:00<08:46,  5.98s/it] 32%|███▏      | 41/128 [3:54:01<06:33,  4.52s/it] 34%|███▎      | 43/128 [3:54:08<05:47,  4.09s/it] 34%|███▍      | 44/128 [3:54:19<07:54,  5.64s/it] 35%|███▌      | 45/128 [3:54:20<06:07,  4.42s/it] 36%|███▌      | 46/128 [3:54:25<06:21,  4.66s/it] 37%|███▋      | 47/128 [3:54:26<04:50,  3.59s/it] 38%|███▊      | 48/128 [3:54:27<03:43,  2.79s/it] 38%|███▊      | 49/128 [3:54:28<02:57,  2.25s/it] 40%|███▉      | 51/128 [3:54:28<01:47,  1.40s/it] 41%|████      | 52/128 [3:54:32<02:30,  1.98s/it] 41%|████▏     | 53/128 [3:54:32<01:52,  1.49s/it] 42%|████▏     | 54/128 [3:54:32<01:23,  1.12s/it] 44%|████▍     | 56/128 [3:54:33<00:54,  1.31it/s] 45%|████▍     | 57/128 [3:54:34<00:52,  1.35it/s] 45%|████▌     | 58/128 [3:54:34<00:42,  1.64it/s] 46%|████▌     | 59/128 [3:54:34<00:40,  1.71it/s] 47%|████▋     | 60/128 [3:54:35<00:32,  2.10it/s] 48%|████▊     | 62/128 [3:54:35<00:28,  2.29it/s] 49%|████▉     | 63/128 [3:54:44<02:29,  2.29s/it] 51%|█████     | 65/128 [3:54:44<01:28,  1.40s/it] 52%|█████▏    | 66/128 [3:54:44<01:09,  1.12s/it] 52%|█████▏    | 67/128 [3:54:44<00:54,  1.12it/s] 54%|█████▍    | 69/128 [3:55:07<05:12,  5.30s/it] 55%|█████▍    | 70/128 [3:55:16<05:55,  6.14s/it] 57%|█████▋    | 73/128 [3:55:17<02:57,  3.23s/it] 59%|█████▊    | 75/128 [3:55:17<01:59,  2.26s/it] 59%|█████▉    | 76/128 [3:55:19<01:48,  2.08s/it] 60%|██████    | 77/128 [3:55:20<01:34,  1.86s/it] 62%|██████▏   | 79/128 [3:55:20<01:03,  1.29s/it] 62%|██████▎   | 80/128 [3:55:29<02:18,  2.88s/it] 63%|██████▎   | 81/128 [3:55:29<01:45,  2.24s/it] 65%|██████▍   | 83/128 [3:55:30<01:05,  1.47s/it] 66%|██████▌   | 84/128 [3:55:31<00:55,  1.27s/it] 66%|██████▋   | 85/128 [3:55:31<00:47,  1.11s/it] 68%|██████▊   | 87/128 [3:55:31<00:28,  1.43it/s] 69%|██████▉   | 88/128 [3:55:31<00:22,  1.75it/s] 70%|██████▉   | 89/128 [3:55:32<00:20,  1.91it/s] 70%|███████   | 90/128 [3:55:32<00:20,  1.85it/s] 71%|███████   | 91/128 [3:55:34<00:26,  1.38it/s] 72%|███████▏  | 92/128 [3:55:34<00:20,  1.75it/s] 73%|███████▎  | 93/128 [3:55:42<01:36,  2.75s/it] 73%|███████▎  | 94/128 [3:55:42<01:10,  2.06s/it] 74%|███████▍  | 95/128 [3:55:43<00:57,  1.75s/it] 75%|███████▌  | 96/128 [3:55:49<01:28,  2.77s/it] 76%|███████▌  | 97/128 [3:55:50<01:09,  2.25s/it] 77%|███████▋  | 99/128 [3:55:50<00:38,  1.33s/it] 79%|███████▉  | 101/128 [3:55:51<00:25,  1.04it/s] 80%|████████  | 103/128 [3:55:52<00:21,  1.15it/s] 81%|████████▏ | 104/128 [3:55:55<00:31,  1.30s/it] 82%|████████▏ | 105/128 [3:55:56<00:28,  1.22s/it] 84%|████████▎ | 107/128 [3:55:57<00:18,  1.12it/s] 84%|████████▍ | 108/128 [3:56:05<00:49,  2.50s/it] 85%|████████▌ | 109/128 [3:56:06<00:41,  2.18s/it] 86%|████████▌ | 110/128 [3:56:07<00:33,  1.86s/it] 87%|████████▋ | 111/128 [3:56:25<01:42,  6.06s/it] 88%|████████▊ | 112/128 [3:56:28<01:23,  5.24s/it] 88%|████████▊ | 113/128 [3:56:29<00:58,  3.90s/it] 89%|████████▉ | 114/128 [3:56:29<00:40,  2.92s/it] 90%|████████▉ | 115/128 [3:56:30<00:30,  2.33s/it] 91%|█████████ | 116/128 [3:56:31<00:22,  1.92s/it] 91%|█████████▏| 117/128 [3:56:31<00:15,  1.41s/it] 93%|█████████▎| 119/128 [3:56:31<00:07,  1.21it/s] 94%|█████████▍| 120/128 [3:56:32<00:06,  1.20it/s] 95%|█████████▌| 122/128 [3:56:32<00:03,  1.92it/s] 96%|█████████▌| 123/128 [3:56:33<00:02,  1.77it/s] 97%|█████████▋| 124/128 [3:56:38<00:06,  1.68s/it] 98%|█████████▊| 125/128 [3:56:40<00:05,  1.82s/it] 98%|█████████▊| 126/128 [3:56:49<00:07,  3.64s/it] 99%|█████████▉| 127/128 [3:56:58<00:05,  5.21s/it]100%|██████████| 128/128 [3:57:10<00:00,  7.04s/it]100%|██████████| 128/128 [3:57:10<00:00, 111.17s/it]
+Updated memory part 3:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an autopsy in 1934, she discovered a 14-day old human embryo, the earliest yet studied at the time. Later in her career, Dr. Ramsey worked on a team that used cineradiology to reveal the workings of the placental circulatory system in primates.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, held the position of phys
+
+...(truncated)
+
+urer was an English government position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, is not related to the television sitcom Meet Corliss Archer. The government position she held is still physician, placentologist, and embryologist.
+user:
+You are presented with a problem and a previous memory that is divided into 4 parts. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Elizabeth M. Ramsey, M.D. (17 February 1906 - 2 July 1993) was an American physician, placentologist, and embryologist known for pioneering the study of early human embryos and the structure and circulatory system of the placenta. She was a researcher at the Carnegie Institution of Washington for nearly forty years. While performing an au
+
+...(truncated)
+
+ent position and has been a British government position since the Acts of Union of 1707. A holder of the post would be the third-highest-ranked Great Officer of State, below the Lord High Steward and the Lord High Chancellor.
+Therefore, the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is physician, placentologist, and embryologist.
+The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert.
+Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Elizabeth M. Ramsey, is not related to the television sitcom Meet Corliss Archer. The government position she held is still physician, placentologist, and embryologist.
+</memory_4>
+
+Your answer:
+
+assistant:
+Therefore, the answer is physician, placentologist, and embryologist.
+Time taken: 14230.295567512512 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3019.66it/s]
+Time taken: 0.0014042854309082031 seconds
+========================================New Item Start========================================
+Therefore, the answer is physician, placentologist, and embryologist.
+--------------------------------------------------------------------------------
+physician, placentologist, and embryologist
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [800]
+f1: 71.85
+em: 58.59
+sub_em: 75.0
+Total: 128
+
+real	237m16.006s
+user	1m55.118s
+sys	0m6.429s

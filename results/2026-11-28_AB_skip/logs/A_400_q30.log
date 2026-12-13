@@ -1,0 +1,317 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400', save_file='MemoryAgent-7B-q30', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Mosholu Parkway
+The Mosholu Parkway is a hybrid freeway-standard parkway and grade-level roadway in the New York City borough of the Bronx, constructed from 1935 to 1937 as part of the roadway network created under Robert Moses. The roadway extends for 3.0 mi between the New York Botanical Garden (where its southeast end meets the Bronx River Parkway) and Van Cortlandt Park (where its northwest end meets the Henry Hudson Parkway). The New York 
+
+...(truncated)
+
+ animated characters. This is mostly because Daniel Johns was incapacitated by his reactive arthritis, and the band needed to release another song to prevent commercial momentum for the album to come to a complete halt.
+
+Document 34:
+Treat Williams
+Richard Treat Williams (born December 1, 1951) is an American actor and children's book author who has appeared on film, stage and television. He first became well known for his starring role in the 1979 film "Hair", and later also starred in the films "Prince of the City", "Once Upon a Time in America", "The Late Shift" and "127 Hours". From 2002 to 2006, he was the lead of the television series "Everwood" and was nominated for two Screen Actors Guild Awards.
+
+Document 35:
+Shadows of Knight (album)
+Shadows of Knight is the third studio album by American garage rock band The Shadows of Knight, and was released on Super K Productions, SKS 6002, in 1969. Recording for the album came after lead vocalist Jim
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the position of Secretary of State for Constitutional Affairs was held by the Deputy Prime Minister. However, there is no mention of Shirley Temple Black holding this position. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell, but it does provide information about Shirley Temple Black's diplomatic roles.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. T
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the position of Secretary of State for Constitutional Affairs was held by the Deputy Prime Minister. However, there is no mention of Shirley Temple Black holding this position. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell, but it does provide information about Shirley Temple Black's diplomatic roles. The section also mentions that "A Kiss for Corliss" is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. It stars Shirley Temple in her final starring role as well as her final film appearance. It is a sequel to the 1945 film "Kiss and Tell." The film was released on November 25, 1949, by United Artists. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell is Shirley Temple, who has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. T
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an a
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States. The section does not provide any new information regarding the government positions held by Shirley Temple.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an a
+
+...(truncated)
+
+adult fantasy novel written by American writer Victoria Aveyard. It was her first series and her first novel. It was published in February 2015. Its sequels are "Glass Sword" and "King's Cage". Red Queen won the 2015 Goodreads Choice Award for Debut Goodreads Author and was nominated for the 2015 Goodreads Choice Award for Young Adult Fantasy & Science Fiction.
+
+Document 257:
+Chellamae
+Chellamae (Tamil: செல்லமே ; English: Darling ) is a 2004 Tamil film directed by Gandhi Krishna, who directed the critically acclaimed "Nila Kaalam". The film stars Vishal, Reema Sen, Bharath, Bhanupriya and Vivek.Jyothika was initially approached for the Lead role. The film's score and soundtrack are composed by Harris Jayaraj. This film marks the debut of Vishal Krishna as an actor. It was dubbed into Telugu as "Prema Chadaragam".
+
+Document 258:
+The Deep (short story)
+"The Deep" is a science fiction novelette by American writer Isaac Asimov. It was written in July 1
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States. The section does not provide any new information regarding the government positions held by Shirley Temple.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an a
+
+...(truncated)
+
+ Mannie Fresh) and the Hot Boy$ (B.G., Juvenile, Lil Wayne and Turk). After meeting at Cash Money Records, established in 1991, the young money millionaires were introduced to the world in 2001, largely due to Lil Wayne's album, "500 Degreez". The Cash Money Millionaires went on numerous tours, including tours with the Ruff Ryders and Nelly. In September 2000, the Millionaires released "Baller Blockin", the soundtrack to the "Baller Blockin' " in which they starred. In 2001, the group disbanded due to monetary issues.
+
+Document 289:
+Odell Borg
+Odell Borg is a native flute maker, teacher, and record producer. He has produced records with Jan 'Looking Wolf', Zach Farley, Harry Seavey, Travis Terry, and Naomi Littletree. Before making flutes, Odell was a leather craftsman and a draftsman. In 1988, Odell received his first native flute as a gift, and after a few of years playing it he began making flutes of his own.
+
+Document 290:
+MotorStorm
+MotorStorm
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government position and has been a British government position since the Acts of Union of 1707. However, this information does not affect the answer to the problem.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an a
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government positio
+
+...(truncated)
+
+he novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews. The section also mentions that the 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum. The section also mentions that the 1954 Torneo di Viareggio is the 1954 winners of the Torneo di Viareggio. However, this information does not affect the answer to the problem.
+user:
+  1%|          | 1/128 [48:58<103:39:16, 2938.24s/it]  2%|▏         | 2/128 [48:59<42:22:11, 1210.57s/it]   2%|▏         | 3/128 [49:29<23:18:57, 671.50s/it]   3%|▎         | 4/128 [49:34<14:03:43, 408.25s/it]  4%|▍         | 5/128 [49:34<8:55:15, 261.10s/it]   6%|▋         | 8/128 [49:35<3:25:43, 102.86s/it]  7%|▋         | 9/128 [49:35<2:38:20, 79.83s/it]   8%|▊         | 10/128 [49:36<1:59:14, 60.63s/it]  9%|▊         | 11/128 [49:37<1:28:00, 45.13s/it] 10%|█         | 13/128 [49:37<49:59, 26.09s/it]   11%|█         | 14/128 [49:41<39:43, 20.91s/it] 12%|█▏        | 15/128 [49:41<29:39, 15.75s/it] 12%|█▎        | 16/128 [49:41<21:49, 11.69s/it] 13%|█▎        | 17/128 [49:41<15:46,  8.53s/it] 14%|█▍        | 18/128 [49:42<11:21,  6.20s/it] 15%|█▍        | 19/128 [49:42<08:29,  4.68s/it] 16%|█▌        | 20/128 [49:43<06:17,  3.50s/it] 17%|█▋        | 22/128 [49:47<04:56,  2.79s/it] 18%|█▊        | 23/128 [49:47<03:47,  2.16s/it] 19%|█▉        | 24/128 [49:51<04:20,  2.51s/it] 22%|██▏       | 28/128 [49:51<01:42,  1.03s/it] 24%|██▍       | 31/128 [49:52<01:13,  1.32it/s] 27%|██▋       | 34/128 [49:52<00:47,  1.96it/s] 28%|██▊       | 36/128 [49:52<00:39,  2.30it/s] 29%|██▉       | 37/128 [49:54<00:49,  1.83it/s] 30%|██▉       | 38/128 [49:54<00:45,  1.98it/s] 31%|███▏      | 40/128 [49:54<00:30,  2.85it/s] 34%|███▎      | 43/128 [49:54<00:18,  4.58it/s] 35%|███▌      | 45/128 [49:54<00:16,  5.13it/s] 38%|███▊      | 48/128 [49:54<00:10,  7.45it/s] 40%|███▉      | 51/128 [49:55<00:09,  8.39it/s] 41%|████▏     | 53/128 [49:55<00:13,  5.45it/s] 43%|████▎     | 55/128 [49:56<00:11,  6.40it/s] 46%|████▌     | 59/128 [49:56<00:08,  8.18it/s] 48%|████▊     | 61/128 [49:56<00:07,  9.29it/s] 49%|████▉     | 63/128 [49:56<00:06, 10.52it/s] 52%|█████▏    | 66/128 [49:56<00:04, 13.47it/s] 53%|█████▎    | 68/128 [49:57<00:05, 11.26it/s] 56%|█████▋    | 72/128 [49:57<00:04, 11.86it/s] 59%|█████▉    | 76/128 [49:57<00:03, 16.01it/s] 62%|██████▏   | 79/128 [49:57<00:03, 15.95it/s] 64%|██████▍   | 82/128 [49:57<00:03, 13.90it/s] 66%|██████▌   | 84/128 [49:58<00:03, 13.90it/s] 67%|██████▋   | 86/128 [49:58<00:03, 11.55it/s] 70%|███████   | 90/128 [49:58<00:02, 15.32it/s] 72%|███████▏  | 92/128 [49:58<00:02, 14.18it/s] 73%|███████▎  | 94/128 [49:58<00:02, 14.86it/s] 75%|███████▌  | 96/128 [49:58<00:02, 13.89it/s] 77%|███████▋  | 99/128 [49:59<00:02, 14.50it/s] 79%|███████▉  | 101/128 [49:59<00:01, 14.97it/s] 80%|████████  | 103/128 [49:59<00:01, 15.77it/s] 83%|████████▎ | 106/128 [49:59<00:01, 18.75it/s] 85%|████████▌ | 109/128 [49:59<00:01, 14.20it/s] 88%|████████▊ | 112/128 [49:59<00:01, 15.63it/s] 90%|████████▉ | 115/128 [50:00<00:00, 18.44it/s] 92%|█████████▏| 118/128 [50:00<00:00, 20.08it/s] 95%|█████████▍| 121/128 [50:01<00:00,  7.31it/s] 96%|█████████▌| 123/128 [50:06<00:03,  1.36it/s] 98%|█████████▊| 125/128 [50:17<00:05,  1.85s/it] 98%|█████████▊| 126/128 [50:18<00:03,  1.77s/it] 99%|█████████▉| 127/128 [50:19<00:01,  1.69s/it]100%|██████████| 128/128 [50:22<00:00,  1.89s/it]100%|██████████| 128/128 [50:22<00:00, 23.61s/it]
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an a
+
+...(truncated)
+
+s Most Beautiful is the eighth album by Finnish symphonic power metal band Nightwish. It was released on March 27, 2015 in Argentina and most of Europe, March 30 in the UK, and March 31 in the US. The album is the band's first featuring singer Floor Jansen and the first with Troy Donockley as a full-time member. It was recorded without drummer Jukka Nevalainen, who took a break from the band due to severe insomnia. Drumming was by Kai Hahto of Wintersun and Swallow the Sun. The album includes only five Nightwish members, despite its being their first album release as a sextet.
+
+Document 392:
+Meyers Mill, South Carolina
+Meyers Mill was an unincorporated community in southwestern Barnwell County, South Carolina, United States. The area was originally settled by the Meyer family in the late 19th century. Meyers Mill grew after a train stop was built on a new rail line. In 1951, it was acquired by the U.S. Atomic Energy Commission as part of a site for
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who portrayed Corliss Archer in the film Kiss and Tell, Shirley Temple, has held several government positions, including United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States. The section also mentions that the post of Lord High Treasurer or Lord Treasurer was an English government positio
+
+...(truncated)
+
+ the problem. The section also mentions that Noël Riley Fitch is a biographer and historian of expatriate intellectuals in Paris in the first half of the 20th century. She is the author of several books on Paris ("Literary Cafes of Paris", "Walks in Hemingway’s Paris) as well as three biographies: "Sylvia Beach and the Lost Generation" (1983), translated into Japanese, Spanish, German, Italian and French; "Anaïs: The Erotic Life of Anaïs Nin" (1993), published in French, German, Spanish, Portuguese, and Polish, and nominated for the Grand prix des lectrices de Elle; and she is the first authorized biographer of Julia Child, with "Appetite for Life: the Biography of Julia Child" (1997). However, this information does not affect the answer to the problem. The section also mentions that the Swedish Higher Education Act is the Swedish law governing higher education in Sweden. Around 80% of the funding for higher education in Sweden is provided by the government. The Swedish higher
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Shirley Temple Black (April 23, 1928 – February 10, 2014) was an American actress, singer, dancer, businesswoman, and diplomat who was Hollywood's number one box-office draw as a child actress from 1935 to 1938. As an adult, she was named United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States. Therefore, the woman who
+
+...(truncated)
+
+ also mentions that Noël Riley Fitch is a biographer and historian of expatriate intellectuals in Paris in the first half of the 20th century. She is the author of several books on Paris ("Literary Cafes of Paris", "Walks in Hemingway’s Paris) as well as three biographies: "Sylvia Beach and the Lost Generation" (1983), translated into Japanese, Spanish, German, Italian and French; "Anaïs: The Erotic Life of Anaïs Nin" (1993), published in French, German, Spanish, Portuguese, and Polish, and nominated for the Grand prix des lectrices de Elle; and she is the first authorized biographer of Julia Child, with "Appetite for Life: the Biography of Julia Child" (1997). However, this information does not affect the answer to the problem. The section also mentions that the Swedish Higher Education Act is the Swedish law governing higher education in Sweden. Around 80% of the funding for higher education in Sweden is provided by the government. The Swedish higher
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Chief of Protocol of the United States.
+Time taken: 3022.5625166893005 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4060.31it/s]
+Time taken: 0.0010459423065185547 seconds
+========================================New Item Start========================================
+Therefore, the answer is Chief of Protocol of the United States.
+--------------------------------------------------------------------------------
+Chief of Protocol of the United States
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+1.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 73.7
+em: 58.59
+sub_em: 77.34
+Total: 128
+
+real	50m28.262s
+user	1m11.176s
+sys	0m4.597s

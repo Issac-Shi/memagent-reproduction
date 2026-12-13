@@ -1,0 +1,84 @@
+{
+  "run_id": "2026-11-29_B_full-repeat",
+  "server_run_id": "2026-11-29_B_full-repeat",
+  "description": "Repeat of the group-B full read at 28K of 2026-11-28_AB_skip, same machine, new server session",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "6e61ff3",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "B",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "RUN_ID=2026-11-29_B_full-repeat RUN_GROUPS=B LENS=200 CONFIGS=full AUTO_SHUTDOWN=1 SHUTDOWN_DELAY_MIN=30 bash /root/autodl-tmp/scripts/improve/run_skip.sh full",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "B": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/Qwen2.5-7B-Instruct --served-model-name Qwen/Qwen2.5-7B-Instruct --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model Qwen/Qwen2.5-7B-Instruct --tokenizer /root/autodl-tmp/models/Qwen2.5-7B-Instruct --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_B_full-repeat/ruler_hqa_200 --save_file Qwen-7B-full --n_proc 256"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T04:15:55+08:00",
+  "end": "2026-11-29T04:35:23+08:00",
+  "eval_seconds": {
+    "Qwen-7B-full_200": 1122
+  },
+  "cost": {
+    "gpu_hours": 0.324,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 0.71,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_200/Qwen-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 50.0,
+      "strict": 46.09,
+      "no_answer": 0,
+      "sha256": "d573dffa23578ae8c6f937f0858851671015b4246e5601bd5e353be60ef24b98",
+      "trace": "ruler_hqa_200/traces/Qwen-7B-full.jsonl",
+      "trace_sha256": "62eed75abe73db02e13564fbf71851a589c15c2fb31a58a4dfe7529d125a2653"
+    }
+  },
+  "logs": [
+    "logs/B_200_full.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "5795874c036b1981af5ad3e1f1b5a549df2469d79751ce2c7b930e33a9ed1e91"
+  },
+  "notes": []
+}

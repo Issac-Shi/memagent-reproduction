@@ -1,0 +1,121 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200', save_file='Qwen-7B-qm70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]  1%|          | 1/128 [05:26<11:30:53, 326.41s/it]  2%|▏         | 3/128 [05:26<2:56:23, 84.67s/it]    4%|▍         | 5/128 [05:27<1:25:03, 41.49s/it]  5%|▍         | 6/128 [05:28<1:02:11, 30.59s/it]  6%|▋         | 8/128 [05:28<34:40, 17.34s/it]    9%|▉         | 12/128 [05:29<15:04,  7.79s/it] 12%|█▏        | 15/128 [05:29<09:21,  4.97s/it] 13%|█▎        | 17/128 [05:30<06:49,  3.69s/it] 14%|█▍        | 18/128 [05:30<05:52,  3.20s/it] 16%|█▌        | 20/128 [05:31<04:07,  2.29s/it] 18%|█▊        | 23/128 [05:31<02:26,  1.40s/it] 23%|██▎       | 30/128 [05:31<01:00,  1.63it/s] 34%|███▎      | 43/128 [05:31<00:21,  4.01it/s] 44%|████▍     | 56/128 [05:31<00:09,  7.27it/s] 50%|█████     | 64/128 [05:32<00:06,  9.59it/s] 59%|█████▊    | 75/128 [05:32<00:03, 14.23it/s] 67%|██████▋   | 86/128 [05:32<00:02, 19.21it/s] 73%|███████▎  | 94/128 [05:32<00:01, 22.20it/s] 79%|███████▉  | 101/128 [05:32<00:01, 20.78it/s] 83%|████████▎ | 106/128 [05:33<00:01, 18.40it/s] 86%|████████▌ | 110/128 [05:33<00:01, 15.91it/s] 88%|████████▊ | 113/128 [05:33<00:00, 15.23it/s] 91%|█████████ | 116/128 [05:34<00:00, 15.47it/s] 93%|█████████▎| 119/128 [05:34<00:00, 14.28it/s] 95%|█████████▍| 121/128 [05:34<00:00, 10.53it/s] 96%|█████████▌| 123/128 [05:35<00:00, 10.66it/s] 98%|█████████▊| 125/128 [05:35<00:00,  8.66it/s] 99%|█████████▉| 127/128 [05:35<00:00,  7.50it/s]100%|██████████| 128/128 [05:36<00:00,  6.07it/s]100%|██████████| 128/128 [05:36<00:00,  2.63s/it]
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ an American writer, known for his historical non-fiction publications. Stratton lives in suburban Austin, Texas. (Note: This is "not" the actor W. K. Stratton from the television show Baa Baa Black Sheep.)
+
+Document 74:
+The Farewell Party
+The Farewell Party (Hebrew: מיתה טובה‎ ‎ Mita Tova) is a 2014 Israeli drama film about the use of a euthanasia device, directed by Tal Granit and Sharon Maymon. It was nominated for the Ophir Award for Best Film. The fil
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo, as mentioned in Document 88. Additionally, Charles Craft (Document 81) edited the television series "Meet Corliss Archer," which is related to the TV series version of the show. However, the specific government position held by the woman who portrayed Corliss Archer is not mentioned in the provided documents. The relevant information is that Janet Waldo voiced Corliss Archer in various media, including the television series "Meet Corliss Archer," but no government position is stated.
+
+The position of Secretary of State for Constitutional Affairs (Document 109) is a British Government position, but this does not pertain to the character Corliss Archer. Therefore, based on the given information, we know Janet Waldo portrayed Corliss Archer, but we cannot determine what government position she held, if any.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo, as mentioned in Document 88. Additionally, Charles Craft (Document 81) edited the television series "Meet Corliss Archer," which is related to the TV series version of the show. However, the specific government position held by the woman who portrayed Corliss Archer is not mentioned in the provided documents. The relevant information is that Janet Waldo voiced Corliss Archer in various media, incl
+
+...(truncated)
+
+ witness an Earthrise; escape the gravity of another celestial body (Earth's moon); and re-enter the gravitational well of Earth. The 1968 mission, the third flight of the Saturn V rocket and that rocket's first crewed launch, was also the first human spaceflight launch from the Kennedy Space Center, Florida, located adjacent to Cape Canaveral Air Force Station.
+
+Document 141:
+Race Wars (The Fast and the Furious)
+Race Wars is a drag racing event in the movie "The Fast and the Furious", which describes the underground illegal racing scene in Los Angeles, California, that character Dominic Toretto (Vin Diesel) and his team invent. Race Wars is not mentioned again until they reference it in the seventh installment of the "Fast and Furious" franchise, "Furious 7". The event consists of drag races where racers compete for large amounts of cash or pink slips, while beautiful women dance around the cars and throughout the event. There is a real life event
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo, as mentioned in Document 88. The section provided does not contain any information about Janet Waldo holding a government position. Therefore, there is no new information to update the memory regarding the government position held by Janet Waldo. The memory remains unchanged in terms of the government position:
+
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo.
+- No specific government position held by Janet Waldo is mentioned or can be inferred from the provided section.
+
+The memory retains the information that Janet Waldo voiced Corliss Archer in various media, including the television series "Meet Corliss Archer," but no government position is stated.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo, as mentioned in Document 88. The section provided does not contain any information about Janet Waldo holding a government position. Therefore, there is no new information to update the memory regarding the government position held by Janet Waldo. The memory remains unchanged in terms of the government position:
+
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" was Janet Waldo.
+- No specific government position held by Janet Waldo is mentioned or can be inferred from the provided section.
+
+The memory retains the information that Janet Waldo voiced Corliss Archer in various media, including the television series "Meet Corliss Archer," but no government position is stated.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that the memory does not provide information about the government position held by Janet Waldo.
+Time taken: 336.12769055366516 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3792.32it/s]
+Time taken: 0.0011668205261230469 seconds
+========================================New Item Start========================================
+Therefore, the answer is that the memory does not provide information about the government position held by Janet Waldo.
+--------------------------------------------------------------------------------
+that the memory does not provide information about the government position held by Janet Waldo
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 40.09
+em: 25.0
+sub_em: 44.53
+Total: 128
+
+real	5m41.498s
+user	0m37.767s
+sys	0m4.288s

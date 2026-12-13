@@ -1,0 +1,254 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_400', save_file='Qwen-7B-q50', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Mosholu Parkway
+The Mosholu Parkway is a hybrid freeway-standard parkway and grade-level roadway in the New York City borough of the Bronx, constructed from 1935 to 1937 as part of the roadway network created under Robert Moses. The roadway extends for 3.0 mi between the New York Botanical Garden (where its southeast end meets the Bronx River Parkway) and Van Cortlandt Park (where its northwest end meets the Henry Hudson Parkway). The New York 
+
+...(truncated)
+
+ animated characters. This is mostly because Daniel Johns was incapacitated by his reactive arthritis, and the band needed to release another song to prevent commercial momentum for the album to come to a complete halt.
+
+Document 34:
+Treat Williams
+Richard Treat Williams (born December 1, 1951) is an American actor and children's book author who has appeared on film, stage and television. He first became well known for his starring role in the 1979 film "Hair", and later also starred in the films "Prince of the City", "Once Upon a Time in America", "The Late Shift" and "127 Hours". From 2002 to 2006, he was the lead of the television series "Everwood" and was nominated for two Screen Actors Guild Awards.
+
+Document 35:
+Shadows of Knight (album)
+Shadows of Knight is the third studio album by American garage rock band The Shadows of Knight, and was released on Super K Productions, SKS 6002, in 1969. Recording for the album came after lead vocalist Jim
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. She is an American actress with a variety of notable roles, including winning Primetime Emmy Awards for her performances in "Huff" and "Will & Grace." Additionally, she received a Primetime Emmy Award nomination for her role in "Back When We Were Grownups," where she portrayed Marilyn Truman.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. She is an American actress with a variety of notable roles, including winning Primetime Emmy Awards for her performances in "Huff" and "Will & Grace." Additionally, she received a Primetime Emmy Award nomination for her role in "Back When We Were Grownups," where she portrayed Marilyn Truman.
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "S
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held various government positions. Specifically, she was elected mayor of Jackson, Mississippi, in the 2017 mayoral election, defeating eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held various government positions. Specifically, she was elected mayor of Jackson, Mississippi, in the 2017 mayoral election, defeating eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide.
+</memory>
+
+<section>
+ also used for a 1959 Pearl Bailey LP (Roulette R-25016).
+
+Document 115
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election, defeating eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Additionally, Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats".
+user:
+  1%|          | 1/128 [16:51<35:41:41, 1011.82s/it]  2%|▏         | 2/128 [16:52<14:35:26, 416.88s/it]   2%|▏         | 3/128 [17:34<8:32:16, 245.89s/it]   3%|▎         | 4/128 [17:35<5:08:00, 149.03s/it]  4%|▍         | 5/128 [17:37<3:17:03, 96.12s/it]   5%|▍         | 6/128 [17:45<2:14:18, 66.06s/it]  5%|▌         | 7/128 [17:50<1:32:54, 46.07s/it]  6%|▋         | 8/128 [17:50<1:03:06, 31.56s/it]  7%|▋         | 9/128 [17:55<46:03, 23.22s/it]    8%|▊         | 10/128 [17:56<31:59, 16.27s/it]  9%|▊         | 11/128 [18:11<31:13, 16.01s/it]  9%|▉         | 12/128 [18:15<23:53, 12.36s/it] 10%|█         | 13/128 [18:19<18:35,  9.70s/it] 11%|█         | 14/128 [18:19<12:59,  6.83s/it] 12%|█▏        | 15/128 [18:21<10:01,  5.32s/it] 12%|█▎        | 16/128 [18:23<08:16,  4.43s/it]You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election, defeating eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Additionally, Blythe Danner also voiced the character of Josie in the animated series "Josie and t
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Additionally, Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats".
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Additionally, Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats".
+</memory>
+
+...(truncated)
+
+ Mannie Fresh) and the Hot Boy$ (B.G., Juvenile, Lil Wayne and Turk). After meeting at Cash Money Records, established in 1991, the young money millionaires were introduced to the world in 2001, largely due to Lil Wayne's album, "500 Degreez". The Cash Money Millionaires went on numerous tours, including tours with the Ruff Ryders and Nelly. In September 2000, the Millionaires released "Baller Blockin", the soundtrack to the "Baller Blockin' " in which they starred. In 2001, the group disbanded due to monetary issues.
+
+Document 289:
+Odell Borg
+Odell Borg is a native flute maker, teacher, and record producer. He has produced records with Jan 'Looking Wolf', Zach Farley, Harry Seavey, Travis Terry, and Naomi Littletree. Before making flutes, Odell was a leather craftsman and a draftsman. In 1988, Odell received his first native flute as a gift, and after a few of years playing it he began making flutes of his own.
+
+Document 290:
+MotorStorm
+MotorStorm
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats". 
+
+This updated memory includes the new information that Blythe Danner held the position of mayor of Jackson, Mississippi, further elaborating on her political involvement.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held various government positions, including being elected mayor of Jackson, Mississippi, in the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats". 
+
+This updated memory i
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held the position of mayor of Jackson, Mississippi, after winning the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats". 
+
+This updated memory includes the new information that Blythe Danner held the position of mayor of Jackson, Mississippi, further elaborating on her political involvement.
+user:
+ 13%|█▎        | 17/128 [18:36<13:05,  7.08s/it] 14%|█▍        | 18/128 [18:37<09:17,  5.07s/it] 15%|█▍        | 19/128 [18:42<09:03,  4.99s/it] 16%|█▌        | 20/128 [18:54<12:45,  7.09s/it] 16%|█▋        | 21/128 [19:02<13:30,  7.57s/it] 17%|█▋        | 22/128 [19:11<13:52,  7.85s/it] 18%|█▊        | 23/128 [19:12<10:30,  6.01s/it] 19%|█▉        | 24/128 [19:21<11:39,  6.72s/it] 20%|█▉        | 25/128 [19:21<08:08,  4.74s/it] 21%|██        | 27/128 [19:21<04:21,  2.59s/it] 22%|██▏       | 28/128 [19:21<03:20,  2.00s/it] 23%|██▎       | 29/128 [19:26<04:30,  2.73s/it] 23%|██▎       | 30/128 [19:31<05:34,  3.41s/it] 24%|██▍       | 31/128 [19:32<04:27,  2.76s/it] 26%|██▌       | 33/128 [19:33<02:30,  1.58s/it] 27%|██▋       | 35/128 [19:33<01:44,  1.12s/it] 28%|██▊       | 36/128 [19:35<01:58,  1.29s/it] 30%|███       | 39/128 [19:35<01:01,  1.45it/s] 31%|███▏      | 40/128 [19:36<00:52,  1.69it/s] 34%|███▎      | 43/128 [19:36<00:31,  2.69it/s] 34%|███▍      | 44/128 [19:36<00:28,  2.91it/s] 35%|███▌      | 45/128 [19:37<00:37,  2.21it/s] 36%|███▌      | 46/128 [19:37<00:34,  2.40it/s] 38%|███▊      | 48/128 [19:38<00:25,  3.14it/s] 39%|███▉      | 50/128 [19:38<00:21,  3.68it/s] 41%|████      | 52/128 [19:39<00:20,  3.75it/s] 41%|████▏     | 53/128 [19:39<00:27,  2.69it/s] 42%|████▏     | 54/128 [19:40<00:27,  2.65it/s] 44%|████▍     | 56/128 [19:40<00:19,  3.68it/s] 46%|████▌     | 59/128 [19:41<00:17,  3.92it/s] 48%|████▊     | 61/128 [19:41<00:14,  4.48it/s] 48%|████▊     | 62/128 [19:41<00:16,  4.11it/s] 49%|████▉     | 63/128 [19:42<00:23,  2.71it/s] 52%|█████▏    | 66/128 [19:42<00:13,  4.66it/s] 55%|█████▌    | 71/128 [19:42<00:06,  8.38it/s] 62%|██████▏   | 79/128 [19:43<00:03, 13.35it/s] 64%|██████▍   | 82/128 [19:43<00:03, 13.56it/s] 66%|██████▌   | 84/128 [19:43<00:03, 14.32it/s] 69%|██████▉   | 88/128 [19:43<00:02, 15.77it/s] 71%|███████   | 91/128 [19:43<00:02, 17.81it/s] 73%|███████▎  | 94/128 [19:44<00:01, 17.58it/s] 77%|███████▋  | 99/128 [19:44<00:01, 14.96it/s] 79%|███████▉  | 101/128 [19:44<00:01, 13.58it/s] 81%|████████▏ | 104/128 [19:44<00:01, 15.95it/s] 84%|████████▎ | 107/128 [19:44<00:01, 18.36it/s] 86%|████████▌ | 110/128 [19:45<00:01, 17.84it/s] 88%|████████▊ | 113/128 [19:45<00:01, 12.70it/s] 90%|████████▉ | 115/128 [19:45<00:00, 13.47it/s] 91%|█████████▏| 117/128 [19:45<00:00, 12.05it/s] 93%|█████████▎| 119/128 [19:46<00:00,  9.14it/s] 95%|█████████▍| 121/128 [19:46<00:00,  7.50it/s] 95%|█████████▌| 122/128 [19:48<00:02,  2.25it/s] 96%|█████████▌| 123/128 [19:49<00:02,  1.75it/s] 97%|█████████▋| 124/128 [19:50<00:02,  1.70it/s] 98%|█████████▊| 126/128 [19:51<00:01,  1.89it/s] 99%|█████████▉| 127/128 [19:51<00:00,  2.05it/s]100%|██████████| 128/128 [19:53<00:00,  1.28it/s]100%|██████████| 128/128 [19:53<00:00,  9.32s/it]
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner has held the position of mayor of Jackson, Mississippi, after winning the 2017 mayoral election. She defeated eight other candidates including the incumbent mayor Tony Yarber in the primary. She won the general election in a landslide. Blythe Danner also voiced the character of Josie in the animated series "Josie and the Pussycats". 
+
+This updated memory includes the new information that Blythe Danner held the position of mayor of Jackson, Mississippi, further elaborating on her political involvement.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is the mayor of Jackson, Mississippi.
+Time taken: 1193.3264055252075 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3663.15it/s]
+Time taken: 0.0011823177337646484 seconds
+========================================New Item Start========================================
+Therefore, the answer is the mayor of Jackson, Mississippi.
+--------------------------------------------------------------------------------
+the mayor of Jackson, Mississippi
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 39.14
+em: 23.44
+sub_em: 39.06
+Total: 128
+
+real	19m58.889s
+user	1m8.844s
+sys	0m5.081s

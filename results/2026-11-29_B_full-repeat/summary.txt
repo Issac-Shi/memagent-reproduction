@@ -1,0 +1,4 @@
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+Qwen-7B-full  200  128  50.0  46.09  0  6.05  6.05  0.0  7.05  29812  809  1122
+
+All checks passed (1 result files).

@@ -1,0 +1,320 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_mhm-2/ruler_hqa_400', save_file='Qwen-7B-q30h4', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=4, head_tokens=1024, skip_query='q', skip_rate=0.3, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+No previous memory
+</memory_1>
+
+<memory_2>
+No previous memory
+</memory_2>
+
+<memory_3>
+No previous memory
+</memory_3>
+
+<memory_4>
+No previous memory
+</memory_4>
+
+<section>
+Document 1:
+Mosholu Parkway
+The Mosholu Parkway is a hybrid freeway-standard parkway and grade-level roadway in the New York City borough of the Bronx, constructed from 1935 to 1937 as part of the roadway network creat
+
+...(truncated)
+
+ed characters. This is mostly because Daniel Johns was incapacitated by his reactive arthritis, and the band needed to release another song to prevent commercial momentum for the album to come to a complete halt.
+
+Document 34:
+Treat Williams
+Richard Treat Williams (born December 1, 1951) is an American actor and children's book author who has appeared on film, stage and television. He first became well known for his starring role in the 1979 film "Hair", and later also starred in the films "Prince of the City", "Once Upon a Time in America", "The Late Shift" and "127 Hours". From 2002 to 2006, he was the lead of the television series "Everwood" and was nominated for two Screen Actors Guild Awards.
+
+Document 35:
+Shadows of Knight (album)
+Shadows of Knight is the third studio album by American garage rock band The Shadows of Knight, and was released on Super K Productions, SKS 6002, in 1969. Recording for the album came after lead vocalist Jim
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Outstanding Guest Actress in a Comedy Series for portraying Marilyn Truman on "Will & Grace" (2001–2006), and the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her roles in "We Were the Mulvaneys" (2002) and "Back When We Were Grownups" (2004). In "We Were the Mulvaneys," Danner portrayed Corliss Archer, and for this role, she also received a Golden Globe Award nomination for Best Actress – Miniseries or Television Film. Additionally, she held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+urphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner. In addition to her acting career, Blythe Danner held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+se of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner. In addition to her acting career, Blythe Danner held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner, who also held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 1 with the new information that helps to answer the problem. Only memory part 1 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 1 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+antasy novel written by American writer Victoria Aveyard. It was her first series and her first novel. It was published in February 2015. Its sequels are "Glass Sword" and "King's Cage". Red Queen won the 2015 Goodreads Choice Award for Debut Goodreads Author and was nominated for the 2015 Goodreads Choice Award for Young Adult Fantasy & Science Fiction.
+
+Document 257:
+Chellamae
+Chellamae (Tamil: செல்லமே ; English: Darling ) is a 2004 Tamil film directed by Gandhi Krishna, who directed the critically acclaimed "Nila Kaalam". The film stars Vishal, Reema Sen, Bharath, Bhanupriya and Vivek.Jyothika was initially approached for the Lead role. The film's score and soundtrack are composed by Harris Jayaraj. This film marks the debut of Vishal Krishna as an actor. It was dubbed into Telugu as "Prema Chadaragam".
+
+Document 258:
+The Deep (short story)
+"The Deep" is a science fiction novelette by American writer Isaac Asimov. It was written in July 1
+</section>
+
+Updated memory part 1:
+
+assistant:
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Outstanding Guest Actress in a Comedy Series for portraying Marilyn Truman on "Will & Grace" (2001–2006), and the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her roles in "We Were the Mulvaneys" (2002) and "Back When We Were Grownups" (2004). In "We Were the Mulvaneys," Danner portrayed Corliss Archer, and for this role, she also received a Golden Globe Award nomination for Best Actress – Miniseries or Television Film. Additionally, she held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 2 with the new information that helps to answer the problem. Only memory part 2 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 2 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+ Fresh) and the Hot Boy$ (B.G., Juvenile, Lil Wayne and Turk). After meeting at Cash Money Records, established in 1991, the young money millionaires were introduced to the world in 2001, largely due to Lil Wayne's album, "500 Degreez". The Cash Money Millionaires went on numerous tours, including tours with the Ruff Ryders and Nelly. In September 2000, the Millionaires released "Baller Blockin", the soundtrack to the "Baller Blockin' " in which they starred. In 2001, the group disbanded due to monetary issues.
+
+Document 289:
+Odell Borg
+Odell Borg is a native flute maker, teacher, and record producer. He has produced records with Jan 'Looking Wolf', Zach Farley, Harry Seavey, Travis Terry, and Naomi Littletree. Before making flutes, Odell was a leather craftsman and a draftsman. In 1988, Odell received his first native flute as a gift, and after a few of years playing it he began making flutes of his own.
+
+Document 290:
+MotorStorm
+MotorStorm
+</section>
+
+Updated memory part 2:
+
+assistant:
+Updated memory part 2:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner. In addition to her acting career, Blythe Danner held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+  1%|          | 1/128 [17:40<37:24:48, 1060.54s/it]  2%|▏         | 2/128 [17:47<15:25:59, 440.95s/it]   2%|▏         | 3/128 [17:51<8:23:03, 241.47s/it]   3%|▎         | 4/128 [17:52<5:02:34, 146.41s/it]  4%|▍         | 5/128 [17:53<3:12:26, 93.87s/it]   5%|▍         | 6/128 [17:53<2:06:22, 62.15s/it]  5%|▌         | 7/128 [17:56<1:25:48, 42.55s/it]  7%|▋         | 9/128 [17:56<44:01, 22.20s/it]    8%|▊         | 10/128 [17:58<33:15, 16.91s/it]  9%|▊         | 11/128 [18:03<26:32, 13.61s/it]  9%|▉         | 12/128 [18:03<19:07,  9.90s/it] 11%|█         | 14/128 [18:03<10:33,  5.56s/it] 12%|█▏        | 15/128 [18:04<08:29,  4.50s/it] 12%|█▎        | 16/128 [18:04<06:20,  3.40s/it] 14%|█▍        | 18/128 [18:05<03:55,  2.14s/it] 15%|█▍        | 19/128 [18:06<03:26,  1.90s/it] 16%|█▌        | 20/128 [18:08<03:30,  1.95s/it] 16%|█▋        | 21/128 [18:08<02:37,  1.47s/it] 17%|█▋        | 22/128 [18:09<01:57,  1.11s/it] 19%|█▉        | 24/128 [18:09<01:07,  1.54it/s] 20%|██        | 26/128 [18:09<00:42,  2.38it/s] 22%|██▏       | 28/128 [18:09<00:39,  2.55it/s] 24%|██▍       | 31/128 [18:10<00:23,  4.16it/s] 27%|██▋       | 34/128 [18:10<00:16,  5.84it/s] 28%|██▊       | 36/128 [18:10<00:14,  6.57it/s] 30%|██▉       | 38/128 [18:10<00:13,  6.48it/s] 31%|███▏      | 40/128 [18:12<00:27,  3.23it/s] 34%|███▍      | 44/128 [18:12<00:16,  5.25it/s] 36%|███▌      | 46/128 [18:13<00:23,  3.56it/s] 37%|███▋      | 47/128 [18:13<00:20,  3.89it/s] 38%|███▊      | 48/128 [18:13<00:20,  3.83it/s] 39%|███▉      | 50/128 [18:13<00:15,  5.16it/s] 41%|████      | 52/128 [18:14<00:12,  6.30it/s] 45%|████▍     | 57/128 [18:14<00:07,  9.50it/s] 46%|████▌     | 59/128 [18:14<00:07,  9.47it/s] 48%|████▊     | 61/128 [18:14<00:07,  9.32it/s] 49%|████▉     | 63/128 [18:15<00:06,  9.56it/s] 52%|█████▏    | 66/128 [18:15<00:05, 11.33it/s] 55%|█████▍    | 70/128 [18:15<00:04, 12.29it/s] 57%|█████▋    | 73/128 [18:15<00:04, 12.60it/s] 59%|█████▊    | 75/128 [18:16<00:05, 10.26it/s] 60%|██████    | 77/128 [18:16<00:05,  9.58it/s] 62%|██████▏   | 79/128 [18:16<00:04, 10.99it/s] 66%|██████▌   | 84/128 [18:17<00:07,  6.14it/s] 71%|███████   | 91/128 [18:18<00:04,  8.99it/s] 74%|███████▍  | 95/128 [18:18<00:03, 10.53it/s] 76%|███████▌  | 97/128 [18:18<00:02, 11.22it/s] 77%|███████▋  | 99/128 [18:18<00:02, 10.38it/s] 79%|███████▉  | 101/128 [18:18<00:02, 10.22it/s] 81%|████████▏ | 104/128 [18:18<00:01, 12.79it/s] 84%|████████▍ | 108/128 [18:19<00:01, 17.08it/s] 87%|████████▋ | 111/128 [18:19<00:00, 19.46it/s] 89%|████████▉ | 114/128 [18:19<00:00, 21.41it/s] 91%|█████████▏| 117/128 [18:19<00:00, 19.85it/s] 94%|█████████▍| 120/128 [18:20<00:01,  6.86it/s] 95%|█████████▌| 122/128 [18:21<00:01,  5.93it/s] 97%|█████████▋| 124/128 [18:21<00:00,  6.46it/s] 98%|█████████▊| 126/128 [18:22<00:00,  3.83it/s] 99%|█████████▉| 127/128 [18:22<00:00,  4.06it/s]100%|██████████| 128/128 [18:23<00:00,  2.70it/s]100%|██████████| 128/128 [18:23<00:00,  8.62s/it]
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 3 with the new information that helps to answer the problem. Only memory part 3 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 3 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+ritten by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory part 3:
+
+assistant:
+Updated memory part 3:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner, who also held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory that is divided into 4 parts. Please read the provided section carefully and update memory part 4 with the new information that helps to answer the problem. Only memory part 4 is replaced by your output; the other parts are kept unchanged. Be sure to retain all relevant details from memory part 4 while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Out
+
+...(truncated)
+
+Beautiful is the eighth album by Finnish symphonic power metal band Nightwish. It was released on March 27, 2015 in Argentina and most of Europe, March 30 in the UK, and March 31 in the US. The album is the band's first featuring singer Floor Jansen and the first with Troy Donockley as a full-time member. It was recorded without drummer Jukka Nevalainen, who took a break from the band due to severe insomnia. Drumming was by Kai Hahto of Wintersun and Swallow the Sun. The album includes only five Nightwish members, despite its being their first album release as a sextet.
+
+Document 392:
+Meyers Mill, South Carolina
+Meyers Mill was an unincorporated community in southwestern Barnwell County, South Carolina, United States. The area was originally settled by the Meyer family in the late 19th century. Meyers Mill grew after a train stop was built on a new rail line. In 1951, it was acquired by the U.S. Atomic Energy Commission as part of a site for
+</section>
+
+Updated memory part 4:
+
+assistant:
+Updated memory part 4:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner, who also held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+user:
+You are presented with a problem and a previous memory that is divided into 4 parts. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory_1>
+Updated memory part 1:
+Blythe Danner (born February 3, 1943) is an American actress. She won two Primetime Emmy Awards for Best Supporting Actress in a Drama Series for her role as Izzy Huffstodt on "Huff" (2004–2006), and a Tony Award for Best Featured Actress in a Play for her performance in "Butterflies Are Free" (1969–1972). Danner was nominated for two Primetime Emmy Awards for Outstanding Guest Actress in a Comedy Series for portraying Marilyn Truman on "Will & Grace" (2001–2006), and the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her roles in "We Were the Mulvaneys" (2002) and
+
+...(truncated)
+
+sition of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+</memory_1>
+
+<memory_2>
+Updated memory part 2:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner. In addition to her acting career, Blythe Danner held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+</memory_2>
+
+<memory_3>
+Updated memory part 3:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner, who also held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+</memory_3>
+
+<memory_4>
+Updated memory part 4:
+The woman who portrayed Corliss Archer in the miniseries "We Were the Mulvaneys" (2002) was Blythe Danner, who also held the position of Secretary of State for Constitutional Affairs in the British Government from 2003 to 2010.
+</memory_4>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Secretary of State for Constitutional Affairs in the British Government.
+Time taken: 1103.5222096443176 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4634.59it/s]
+Time taken: 0.0009756088256835938 seconds
+========================================New Item Start========================================
+Therefore, the answer is Secretary of State for Constitutional Affairs in the British Government.
+--------------------------------------------------------------------------------
+Secretary of State for Constitutional Affairs in the British Government
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 38.78
+em: 25.0
+sub_em: 39.06
+Total: 128
+
+real	18m29.654s
+user	1m8.794s
+sys	0m4.954s

@@ -1,0 +1,102 @@
+{
+  "run_id": "2026-11-29_A_mhm-112K",
+  "server_run_id": "2026-11-29_A_mhm-112K",
+  "description": "Multi-head memory at 112K, group A: the full read (single memory) and h4 (4 heads, least recently updated head rewritten), in the same server session",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "f586851",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "A",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "DATE=2026-11-29 DEADMAN_MIN=1040 STAGES=\"1 2 3 4\" bash /root/autodl-tmp/scripts/improve/run_mhm.sh (stage 4: RUN_ID=2026-11-29_A_mhm-112K RUN_GROUPS=A LENS=\"800\" CONFIGS=\"full h4\" PROBE=1 FOREGROUND=1 bash /root/autodl-tmp/scripts/improve/run_skip.sh full)",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 800 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm-112K/ruler_hqa_800 --save_file MemoryAgent-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 800 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_mhm-112K/ruler_hqa_800 --save_file MemoryAgent-7B-h4 --n_proc 256 --heads 4"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T21:44:48+08:00",
+  "end": "2026-11-30T05:08:21+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-full_800": 12305,
+    "MemoryAgent-7B-h4_800": 14236
+  },
+  "cost": {
+    "gpu_hours": 7.393,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 16.12,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_800/MemoryAgent-7B-full.jsonl": {
+      "n": 128,
+      "sub_em": 77.34,
+      "strict": 68.75,
+      "no_answer": 0,
+      "sha256": "26503045bba81b67f4368ef0c70b104e43c13c2a1b7d82be987900c8b750aca5",
+      "trace": "ruler_hqa_800/traces/MemoryAgent-7B-full.jsonl",
+      "trace_sha256": "8dd4c34c568f5b92d5738ea7d76486f718472753f7dd247555fb975fc6ea6d4d"
+    },
+    "ruler_hqa_800/MemoryAgent-7B-h4.jsonl": {
+      "n": 128,
+      "sub_em": 75.0,
+      "strict": 68.75,
+      "no_answer": 0,
+      "sha256": "3f79ea98291d2eb204808fac010f3cd03a5a42dffe9f89b772cf3f849d5fa2e7",
+      "trace": "ruler_hqa_800/traces/MemoryAgent-7B-h4.jsonl",
+      "trace_sha256": "4588ef55bb541c12aa406ae0217d7a8e2a9740901318aa4738c689dc574ae4d4"
+    }
+  },
+  "logs": [
+    "logs/A_800_full.log",
+    "logs/A_800_h4.log",
+    "logs/probe.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "29b372d2ac049fce061c78a25457b6a52c8fcfe5fcd2ad5d521d3ae5c8ad93cc",
+    "probe_A_1129-214533.json": "c982f08d61439470f4c192a36e82117ed30f82d8f5775a3874036ea7d4e544bf"
+  },
+  "notes": [
+    "Before the evaluations, the fixed-prompt greedy probe of group A was identical byte for byte to the reference (probe_A_1129-160117.json of 2026-11-29_AB_mhm-val).",
+    "The full read is the 112K baseline (sub_em 77.34; paper: 79.69 in v1 Table 2 and ICLR Table 1, 76.56 in PI-Mem). It passed the check against the paper's range, 73.56 to 82.69.",
+    "summary.txt is the server's and reports a failed check: 11.2% of h4 updates hit max_tokens, over the 5% limit in the deployed check_run.py. The rule is max(5%, the single-memory rate at the same group and length); that rate for A 112K is the full read's 17.3%, measured in this run and set at 01:14, before the h4 file finished (commit 90af7a9). With it, scripts/improve/server/check_run.py --criteria passes."
+  ]
+}

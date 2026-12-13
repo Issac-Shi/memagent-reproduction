@@ -1,0 +1,15 @@
+[11-29 02:20:09] ===== diag 2026-11-29_B_diag-842 (842) on autodl-container-qky5xwlgwc-e6242d0a =====
+[11-29 02:20:14] server starting (pid 1654)
+[11-29 02:20:54] server ready
+[11-29 02:20:54] probe start
+[11-29 02:21:19] probe done (exit 0)
+[11-29 02:21:19] authors' code, B eval_200, attempt 1 (0 results so far)
+[11-29 02:38:51] authors' code, B eval_200 done: 128/128 results, sub_em 48.44
+[11-29 02:38:55] server stopped; GPU memory 1 MiB
+[11-29 02:39:05] ===== diag 2026-11-29_B_diag-842 (842b) on autodl-container-qky5xwlgwc-e6242d0a =====
+[11-29 02:39:10] server starting (pid 3134)
+[11-29 02:39:51] server ready
+[11-29 02:39:51] probe start
+[11-29 02:40:16] probe done (exit 0)
+[11-29 02:40:16] authors' code, B eval_200 done: 128/128 results, sub_em 48.44
+[11-29 02:40:20] server stopped; GPU memory 1 MiB

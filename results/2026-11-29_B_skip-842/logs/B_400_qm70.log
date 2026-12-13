@@ -1,0 +1,213 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_400', save_file='Qwen-7B-qm70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "Shadows of Knight" did not chart and was the last album featuring new material by the group until "A Knight to Remember", a single taken from the effort, "Shake", became a moderate national success in the United States.
+
+Document 36:
+Deep in the Valley
+Deep in the Valley (also known as "American Hot Babes" in the UK) is a 2009 romantic comedy written and directed by Christia
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "A Kiss for Corliss" (which is a sequel to "Kiss and Tell") was Shirley Temple. Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- "A Kiss for Corliss" was released on November 25, 1949, by United Artists. It was a comedy film directed by Richard Wallace and written by Howard Dimsdale.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "A Kiss for Corliss" (which is a sequel to "Kiss and Tell") was Shirley Temple. Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- "A Kiss for Corliss" was released on November 25, 1949, by United Artists. It was a comedy film directed by Richard Wallace and written by Howard Dimsdale.
+</memory>
+
+<section>
+ also used for a 1959 Pearl Bailey LP (Roulette R-25016).
+
+Document 115:
+E
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- There is no mention of Shirley Temple holding any government position. The provided section does not contain any new information regarding Shirley Temple's political career or government positions.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- There is no mention of Shirley Temple holding any government position. The provided section does not contain any new information regarding Shirley Tem
+
+...(truncated)
+
+adult fantasy novel written by American writer Victoria Aveyard. It was her first series and her first novel. It was published in February 2015. Its sequels are "Glass Sword" and "King's Cage". Red Queen won the 2015 Goodreads Choice Award for Debut Goodreads Author and was nominated for the 2015 Goodreads Choice Award for Young Adult Fantasy & Science Fiction.
+
+Document 257:
+Chellamae
+Chellamae (Tamil: செல்லமே ; English: Darling ) is a 2004 Tamil film directed by Gandhi Krishna, who directed the critically acclaimed "Nila Kaalam". The film stars Vishal, Reema Sen, Bharath, Bhanupriya and Vivek.Jyothika was initially approached for the Lead role. The film's score and soundtrack are composed by Harris Jayaraj. This film marks the debut of Vishal Krishna as an actor. It was dubbed into Telugu as "Prema Chadaragam".
+
+Document 258:
+The Deep (short story)
+"The Deep" is a science fiction novelette by American writer Isaac Asimov. It was written in July 1
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- Shirley Temple did not hold any government position mentioned in the previous memory, and the provided section does not contain any new information regarding Shirley Temple's political career or government positions.
+- However, a new piece of information was added about a government position: the "Village Accountant" (variously known as "Patwari", "Talati", "Patel", etc.) is an administrative government position found in rural parts of the Indian sub-continent. This position is relevant to the context of government roles and could be useful for future questions.
+user:
+  1%|          | 1/128 [09:01<19:05:51, 541.35s/it]  2%|▏         | 2/128 [09:29<8:22:27, 239.26s/it]   2%|▏         | 3/128 [09:35<4:37:07, 133.02s/it]  3%|▎         | 4/128 [09:35<2:46:27, 80.55s/it]   4%|▍         | 5/128 [09:36<1:45:47, 51.61s/it]  5%|▍         | 6/128 [09:40<1:12:18, 35.56s/it]  5%|▌         | 7/128 [09:57<59:28, 29.49s/it]    6%|▋         | 8/128 [09:58<40:42, 20.35s/it]  7%|▋         | 9/128 [09:58<27:52, 14.06s/it]  8%|▊         | 10/128 [09:59<19:54, 10.12s/it]  9%|▊         | 11/128 [10:25<29:09, 14.95s/it]  9%|▉         | 12/128 [10:29<22:27, 11.61s/it] 10%|█         | 13/128 [10:40<21:50, 11.40s/it] 11%|█         | 14/128 [10:41<15:49,  8.33s/it] 12%|█▏        | 15/128 [10:42<11:03,  5.87s/it] 12%|█▎        | 16/128 [10:58<17:08,  9.18s/it] 13%|█▎        | 17/128 [10:59<11:57,  6.46s/it] 14%|█▍        | 18/128 [11:00<09:02,  4.94s/it] 15%|█▍        | 19/128 [11:10<11:50,  6.52s/it] 16%|█▌        | 20/128 [11:20<13:20,  7.42s/it] 16%|█▋        | 21/128 [11:24<11:46,  6.60s/it] 17%|█▋        | 22/128 [11:26<09:00,  5.10s/it] 18%|█▊        | 23/128 [11:29<08:05,  4.63s/it] 19%|█▉        | 24/128 [11:30<05:45,  3.32s/it] 20%|█▉        | 25/128 [11:40<09:30,  5.54s/it] 20%|██        | 26/128 [11:45<09:08,  5.38s/it] 21%|██        | 27/128 [11:48<07:32,  4.48s/it] 22%|██▏       | 28/128 [11:48<05:22,  3.22s/it] 23%|██▎       | 29/128 [11:50<04:31,  2.74s/it] 23%|██▎       | 30/128 [11:53<04:49,  2.95s/it] 24%|██▍       | 31/128 [11:54<03:33,  2.20s/it] 25%|██▌       | 32/128 [11:54<02:30,  1.57s/it] 27%|██▋       | 35/128 [11:54<01:08,  1.35it/s] 28%|██▊       | 36/128 [11:56<01:23,  1.11it/s] 30%|███       | 39/128 [11:56<00:43,  2.04it/s] 32%|███▏      | 41/128 [11:56<00:30,  2.83it/s] 35%|███▌      | 45/128 [11:56<00:19,  4.27it/s] 37%|███▋      | 47/128 [11:56<00:16,  4.99it/s] 38%|███▊      | 49/128 [11:57<00:13,  5.79it/s] 40%|███▉      | 51/128 [11:58<00:28,  2.69it/s] 41%|████      | 52/128 [11:59<00:32,  2.35it/s] 41%|████▏     | 53/128 [11:59<00:27,  2.73it/s] 45%|████▍     | 57/128 [11:59<00:13,  5.12it/s] 52%|█████▏    | 67/128 [12:00<00:05, 11.76it/s] 58%|█████▊    | 74/128 [12:00<00:03, 14.79it/s] 62%|██████▏   | 79/128 [12:00<00:02, 17.81it/s] 64%|██████▍   | 82/128 [12:00<00:02, 17.46it/s] 66%|██████▋   | 85/128 [12:00<00:02, 16.56it/s] 70%|██████▉   | 89/128 [12:00<00:01, 19.99it/s] 72%|███████▏  | 92/128 [12:01<00:01, 19.53it/s] 75%|███████▌  | 96/128 [12:01<00:01, 19.99it/s] 78%|███████▊  | 100/128 [12:01<00:01, 20.22it/s] 80%|████████  | 103/128 [12:01<00:01, 21.47it/s] 83%|████████▎ | 106/128 [12:01<00:01, 19.65it/s] 85%|████████▌ | 109/128 [12:01<00:00, 21.25it/s] 88%|████████▊ | 112/128 [12:02<00:00, 19.44it/s] 90%|████████▉ | 115/128 [12:02<00:00, 13.36it/s] 91%|█████████▏| 117/128 [12:02<00:01,  9.48it/s] 93%|█████████▎| 119/128 [12:03<00:01,  6.73it/s] 95%|█████████▍| 121/128 [12:04<00:01,  4.50it/s] 95%|█████████▌| 122/128 [12:05<00:01,  3.57it/s] 97%|█████████▋| 124/128 [12:05<00:01,  3.75it/s] 98%|█████████▊| 125/128 [12:07<00:01,  1.61it/s] 98%|█████████▊| 126/128 [12:08<00:01,  1.81it/s]100%|██████████| 128/128 [12:10<00:00,  1.17it/s]100%|██████████| 128/128 [12:10<00:00,  5.71s/it]
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- Shirley Temple did not hold any government position mentioned in the previous memory, and the provided section does not contain any new information re
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- Shirley Temple did not hold any government position.
+- There is no new information in the provided section regarding Shirley Temple's political career or government positions.
+- However, the provided section includes a variety of unrelated information, such as details about the Duchess of Norfolk, various bands and musicians, and historical events. None of these details pertain to Shirley Temple or answer the question about her government position.
+- A new piece of information was added about a government position: the "Village Accountant" (variously known as "Patwari", "Talati", "Patel", etc.) is an administrative government position found in rural parts of the Indian sub-continent. This position is relevant to the context of government roles and could be useful for future questions.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+- The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple.
+- Shirley Temple was an American child actress who starred in several films in the 1930s and 1940s.
+- In "Kiss and Tell," she played a teenage girl named Corliss Archer who becomes interested in boys, causing concern among her parents.
+- Shirley Temple did not hold any government position.
+- There is no new information in the provided section regarding Shirley Temple's political career or government positions.
+- However, the provided section includes a variety of unrelated information, such as details about the Duchess of Norfolk, various bands and musicians, and historical events. None of these details pertain to Shirley Temple or answer the question about her government position.
+- A new piece of information was added about a government position: the "Village Accountant" (variously known as "Patwari", "Talati", "Patel", etc.) is an administrative government position found in rural parts of the Indian sub-continent. This position is relevant to the context of government roles and could be useful for future questions.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position.
+Time taken: 730.7997241020203 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 6105.25it/s]
+Time taken: 0.0007829666137695312 seconds
+========================================New Item Start========================================
+Therefore, the answer is that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position.
+--------------------------------------------------------------------------------
+that Shirley Temple, who portrayed Corliss Archer in the film "Kiss and Tell," did not hold any government position
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 45.3
+em: 32.03
+sub_em: 45.31
+Total: 128
+
+real	12m16.354s
+user	1m1.146s
+sys	0m4.651s

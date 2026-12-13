@@ -1,0 +1,146 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200', save_file='MemoryAgent-7B-q50', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shannon Elizabeth portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer. The section also mentions that Janet Marie Waldo, an American radio and voice actress, is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". Therefore, it can be inferred that Janet Waldo portrayed Corliss Archer in the TV series "Meet Corliss Archer", and the government position she might have held is not mentioned in the provided section. However, the section does mention that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the position of First Secretary of State, a position within the government, was held by the Deputy Prime Minister.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no ment
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+  1%|          | 1/128 [12:19<26:05:05, 739.42s/it]  4%|▍         | 5/128 [12:19<3:45:53, 110.19s/it]   5%|▌         | 7/128 [12:23<2:19:34, 69.21s/it]   6%|▋         | 8/128 [12:26<1:50:15, 55.13s/it]  8%|▊         | 10/128 [12:26<1:07:36, 34.38s/it]  9%|▊         | 11/128 [12:26<52:51, 27.11s/it]    9%|▉         | 12/128 [12:27<40:33, 20.98s/it] 10%|█         | 13/128 [12:29<30:56, 16.14s/it] 12%|█▏        | 15/128 [12:29<17:47,  9.44s/it] 15%|█▍        | 19/128 [12:29<07:52,  4.33s/it] 19%|█▉        | 24/128 [12:29<03:51,  2.22s/it] 20%|██        | 26/128 [12:29<02:58,  1.75s/it] 22%|██▏       | 28/128 [12:30<02:14,  1.34s/it] 24%|██▍       | 31/128 [12:30<01:29,  1.09it/s] 27%|██▋       | 34/128 [12:30<00:59,  1.58it/s] 29%|██▉       | 37/128 [12:30<00:42,  2.12it/s] 30%|███       | 39/128 [12:30<00:33,  2.67it/s] 34%|███▎      | 43/128 [12:31<00:20,  4.20it/s] 36%|███▌      | 46/128 [12:31<00:15,  5.32it/s] 39%|███▉      | 50/128 [12:31<00:14,  5.56it/s] 41%|████      | 52/128 [12:32<00:12,  5.97it/s] 44%|████▍     | 56/128 [12:32<00:09,  7.72it/s] 46%|████▌     | 59/128 [12:32<00:07,  9.63it/s] 48%|████▊     | 62/128 [12:32<00:06, 10.83it/s] 55%|█████▍    | 70/128 [12:32<00:02, 19.58it/s] 59%|█████▉    | 76/128 [12:33<00:02, 17.76it/s] 62%|██████▏   | 79/128 [12:33<00:02, 16.97it/s] 64%|██████▍   | 82/128 [12:33<00:02, 16.86it/s] 66%|██████▋   | 85/128 [12:33<00:02, 16.71it/s] 70%|███████   | 90/128 [12:34<00:02, 16.94it/s] 76%|███████▌  | 97/128 [12:34<00:01, 24.25it/s] 79%|███████▉  | 101/128 [12:34<00:01, 26.43it/s] 82%|████████▏ | 105/128 [12:34<00:00, 24.39it/s] 85%|████████▌ | 109/128 [12:34<00:00, 27.22it/s] 91%|█████████ | 116/128 [12:34<00:00, 30.64it/s] 94%|█████████▍| 120/128 [12:38<00:01,  4.41it/s] 96%|█████████▌| 123/128 [12:40<00:01,  2.90it/s] 98%|█████████▊| 125/128 [12:41<00:01,  2.70it/s] 99%|█████████▉| 127/128 [12:43<00:00,  1.91it/s]100%|██████████| 128/128 [12:44<00:00,  1.69it/s]100%|██████████| 128/128 [12:44<00:00,  5.98s/it]
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shirley Temple portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the position of First Secretary of State, a position within the government, was held by the Deputy Prime Minister. The section does not provide any additional information about Shirley Temple's government position.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. It also states that Lord High Treasurer is an English government position, and has been a British government position since the Acts of Union of 1707. However, there is no mention of Shirley Temple portraying Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the position of First Secretary of State, a position within the government, was held by the Deputy Prime Minister. The section does not provide any additional information about Shirley Temple's government position.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Lord High Treasurer.
+Time taken: 764.8161458969116 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4072.14it/s]
+Time taken: 0.0011703968048095703 seconds
+========================================New Item Start========================================
+Therefore, the answer is Lord High Treasurer.
+--------------------------------------------------------------------------------
+Lord High Treasurer
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 65.31
+em: 50.78
+sub_em: 68.75
+Total: 128
+
+real	12m53.400s
+user	0m40.803s
+sys	0m4.566s

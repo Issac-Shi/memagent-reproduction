@@ -1,0 +1,117 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_200', save_file='Qwen-7B-qm70', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.7, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]  1%|          | 1/128 [05:24<11:26:35, 324.37s/it]  2%|▏         | 2/128 [05:25<4:41:50, 134.21s/it]   3%|▎         | 4/128 [05:25<1:43:32, 50.10s/it]   6%|▋         | 8/128 [05:25<35:56, 17.97s/it]    9%|▉         | 12/128 [05:25<18:09,  9.39s/it] 12%|█▏        | 15/128 [05:26<11:44,  6.23s/it] 13%|█▎        | 17/128 [05:26<08:45,  4.74s/it] 16%|█▌        | 20/128 [05:26<05:37,  3.12s/it] 17%|█▋        | 22/128 [05:26<04:12,  2.38s/it] 20%|█▉        | 25/128 [05:27<02:49,  1.65s/it] 22%|██▏       | 28/128 [05:27<01:52,  1.12s/it] 23%|██▎       | 30/128 [05:27<01:26,  1.14it/s] 25%|██▌       | 32/128 [05:27<01:04,  1.49it/s] 27%|██▋       | 34/128 [05:27<00:47,  1.98it/s] 30%|███       | 39/128 [05:28<00:23,  3.72it/s] 33%|███▎      | 42/128 [05:28<00:17,  4.85it/s] 35%|███▌      | 45/128 [05:28<00:13,  5.95it/s] 37%|███▋      | 47/128 [05:28<00:11,  6.97it/s] 39%|███▉      | 50/128 [05:28<00:08,  8.70it/s] 43%|████▎     | 55/128 [05:28<00:06, 12.15it/s] 47%|████▋     | 60/128 [05:29<00:04, 16.01it/s] 51%|█████     | 65/128 [05:29<00:04, 15.67it/s] 54%|█████▍    | 69/128 [05:29<00:03, 18.14it/s] 56%|█████▋    | 72/128 [05:29<00:02, 19.88it/s] 59%|█████▊    | 75/128 [05:29<00:02, 18.45it/s] 61%|██████    | 78/128 [05:30<00:02, 17.12it/s] 64%|██████▍   | 82/128 [05:30<00:02, 19.41it/s] 66%|██████▋   | 85/128 [05:30<00:02, 17.83it/s] 69%|██████▉   | 88/128 [05:30<00:02, 19.41it/s] 77%|███████▋  | 98/128 [05:30<00:01, 29.94it/s] 80%|████████  | 103/128 [05:30<00:00, 28.32it/s] 84%|████████▎ | 107/128 [05:31<00:00, 30.42it/s] 87%|████████▋ | 111/128 [05:31<00:00, 22.80it/s] 89%|████████▉ | 114/128 [05:31<00:00, 18.29it/s] 91%|█████████▏| 117/128 [05:31<00:00, 15.11it/s] 93%|█████████▎| 119/128 [05:33<00:01,  6.39it/s] 95%|█████████▍| 121/128 [05:33<00:01,  5.10it/s] 96%|█████████▌| 123/128 [05:34<00:00,  5.51it/s] 97%|█████████▋| 124/128 [05:34<00:00,  4.60it/s] 98%|█████████▊| 125/128 [05:35<00:01,  2.31it/s] 98%|█████████▊| 126/128 [05:36<00:00,  2.23it/s] 99%|█████████▉| 127/128 [05:36<00:00,  2.43it/s]100%|██████████| 128/128 [05:37<00:00,  2.20it/s]100%|██████████| 128/128 [05:37<00:00,  2.64s/it]
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+ an American writer, known for his historical non-fiction publications. Stratton lives in suburban Austin, Texas. (Note: This is "not" the actor W. K. Stratton from the television show Baa Baa Black Sheep.)
+
+Document 74:
+The Farewell Party
+The Farewell Party (Hebrew: מיתה טובה‎ ‎ Mita Tova) is a 2014 Israeli drama film about the use of a euthanasia device, directed by Tal Granit and Sharon Maymon. It was nominated for the Ophir Award for Best Film. The fil
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the TV series "Meet Corliss Archer" was Janet Waldo. Additionally, Charles Craft was the main editor on "Meet Corliss Archer" (1954), among other television series. Janet Waldo is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". 
+
+The government position held by the woman who portrayed Corliss Archer in the TV series is not directly mentioned, but the relevant information about Janet Waldo and her role in "Meet Corliss Archer" is included. The position of Secretary of State for Constitutional Affairs was a British Government position created in 2003, but it is not related to the actress who portrayed Corliss Archer.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the TV series "Meet Corliss Archer" was Janet Waldo. Additionally, Charles Craft was the main editor on "Meet Corliss Archer" (1954), among other television series. Janet Waldo is best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". 
+
+The government position held by the woman who portrayed Corliss Archer 
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple. In the provided section, it mentions that "A Kiss for Corliss" (1949) was a sequel to "Kiss and Tell," but this does not change the fact that Shirley Temple starred as Corliss Archer in the original 1945 film. The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is still not directly mentioned. Relevant details about Shirley Temple and her roles in films are included, but no information about a government position she held is present.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" (1945) was Shirley Temple. In the provided section, it mentions that "A Kiss for Corliss" (1949) was a sequel to "Kiss and Tell," but this does not change the fact that Shirley Temple starred as Corliss Archer in the original 1945 film. The government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" is still not directly mentioned. Relevant details about Shirley Temple and her roles in films are included, but no information about a government position she held is present.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that the memory provided does not contain information about any government position held by Shirley Temple. The question cannot be answered based on the given information.
+Time taken: 337.35761046409607 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4112.06it/s]
+Time taken: 0.0010883808135986328 seconds
+========================================New Item Start========================================
+Therefore, the answer is that the memory provided does not contain information about any government position held by Shirley Temple. The question cannot be answered based on the given information.
+--------------------------------------------------------------------------------
+that the memory provided does not contain information about any government position held by Shirley Temple. The question cannot be answered based on the given information
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 37.43
+em: 22.66
+sub_em: 42.97
+Total: 128
+
+real	5m42.642s
+user	0m35.182s
+sys	0m2.813s

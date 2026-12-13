@@ -1,0 +1,96 @@
+{
+  "run_id": "2026-11-29_A_skip-smoke-842",
+  "server_run_id": "2026-11-29_A_skip-smoke-842",
+  "description": "Smoke test of the chunk-skipping loop on the reproduction instance before 2026-11-29_B_skip-842: group A, the first 16 questions of eval_200, full read and question + memory at 50% skip",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "6e61ff3",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "A",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 595.71.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8358P CPU @ 2.60GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.2",
+    "host": "AutoDL single-GPU instance of the reproduction (RTX 4090, driver 595.71.05)"
+  },
+  "commands": {
+    "launcher": "RUN_ID=2026-11-29_A_skip-smoke-842 bash /root/autodl-tmp/scripts/improve/run_skip.sh smoke",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_skip-smoke-842/ruler_hqa_200 --save_file MemoryAgent-7B-full --n_proc 256",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 200 --save_dir /root/autodl-tmp/improve_results/2026-11-29_A_skip-smoke-842/ruler_hqa_200 --save_file MemoryAgent-7B-qm50 --n_proc 256 --skip_query qm --skip_rate 0.50"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/improve_results/2026-11-29_A_skip-smoke-842/data",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-11-29T02:40:25+08:00",
+  "end": "2026-11-29T02:46:49+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-full_200": 222,
+    "MemoryAgent-7B-qm50_200": 112
+  },
+  "cost": {
+    "gpu_hours": 0.107,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 0.23,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 16,
+  "results": {
+    "ruler_hqa_200/MemoryAgent-7B-full.jsonl": {
+      "n": 16,
+      "sub_em": 75.0,
+      "strict": 56.25,
+      "no_answer": 0,
+      "sha256": "e699746fd50d89dbca44ce1b8f2e233be226236b4443abbc18e33c1609ee6c2d",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-full.jsonl",
+      "trace_sha256": "5d0fb40e04ce32d9d849d69134b195ff8708eda85b0e66eefda5a46512e9f065"
+    },
+    "ruler_hqa_200/MemoryAgent-7B-qm50.jsonl": {
+      "n": 16,
+      "sub_em": 68.75,
+      "strict": 50.0,
+      "no_answer": 0,
+      "sha256": "60dd3d389b35fc32a24458aaec0d8cf331fbed57ab0f7b84a257d63f94a395a2",
+      "trace": "ruler_hqa_200/traces/MemoryAgent-7B-qm50.jsonl",
+      "trace_sha256": "3dd5222db498fe8f6b736bea788a9660b31aa76241618aa7b6b9c1c4ee50c4b8"
+    }
+  },
+  "logs": [
+    "logs/A_200_full.log",
+    "logs/A_200_qm50.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "0631bbe1b296cf15e78e405ae9a4fd536bc599dd1e30daa8aa9c1c9da59a4fd9"
+  },
+  "notes": []
+}

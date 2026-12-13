@@ -1,0 +1,156 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_200', save_file='Qwen-7B-qm50', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". Based on this information, we can infer that Shannon Elizabeth held the position of actress in the film "Kiss and Tell". There is no mention of her holding any government position related to the portrayal of Corliss Archer in the film.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". Based on this information, we can infer that Shannon Elizabeth held the position of actress in the film "Kiss and Tell". There is no mention of her holding any government position related to the portr
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". Based on this information, we can infer that Shannon Elizabeth held the position of actress in the film "Kiss and Tell". However, there is no mention of her holding any government position related to the portrayal of Corliss Archer in the film. 
+
+Furthermore, Document 86 mentions that Peter O'Toole was a stage and film actor, but there is no connection to Corliss Archer or "Kiss and Tell".
+
+Document 88 provides information on Janet Waldo, an American radio and voice actress known for voicing characters in animation and on radio, including Corliss Archer in "Meet Corliss Archer". There is no information linking Janet Waldo to the film "Kiss and Tell".
+
+Document 96 discusses "Meet Cor
+
+...(truncated)
+
+ll".
+
+Document 109 introduces the position of Secretary of State for Constitutional Affairs, a British Government position created in 2003, but there is no indication that this position is related to Corliss Archer or the film "Kiss and Tell".
+
+Document 81 provides information on Charles Craft, an English-born American film and television editor who worked on "Meet Corliss Archer" among other shows, but there is no information linking him to the film "Kiss and Tell".
+
+No new information from the provided section directly answers the question about the government position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell". The information about Janet Waldo from Document 88 is the closest, but still does not provide the specific answer needed. Therefore, the updated memory retains the original inference that the position held by the actress portraying Corliss Archer in the film "Kiss and Tell" was that of actress, with no mention of a government position.
+user:
+  1%|          | 1/128 [08:07<17:12:00, 487.57s/it]  2%|▏         | 2/128 [08:09<7:03:54, 201.86s/it]   4%|▍         | 5/128 [08:10<1:58:07, 57.62s/it]   6%|▋         | 8/128 [08:10<57:00, 28.50s/it]    8%|▊         | 10/128 [08:11<37:58, 19.31s/it]  9%|▊         | 11/128 [08:11<30:36, 15.70s/it] 11%|█         | 14/128 [08:11<16:32,  8.70s/it] 12%|█▎        | 16/128 [08:12<11:34,  6.20s/it] 15%|█▍        | 19/128 [08:12<06:54,  3.80s/it] 17%|█▋        | 22/128 [08:12<04:20,  2.46s/it] 19%|█▉        | 24/128 [08:12<03:13,  1.86s/it] 23%|██▎       | 30/128 [08:12<01:27,  1.11it/s] 27%|██▋       | 34/128 [08:12<00:58,  1.62it/s] 32%|███▏      | 41/128 [08:13<00:30,  2.82it/s] 35%|███▌      | 45/128 [08:13<00:23,  3.50it/s] 38%|███▊      | 48/128 [08:13<00:18,  4.29it/s] 40%|███▉      | 51/128 [08:13<00:14,  5.27it/s] 47%|████▋     | 60/128 [08:14<00:07,  9.27it/s] 53%|█████▎    | 68/128 [08:14<00:04, 12.26it/s] 59%|█████▊    | 75/128 [08:14<00:03, 15.59it/s] 66%|██████▋   | 85/128 [08:14<00:01, 21.67it/s] 73%|███████▎  | 93/128 [08:14<00:01, 28.05it/s] 77%|███████▋  | 99/128 [08:15<00:00, 32.40it/s] 82%|████████▏ | 105/128 [08:15<00:01, 22.44it/s] 85%|████████▌ | 109/128 [08:15<00:00, 20.01it/s] 88%|████████▊ | 113/128 [08:15<00:00, 22.21it/s] 91%|█████████▏| 117/128 [08:16<00:01, 10.55it/s] 94%|█████████▍| 120/128 [08:17<00:00,  8.19it/s] 95%|█████████▌| 122/128 [08:18<00:01,  5.39it/s] 97%|█████████▋| 124/128 [08:18<00:00,  5.93it/s] 98%|█████████▊| 126/128 [08:20<00:00,  3.60it/s] 99%|█████████▉| 127/128 [08:21<00:00,  2.61it/s]100%|██████████| 128/128 [08:22<00:00,  2.07it/s]100%|██████████| 128/128 [08:22<00:00,  3.92s/it]
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". Based on this information, we can infer that Shannon Elizabeth held the position of actress in the film "Kiss and Tell". However, there is no mention of her holding any government position related to 
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". The 1949 film "A Kiss for Corliss" is a sequel to "Kiss and Tell", starring Shirley Temple in her final starring role as Corliss Archer. The information provided does not mention any woman who held a government position related to the portrayal of Corliss Archer in the film "Kiss and Tell". Therefore, based on the available information, the position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" was that of actress.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+Shannon Elizabeth Fadal, known professionally as Shannon Elizabeth, is an American actress. She is known for her roles in comedy films such as "American Pie", "Scary Movie", and "Jay and Silent Bob Strike Back". Additionally, she portrayed Corliss Archer in the film "Kiss and Tell". The 1949 film "A Kiss for Corliss" is a sequel to "Kiss and Tell", starring Shirley Temple in her final starring role as Corliss Archer. The information provided does not mention any woman who held a government position related to the portrayal of Corliss Archer in the film "Kiss and Tell". Therefore, based on the available information, the position held by the woman who portrayed Corliss Archer in the film "Kiss and Tell" was that of actress.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that the woman who portrayed Corliss Archer in the film "Kiss and Tell" held the position of actress.
+Time taken: 502.29964113235474 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4040.76it/s]
+Time taken: 0.0011529922485351562 seconds
+========================================New Item Start========================================
+Therefore, the answer is that the woman who portrayed Corliss Archer in the film "Kiss and Tell" held the position of actress.
+--------------------------------------------------------------------------------
+that the woman who portrayed Corliss Archer in the film "Kiss and Tell" held the position of actress
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 45.99
+em: 31.25
+sub_em: 44.53
+Total: 128
+
+real	8m27.597s
+user	0m34.637s
+sys	0m3.890s

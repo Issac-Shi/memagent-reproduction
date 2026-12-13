@@ -1,0 +1,193 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=200, save_dir='/root/autodl-tmp/improve_results/2026-11-28_AB_skip/ruler_hqa_200', save_file='MemoryAgent-7B-qm30', model='BytedTsinghua-SIA/RL-MemoryAgent-7B', tokenizer='/root/autodl-tmp/models/RL-MemoryAgent-7B', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.3, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='qm', skip_rate=0.3, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Lovelyville
+Lovelyville is the third album by Thinking Fellers Union Local 282, released December 12, 1991 on LP and CD through Matador Records. The CD contains bonus tracks entitled "The Crowded Diaper."
+
+Document 2:
+Science Supercourse
+Science Supercourse is a free online accessible educational resource currently encompassing more than 165,000 downloadable PowerPoint lectures covering four main areas of science; Public Health, Computer Engine
+
+...(truncated)
+
+xt few seasons. Despite a sound defence, Barber did not secure a regular first team place until 1932. He scored a thousand runs for the first time that season, a feat he was to achieve eight times, while he scored over 2,000 runs in 1935. Until the Second World War broke out, Barber continued as a regular member of the Yorkshire side. After the war, he played one more full season before retiring in 1947. His career continued in club cricket and he went on to coach local sides before his death in 1968.
+
+Document 37:
+The Little Black Bag
+"The Little Black Bag" is a science fiction short story by American Cyril M. Kornbluth, first published in the July 1950 edition of "Astounding Science Fiction". It is a predecessor of sorts to the story "The Marching Morons". It won the 2001 Retroactive Hugo Award for Best Novelette (of 1951) and was also recognized as the 13th best all-time short science fiction story in a 1971 "Analog Science Fact & Fiction" poll,
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, but there is no connection between Shannon Elizabeth and this position. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, b
+
+...(truncated)
+
+heir troops.
+
+Document 71:
+Addison Baker
+Lieutenant Colonel Addison Earl Baker (January 1, 1907 – August 1, 1943) was commander of the 93rd Bombardment Group (Heavy) in the U.S. Army Air Forces who led the group on the low-altitude Allied bombing mission of oil refineries at Ploieşti, Romania, Operation Tidal Wave. For his actions during World War II he received the United States of America's highest military decoration, the Medal of Honor.
+
+Document 72:
+The Stepford Children
+The Stepford Children is a 1987 American made-for-television science fiction-thriller film inspired by the Ira Levin novel "The Stepford Wives". It was directed by Alan J. Levi with a screenplay by Bill Bleich and starring Barbara Eden, Don Murray, Tammy Lauren, Randall Batinkoff and Pat Corley. It is the second in a series of sequels inspired by the 1972 novel and the original 1975 film "The Stepford Wives".
+
+Document 73:
+W. K. Stratton
+W.K. Stratton (William Kip Stratton) is
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, but there is no connection between Shannon Elizabeth and this position. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell. The section does not provide any new information regarding the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, b
+
+...(truncated)
+
+nstitutional Affairs from the First Secretary of State, a position within the government held by the Deputy Prime Minister.
+
+Document 110:
+Kate Gordon (energy analyst)
+Kate Gordon is an American lawyer, urban planner, non-profit advisor, and leader in the “green jobs” and climate risk movement. She is currently an independent consultant and Senior Advisor at the Paulson Institute, where she provides strategic support on issues related to climate change and sustainable economic growth. She is also a nonresident Fellow at the Center on Global Energy Policy at Columbia University and a regular contributor to the Wall Street Journal as one of the paper’s “Energy Experts.” She currently serves on the non-profit boards of Vote Solar, Center for Carbon Removal, and the American Jobs Project and writes a regular newsletter on clean energy and climate called "Kate's Cliffnotes"
+
+Document 111:
+Thomas Kyd
+Thomas Kyd (baptised 6 November 1558; buried 15 August
+</section>
+
+Updated memory:
+
+assistant:
+  1%|          | 1/128 [18:00<38:06:04, 1080.04s/it]  2%|▏         | 2/128 [18:04<15:39:59, 447.61s/it]   2%|▏         | 3/128 [18:06<8:28:08, 243.91s/it]   3%|▎         | 4/128 [18:07<5:05:32, 147.85s/it]  4%|▍         | 5/128 [18:07<3:13:56, 94.60s/it]   5%|▍         | 6/128 [18:07<2:07:22, 62.65s/it]  6%|▋         | 8/128 [18:09<1:04:20, 32.17s/it]  9%|▊         | 11/128 [18:09<30:34, 15.68s/it]   9%|▉         | 12/128 [18:13<25:41, 13.29s/it] 10%|█         | 13/128 [18:16<21:21, 11.15s/it] 12%|█▏        | 15/128 [18:22<14:58,  7.95s/it] 13%|█▎        | 17/128 [18:22<09:31,  5.15s/it] 14%|█▍        | 18/128 [18:22<07:34,  4.13s/it] 16%|█▋        | 21/128 [18:22<03:59,  2.24s/it] 18%|█▊        | 23/128 [18:23<02:49,  1.61s/it] 20%|██        | 26/128 [18:31<03:25,  2.02s/it] 21%|██        | 27/128 [18:31<02:53,  1.72s/it] 22%|██▏       | 28/128 [18:31<02:23,  1.43s/it] 23%|██▎       | 29/128 [18:31<01:58,  1.20s/it] 23%|██▎       | 30/128 [18:31<01:33,  1.05it/s] 24%|██▍       | 31/128 [18:31<01:13,  1.32it/s] 25%|██▌       | 32/128 [18:32<01:01,  1.56it/s] 26%|██▌       | 33/128 [18:32<00:49,  1.93it/s] 27%|██▋       | 34/128 [18:32<00:40,  2.34it/s] 27%|██▋       | 35/128 [18:33<00:39,  2.36it/s] 28%|██▊       | 36/128 [18:33<00:36,  2.54it/s] 29%|██▉       | 37/128 [18:34<00:51,  1.77it/s] 30%|███       | 39/128 [18:34<00:35,  2.52it/s] 35%|███▌      | 45/128 [18:35<00:14,  5.90it/s] 38%|███▊      | 49/128 [18:35<00:09,  8.69it/s] 40%|███▉      | 51/128 [18:35<00:08,  9.04it/s] 41%|████▏     | 53/128 [18:35<00:08,  8.41it/s] 43%|████▎     | 55/128 [18:35<00:08,  8.79it/s] 46%|████▌     | 59/128 [18:35<00:05, 12.55it/s] 50%|█████     | 64/128 [18:36<00:06, 10.60it/s] 53%|█████▎    | 68/128 [18:36<00:04, 12.67it/s] 55%|█████▍    | 70/128 [18:36<00:04, 13.36it/s] 56%|█████▋    | 72/128 [18:37<00:04, 12.50it/s] 58%|█████▊    | 74/128 [18:38<00:13,  4.00it/s] 59%|█████▉    | 76/128 [18:38<00:10,  4.96it/s] 61%|██████    | 78/128 [18:38<00:08,  5.99it/s] 62%|██████▎   | 80/128 [18:39<00:06,  7.14it/s] 64%|██████▍   | 82/128 [18:39<00:06,  6.89it/s] 66%|██████▌   | 84/128 [18:39<00:05,  7.76it/s] 67%|██████▋   | 86/128 [18:39<00:04,  8.46it/s] 69%|██████▉   | 88/128 [18:39<00:04,  8.79it/s] 70%|███████   | 90/128 [18:40<00:04,  9.20it/s] 73%|███████▎  | 93/128 [18:40<00:03, 11.65it/s] 74%|███████▍  | 95/128 [18:40<00:05,  6.43it/s] 76%|███████▌  | 97/128 [18:41<00:04,  7.35it/s] 79%|███████▉  | 101/128 [18:41<00:02, 11.05it/s] 80%|████████  | 103/128 [18:41<00:03,  6.77it/s] 83%|████████▎ | 106/128 [18:42<00:02,  8.32it/s] 85%|████████▌ | 109/128 [18:42<00:01, 10.25it/s] 88%|████████▊ | 112/128 [18:42<00:01, 10.81it/s] 89%|████████▉ | 114/128 [18:42<00:01, 10.56it/s] 91%|█████████ | 116/128 [18:42<00:01, 11.81it/s] 92%|█████████▏| 118/128 [18:42<00:00, 13.08it/s] 94%|█████████▍| 120/128 [18:43<00:00,  9.08it/s] 95%|█████████▌| 122/128 [18:45<00:02,  2.49it/s] 96%|█████████▌| 123/128 [18:47<00:03,  1.62it/s] 97%|█████████▋| 124/128 [18:48<00:03,  1.29it/s] 98%|█████████▊| 125/128 [18:50<00:02,  1.04it/s] 98%|█████████▊| 126/128 [18:51<00:02,  1.03s/it] 99%|█████████▉| 127/128 [18:54<00:01,  1.52s/it]100%|██████████| 128/128 [19:00<00:00,  2.76s/it]100%|██████████| 128/128 [19:00<00:00,  8.91s/it]
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, but there is no connection between Shannon Elizabeth and this position. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell. The section does not provide any new information regarding the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell. The section mentions that Janet Waldo is an American radio and voice actress, best known in animation for voicing Judy Jetson, 
+
+...(truncated)
+
+n American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. Therefore, it can be inferred that Janet Waldo, who voiced Corliss Archer in the radio series, may have been involved in the television series as well. However, the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell is still not provided. The section also mentions that the office of Secretary of State for Constitutional Affairs was a British Government position, created in 2003, and that the Lord High Treasurer is an English government position. However, there is no connection between Janet Waldo and these positions. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Shannon Elizabeth is an American actress and former fashion model, known for her roles in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section also mentions that Lord High Treasurer is an English government position, b
+
+...(truncated)
+
+ceway hosted the first ever March Meet in 1959 and it helped establish the fledgling National Hot Rod Association's (NHRA) legitimacy.
+
+Document 199:
+United States midterm election
+Midterm elections in the United States refer to general elections in the United States that are held two years after the quadrennial (four-year) elections for the President of the United States (i.e. near the midpoint of the four-year presidential term). Federal offices that are up for election during the midterms are members of the United States Congress, including all 435 seats in the United States House of Representatives, and the full terms for 33 or 34 of the 100 seats in the United States Senate.
+
+Document 200:
+Kwasy, Masovian Voivodeship
+Kwasy is a village in the administrative district of Gmina Zbuczyn, within Siedlce County, Masovian Voivodeship, in east-central Poland. It lies approximately 8 km east of Zbuczyn, 21 km east of Siedlce, and 107 km east of Warsaw.
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Janet Waldo is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. The program was an adaptation of the radio series of the same name, which was based on a series of short stories by F. Hugh Herbert. Therefore, it can be inferred that Janet Waldo, who voiced Corliss Archer in the radio series, may have been involved in the televis
+
+...(truncated)
+
+s in comedy films such as "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section does not provide any new information regarding the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell. The section mentions that Enda Kenny is an Irish Fine Gael politician who served as Taoiseach from 2011 to 2017, Leader of Fine Gael from 2002 to 2017, Minister for Defence from May 2014 to July 2014 and 2016 to 2017, Leader of the Opposition from 2002 to 2011, Minister for Tourism and Trade from 1994 to 1997 and Minister of State for Youth Affairs from 1986 to 1987. However, there is no mention of her serving in a government position related to the woman who portrayed Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+user:
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+The section mentions that Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. The section also mentions that Janet Waldo is an American radio and voice actress, best known in animation for voicing Judy Jetson, Nancy in "Shazzan", Penelope Pitstop, and Josie in "Josie and the Pussycats", and on radio as the title character in "Meet Corliss Archer". The section also mentions that Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) a
+
+...(truncated)
+
+ "American Pie", "Scary Movie" and "Jay and Silent Bob Strike Back". However, there is no mention of her portraying Corliss Archer in the film Kiss and Tell. The section does not provide any new information regarding the government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell. The section mentions that Enda Kenny is an Irish Fine Gael politician who served as Taoiseach from 2011 to 2017, Leader of Fine Gael from 2002 to 2017, Minister for Defence from May 2014 to July 2014 and 2016 to 2017, Leader of the Opposition from 2002 to 2011, Minister for Tourism and Trade from 1994 to 1997 and Minister of State for Youth Affairs from 1986 to 1987. However, there is no mention of her serving in a government position related to the woman who portrayed Corliss Archer in the film Kiss and Tell. The section does not provide the specific government position held by the woman who portrayed Corliss Archer in the film Kiss and Tell.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is Secretary of State for Constitutional Affairs.
+Time taken: 1140.8476088047028 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 3566.59it/s]
+Time taken: 0.0012714862823486328 seconds
+========================================New Item Start========================================
+Therefore, the answer is Secretary of State for Constitutional Affairs.
+--------------------------------------------------------------------------------
+Secretary of State for Constitutional Affairs
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [200]
+f1: 72.37
+em: 58.59
+sub_em: 75.0
+Total: 128
+
+real	19m7.027s
+user	0m40.481s
+sys	0m4.758s

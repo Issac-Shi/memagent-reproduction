@@ -1,0 +1,113 @@
+{
+  "run_id": "2026-12-08_A_skip-112K",
+  "server_run_id": "2026-12-08_A_skip-112K",
+  "description": "BM25 chunk skipping at 112K, group A: question-only query, skip rates 30%, 50% and 70% (q30, q50, q70), in one server session; the full-read baseline is results/2026-11-29_A_mhm-112K",
+  "our_repo": {
+    "url": "https://github.com/Issac-Shi/memagent-reproduction",
+    "commit": "d75b616",
+    "improvements_sha256": {
+      "chunk_scoring.py": "7d722c54dbb35bc805c8d256ab5eac93b067eb84e1b6449d3e546c3b8effa1fd",
+      "porter_stemmer.py": "ebad804b1581926a044616a898ca2749ffe4ca56674cbf112738b23db850f308",
+      "recurrent_improved.py": "7b0f24eeac90e2b59a96316e4482cb1e580349f4851f266f60491151a10599a1",
+      "ruler_hqa.py": "9e30b29eec4f644aeebb0914a17a0270bae5d22cebee1c19a92d33ffce72b5fe"
+    }
+  },
+  "group": "A",
+  "author_repo": {
+    "url": "https://github.com/BytedTsinghua-SIA/MemAgent",
+    "commit": "ef4219b23499a069cb00e5daff4c426d4c600851"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "vllm": "0.8.2",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.50.1",
+    "porter_stemmer": "improvements/porter_stemmer.py (copied from NLTK 3.8.1)",
+    "vllm_use_v1": "0",
+    "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 580.76.05, 8.9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "cpus_available": 128,
+    "cuda_driver": "CUDA Version: 13.0",
+    "host": "AutoDL single-GPU instance, a clone of the reproduction instance (RTX 4090, driver 580.76.05)"
+  },
+  "commands": {
+    "launcher": "RUN_ID=2026-12-08_A_skip-112K RUN_GROUPS=A LENS=800 CONFIGS=\"q50 q70 q30\" PROBE=1 AUTO_SHUTDOWN=1 SHUTDOWN_DELAY_MIN=60 bash /root/autodl-tmp/scripts/improve/run_skip.sh full",
+    "cwd": "MemAgent/taskutils/memory_eval",
+    "servers": {
+      "A": "VLLM_USE_V1=0 vllm serve /root/autodl-tmp/models/RL-MemoryAgent-7B --served-model-name BytedTsinghua-SIA/RL-MemoryAgent-7B --port 8000"
+    },
+    "eval": [
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 800 --save_dir /root/autodl-tmp/improve_results/2026-12-08_A_skip-112K/ruler_hqa_800 --save_file MemoryAgent-7B-q30 --n_proc 256 --skip_query q --skip_rate 0.30",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 800 --save_dir /root/autodl-tmp/improve_results/2026-12-08_A_skip-112K/ruler_hqa_800 --save_file MemoryAgent-7B-q50 --n_proc 256 --skip_query q --skip_rate 0.50",
+      "python /root/autodl-tmp/improvements/ruler_hqa.py --model BytedTsinghua-SIA/RL-MemoryAgent-7B --tokenizer /root/autodl-tmp/models/RL-MemoryAgent-7B --api recurrent-improved --length 800 --save_dir /root/autodl-tmp/improve_results/2026-12-08_A_skip-112K/ruler_hqa_800 --save_file MemoryAgent-7B-q70 --n_proc 256 --skip_query q --skip_rate 0.70"
+    ],
+    "env": {
+      "DATAROOT": "/root/autodl-tmp/hotpotqa",
+      "SERVE_HOST": "127.0.0.1",
+      "SERVE_PORT": "8000",
+      "RECURRENT_CHUNK_SIZE": "5000",
+      "RECURRENT_MAX_NEW": "1024",
+      "RECURRENT_MAX_CONTEXT_LEN": "100000000000",
+      "VLLM_USE_V1": "0"
+    }
+  },
+  "start": "2026-12-08T17:46:09+08:00",
+  "end": "2026-12-08T21:54:17+08:00",
+  "eval_seconds": {
+    "MemoryAgent-7B-q50_800": 4871,
+    "MemoryAgent-7B-q70_800": 2526,
+    "MemoryAgent-7B-q30_800": 7384
+  },
+  "cost": {
+    "gpu_hours": 4.136,
+    "price_cny_per_hour": 2.18,
+    "estimate_cny": 9.02,
+    "note": "From the start to the end of the run, at the instance's hourly price."
+  },
+  "n_questions": 128,
+  "results": {
+    "ruler_hqa_800/MemoryAgent-7B-q30.jsonl": {
+      "n": 128,
+      "sub_em": 78.12,
+      "strict": 68.75,
+      "no_answer": 0,
+      "sha256": "a844b2eef69dea962a84bac54220fc941cdaaa100ab4d590d2c67ac5592fdd1f",
+      "trace": "ruler_hqa_800/traces/MemoryAgent-7B-q30.jsonl",
+      "trace_sha256": "65cc481b69fe414d344f14d9781be4cf705b7f1146f3ebb02e7ad489d7bff3ba"
+    },
+    "ruler_hqa_800/MemoryAgent-7B-q50.jsonl": {
+      "n": 128,
+      "sub_em": 74.22,
+      "strict": 65.62,
+      "no_answer": 0,
+      "sha256": "e0719608de9d7457dc001dbadf403ba6e9f3016adb5db9f21ec9efcaa118bfdb",
+      "trace": "ruler_hqa_800/traces/MemoryAgent-7B-q50.jsonl",
+      "trace_sha256": "4ee8a36ff4dc16627f8b3e3e4b9114697ce9aff116954b6abc61a6cfbfe461b1"
+    },
+    "ruler_hqa_800/MemoryAgent-7B-q70.jsonl": {
+      "n": 128,
+      "sub_em": 69.53,
+      "strict": 61.72,
+      "no_answer": 0,
+      "sha256": "1337dfd0a023dfd2773408940b7cb3c6012c02bd8970a136c39239faa5a7a798",
+      "trace": "ruler_hqa_800/traces/MemoryAgent-7B-q70.jsonl",
+      "trace_sha256": "b553347a2ddf94df0cbfa7d2253058cfc93b83c70aa789afc725976d3930fe86"
+    }
+  },
+  "logs": [
+    "logs/A_800_q30.log",
+    "logs/A_800_q50.log",
+    "logs/A_800_q70.log",
+    "logs/probe.log",
+    "logs/run.log",
+    "logs/timing.tsv"
+  ],
+  "other_files": {
+    "env_info.json": "e4f5f980f6a59f34302be4f47892a8ee8fd4709b46a94cde0c6dadbb03572e63",
+    "probe_A_1208-174727.json": "c982f08d61439470f4c192a36e82117ed30f82d8f5775a3874036ea7d4e544bf"
+  },
+  "notes": [
+    "Before the evaluations, the fixed-prompt greedy probe of group A was identical byte for byte to the reference (probe_A_1129-160117.json of 2026-11-29_AB_mhm-val).",
+    "Pre-registered before the run: the missing-evidence question ids for each skip rate were frozen offline from BM25 and the HotpotQA supporting facts, without calling the model."
+  ]
+}

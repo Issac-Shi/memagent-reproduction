@@ -1,0 +1,13 @@
+[11-29 02:40:25] ===== Start smoke run 2026-11-29_A_skip-smoke-842: groups A, lengths 200, configurations full qm50 =====
+[11-29 02:40:31] Starting group A server: BytedTsinghua-SIA/RL-MemoryAgent-7B
+[11-29 02:41:11] Group A server ready
+[11-29 02:41:11] Group A eval_200 full: attempt 1 (0 results so far)
+[11-29 02:44:53] Group A eval_200 full done: 16/16 results
+[11-29 02:44:53] Group A eval_200 qm50: attempt 1 (0 results so far)
+[11-29 02:46:45] Group A eval_200 qm50 done: 16/16 results
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+MemoryAgent-7B-full  200  16  75.0  56.25  0  6.06  6.06  0.0  7.06  30879  1497  222
+MemoryAgent-7B-qm50  200  16  68.75  50.0  0  6.06  3.0  50.5  4.0  15306  669  112
+
+All checks passed (2 result files).
+[11-29 02:46:49] Smoke run passed

@@ -1,0 +1,287 @@
+{'DATAROOT': '/root/autodl-tmp/hotpotqa',
+ 'RECURRENT_CHUNK_SIZE': 5000,
+ 'RECURRENT_MAX_CONTEXT_LEN': 100000000000,
+ 'RECURRENT_MAX_NEW': 1024}
+Namespace(length=400, save_dir='/root/autodl-tmp/improve_results/2026-11-29_B_skip-842/ruler_hqa_400', save_file='Qwen-7B-q50', model='Qwen/Qwen2.5-7B-Instruct', tokenizer='/root/autodl-tmp/models/Qwen2.5-7B-Instruct', n_proc=256, api='recurrent-improved', sampling=1, force=False, heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=1, skip_title_weight=3.0, skip_combine='sum')
+original data len 128
+sampling data len 128
+0
+127
+LoopConfig: LoopConfig(heads=1, head_tokens=1024, skip_query='q', skip_rate=0.5, skip_stem=True, skip_title_weight=3.0, skip_combine='sum')
+  0%|          | 0/128 [00:00<?, ?it/s]user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+No previous memory
+</memory>
+
+<section>
+Document 1:
+Mosholu Parkway
+The Mosholu Parkway is a hybrid freeway-standard parkway and grade-level roadway in the New York City borough of the Bronx, constructed from 1935 to 1937 as part of the roadway network created under Robert Moses. The roadway extends for 3.0 mi between the New York Botanical Garden (where its southeast end meets the Bronx River Parkway) and Van Cortlandt Park (where its northwest end meets the Henry Hudson Parkway). The New York 
+
+...(truncated)
+
+ animated characters. This is mostly because Daniel Johns was incapacitated by his reactive arthritis, and the band needed to release another song to prevent commercial momentum for the album to come to a complete halt.
+
+Document 34:
+Treat Williams
+Richard Treat Williams (born December 1, 1951) is an American actor and children's book author who has appeared on film, stage and television. He first became well known for his starring role in the 1979 film "Hair", and later also starred in the films "Prince of the City", "Once Upon a Time in America", "The Late Shift" and "127 Hours". From 2002 to 2006, he was the lead of the television series "Everwood" and was nominated for two Screen Actors Guild Awards.
+
+Document 35:
+Shadows of Knight (album)
+Shadows of Knight is the third studio album by American garage rock band The Shadows of Knight, and was released on Super K Productions, SKS 6002, in 1969. Recording for the album came after lead vocalist Jim
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Document 14 mentions Blythe Danner as an American actress who was nominated for the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her role in "Back When We Were Grownups" (2004), which is the same film mentioned in the problem.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Document 14 mentions Blythe Danner as an American actress who was nominated for the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her role in "Back When We Were Grownups" (2004), which is the same film mentioned in the problem.
+</memory>
+
+<section>
+ Sohns revamped the Shadows of Knight's line-up and signed with Super K. Although "Shadows of Knight" did not chart
+
+...(truncated)
+
+ed in Murphy, North Carolina certified by the United States Department of Health and Human Services. Murphy Medical Center is the only hospital west of Bryson City and Franklin. MMC is licensed for 191 beds. Of the 191 beds, 120 are nursing home beds, 57 are general beds, and 14 are alzheimers beds.
+
+Document 76:
+Tequila and tonic
+Tequila and tonic, also known as TnT or Teqtonic, is a non-standard highball beverage. The drink is made with a 2:1 ratio of tonic water to tequila and is served with lemon or lime wedges on ice.
+
+Document 77:
+Blue Lagoon (cocktail)
+Blue Lagoon is a popular summer cocktail featuring blue Curaçao.
+
+Document 78:
+Arlington Hotel (Hot Springs National Park)
+The Arlington Resort Hotel & Spa is a resort in the Ouachita Mountains of Hot Springs National Park, Arkansas, home of Oaklawn Race Track and the Arkansas Derby. The Arlington's sister hotel was the Baker Hotel in Mineral Wells, Texas. The hotel is located at the north end
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who was nominated for the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her role in "Back When We Were Grownups" (2004), which is the same film mentioned in the problem. Additionally, from the provided section, we learn that Blythe Danner has held a government position; specifically, she has been the U.S. Representative for Minnesota's 8th congressional district since 2013 and previously served as the U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who was nominated for the Primetime Emmy Award for Outstanding Lead Actress in a Miniseries or a Movie for her role in "Back When We Were Grownups" (2004), which is the same film mentioned in the problem. Additionally, from the provided section, we learn that Blythe Danner has held a government position; specifically, she has been the U.S. Representative for M
+
+...(truncated)
+
+r license of The Walt Disney Company.
+
+Document 152:
+Penumbra (series)
+Penumbra is the name of an episodic survival horror video game series developed by Frictional Games and published by Paradox Interactive and Lexicon Entertainment. The games use the HPL Engine 1, initially developed as a tech demo. "Penumbra" is notable for its horror styling and for allowing advanced physical interaction with the game environment.
+
+Document 153:
+Middleton Grange Shopping Centre
+Middleton Grange is a shopping centre in Hartlepool, England. It was built in 1969 and it was opened by Princess Anne on 27 May 1970. The site of the shopping centre was originally terraced streets they were demolished in the late 1960s.
+
+Document 154:
+Shannon Bream
+Shannon Bream (born Shannon Noelle DePuy, December 23, 1970) is an American journalist for the Fox News Channel. She is Fox News's Supreme Court reporter as well as the anchor of "America's News Headquarters" on Sundays from 
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, she starred in the 1945 film "Kiss and Tell," which is unrelated to her political career.
+user:
+  1%|          | 1/128 [16:58<35:55:03, 1018.14s/it]  2%|▏         | 2/128 [16:58<14:40:54, 419.48s/it]   2%|▏         | 3/128 [16:58<7:55:07, 228.06s/it]   3%|▎         | 4/128 [17:15<4:59:14, 144.79s/it]  4%|▍         | 5/128 [17:16<3:10:20, 92.85s/it]   5%|▍         | 6/128 [17:18<2:05:43, 61.83s/it]  5%|▌         | 7/128 [17:30<1:31:46, 45.51s/it]  6%|▋         | 8/128 [17:32<1:03:25, 31.72s/it]  7%|▋         | 9/128 [17:35<45:02, 22.71s/it]  You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, she starred in the 1945 film "Kiss and Tell," which is unrelated to her political career.
+</memory>
+
+<section>
+12:00–2:00 PM (Eastern) and
+
+...(truncated)
+
+ix Tape, Vol. 1". His fourth studio album, "The Paper Route" (2000), debuted at number nineteen on the "Billboard" 200; however, it failed to earn the rapper any RIAA certifications.
+
+Document 187:
+Roslyn Dundas
+Roslyn Dundas (born 28 July 1978) is a former Australian politician. She was an Australian Democrats member of the Australian Capital Territory Legislative Assembly from 2001 to 2004, when she was defeated in a bid for re-election. Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament.
+
+Document 188:
+Ashley Madison data breach
+In July 2015, a group calling itself "The Impact Team" stole the user data of Ashley Madison, a commercial website billed as enabling extramarital affairs. The group copied personal information about the site's user base and threatened to release users' names and personally identifying information if Ashley Madison was
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, Blythe Danner starred in the 1945 film "Kiss and Tell," which is unrelated to her political career.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, Blythe Danner starred in the 1945 film "Kiss and Tell," which is unrelated to her political career.
+</memory>
+
+<section>
+952 and first pub
+
+...(truncated)
+
+ Mannie Fresh) and the Hot Boy$ (B.G., Juvenile, Lil Wayne and Turk). After meeting at Cash Money Records, established in 1991, the young money millionaires were introduced to the world in 2001, largely due to Lil Wayne's album, "500 Degreez". The Cash Money Millionaires went on numerous tours, including tours with the Ruff Ryders and Nelly. In September 2000, the Millionaires released "Baller Blockin", the soundtrack to the "Baller Blockin' " in which they starred. In 2001, the group disbanded due to monetary issues.
+
+Document 289:
+Odell Borg
+Odell Borg is a native flute maker, teacher, and record producer. He has produced records with Jan 'Looking Wolf', Zach Farley, Harry Seavey, Travis Terry, and Naomi Littletree. Before making flutes, Odell was a leather craftsman and a draftsman. In 1988, Odell received his first native flute as a gift, and after a few of years playing it he began making flutes of his own.
+
+Document 290:
+MotorStorm
+MotorStorm
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, Blythe Danner starred in the 1987 film "Moonstruck," which is unrelated to her political career. This information updates the memory to include her role in "Moonstruck" and corrects the year of the film from 1945 to 1987.
+user:
+You are presented with a problem, a section of an article that may contain the answer to the problem, and a previous memory. Please read the provided section carefully and update the memory with the new information that helps to answer the problem. Be sure to retain all relevant details from the previous memory while adding any new, useful information.
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+Additionally, Blythe Danner starred in the 1987 film "Moonstruck," which is unrelated to her political career. This information updates the memory to in
+
+...(truncated)
+
+p and written by Eric Aronson. The film is adapted from the novel series "Mortdecai" (specifically its first installment "Don't Point that Thing at Me") written by Kyril Bonfiglioli. It stars Johnny Depp in the title role and also features Gwyneth Paltrow, Ewan McGregor, Olivia Munn, Paul Bettany and Jeff Goldblum. Released by Lionsgate on January 23, 2015, "Mortdecai" was a box office bomb, grossing $47 million against its $60 million budget, and received overwhelmingly negative reviews.
+
+Document 355:
+1960 Los Angeles Chargers season
+The 1960 Los Angeles Chargers season was the team's inaugural season, also the first season of the American Football League (AFL). Head coach Sid Gillman led the Chargers to the AFL Western Division title with a 10–4 record, in the team's only season in Los Angeles until its 2017 return, with its home field at the Los Angeles Memorial Coliseum.
+
+Document 356:
+1954 Torneo di Viareggio
+The 1954 winners of the Torneo di
+</section>
+
+Updated memory:
+
+assistant:
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+The provided section does not contain any new information about Blythe Danner's government positions or her portrayal of Corliss Archer in "Kiss and Tell." It includes various unrelated documents and information about different topics, none of which directly address the question at hand. Therefore, no additional information is added to the memory.
+user:
+  8%|▊         | 10/128 [17:59<45:33, 23.17s/it]  9%|▉         | 12/128 [18:12<29:30, 15.26s/it] 10%|█         | 13/128 [18:15<23:29, 12.26s/it] 11%|█         | 14/128 [18:20<19:36, 10.32s/it] 12%|█▏        | 15/128 [18:23<15:52,  8.43s/it] 12%|█▎        | 16/128 [18:47<23:35, 12.64s/it] 13%|█▎        | 17/128 [18:48<17:37,  9.53s/it] 14%|█▍        | 18/128 [18:58<17:43,  9.67s/it] 15%|█▍        | 19/128 [18:59<12:30,  6.89s/it] 16%|█▌        | 20/128 [19:08<13:54,  7.72s/it] 16%|█▋        | 21/128 [19:19<15:29,  8.69s/it] 17%|█▋        | 22/128 [19:22<12:10,  6.89s/it] 18%|█▊        | 23/128 [19:22<08:38,  4.94s/it] 19%|█▉        | 24/128 [19:32<10:49,  6.25s/it] 20%|█▉        | 25/128 [19:34<08:42,  5.07s/it] 20%|██        | 26/128 [19:35<06:41,  3.94s/it] 21%|██        | 27/128 [19:40<07:09,  4.26s/it] 22%|██▏       | 28/128 [19:46<07:49,  4.69s/it] 23%|██▎       | 29/128 [19:46<05:33,  3.37s/it] 23%|██▎       | 30/128 [19:47<04:00,  2.46s/it] 24%|██▍       | 31/128 [19:48<03:21,  2.08s/it] 25%|██▌       | 32/128 [19:51<03:57,  2.47s/it] 26%|██▌       | 33/128 [19:51<02:47,  1.76s/it] 27%|██▋       | 34/128 [19:52<02:10,  1.38s/it] 27%|██▋       | 35/128 [19:53<02:17,  1.47s/it] 28%|██▊       | 36/128 [19:55<02:13,  1.45s/it] 30%|██▉       | 38/128 [19:55<01:12,  1.24it/s] 30%|███       | 39/128 [19:55<01:05,  1.36it/s] 31%|███▏      | 40/128 [19:56<00:52,  1.69it/s] 32%|███▏      | 41/128 [19:56<00:49,  1.76it/s] 34%|███▍      | 44/128 [19:57<00:31,  2.71it/s] 35%|███▌      | 45/128 [19:57<00:27,  3.00it/s] 36%|███▌      | 46/128 [19:58<00:43,  1.90it/s] 38%|███▊      | 49/128 [19:58<00:22,  3.48it/s] 40%|███▉      | 51/128 [20:00<00:37,  2.08it/s] 45%|████▍     | 57/128 [20:00<00:15,  4.49it/s] 52%|█████▏    | 66/128 [20:01<00:07,  8.46it/s] 53%|█████▎    | 68/128 [20:01<00:07,  8.02it/s] 55%|█████▌    | 71/128 [20:01<00:05,  9.69it/s] 58%|█████▊    | 74/128 [20:01<00:04, 11.47it/s] 60%|██████    | 77/128 [20:01<00:04, 11.87it/s] 62%|██████▏   | 79/128 [20:01<00:03, 12.70it/s] 63%|██████▎   | 81/128 [20:02<00:03, 13.65it/s] 65%|██████▍   | 83/128 [20:02<00:03, 13.73it/s] 68%|██████▊   | 87/128 [20:02<00:02, 16.82it/s] 70%|██████▉   | 89/128 [20:02<00:02, 14.08it/s] 71%|███████   | 91/128 [20:02<00:03, 11.58it/s] 73%|███████▎  | 93/128 [20:02<00:02, 12.75it/s] 76%|███████▌  | 97/128 [20:03<00:01, 17.86it/s] 78%|███████▊  | 100/128 [20:03<00:02, 11.12it/s] 80%|███████▉  | 102/128 [20:03<00:02, 10.95it/s] 82%|████████▏ | 105/128 [20:04<00:03,  7.17it/s] 87%|████████▋ | 111/128 [20:04<00:01, 12.51it/s] 89%|████████▉ | 114/128 [20:05<00:01,  9.81it/s] 91%|█████████▏| 117/128 [20:06<00:02,  5.29it/s] 93%|█████████▎| 119/128 [20:06<00:01,  4.68it/s] 95%|█████████▍| 121/128 [20:08<00:02,  2.73it/s] 95%|█████████▌| 122/128 [20:08<00:02,  2.99it/s] 96%|█████████▌| 123/128 [20:09<00:01,  2.93it/s] 97%|█████████▋| 124/128 [20:09<00:01,  3.36it/s] 98%|█████████▊| 125/128 [20:11<00:02,  1.45it/s] 98%|█████████▊| 126/128 [20:14<00:02,  1.20s/it] 99%|█████████▉| 127/128 [20:24<00:03,  3.52s/it]100%|██████████| 128/128 [20:25<00:00,  2.82s/it]100%|██████████| 128/128 [20:25<00:00,  9.58s/it]
+You are presented with a problem and a previous memory. Please answer the problem based on the previous memory and format your response as follows "Therefore, the answer is (insert answer here)".
+
+<problem> 
+What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+</problem>
+
+<memory>
+Updated memory:
+The woman who portrayed Corliss Archer in the film "Kiss and Tell" is Blythe Danner. Blythe Danner is an American actress who has held the following government positions:
+
+- U.S. Representative for Minnesota's 8th congressional district since 2013
+- U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+
+The provided section does not contain any new information about Blythe Danner's government positions or her portrayal of Corliss Archer in "Kiss and Tell." It includes various unrelated documents and information about different topics, none of which directly address the question at hand. Therefore, no additional information is added to the memory.
+</memory>
+
+Your answer:
+
+assistant:
+Therefore, the answer is that Blythe Danner, who portrayed Corliss Archer in the film "Kiss and Tell," has held the position of U.S. Representative for Minnesota's 8th congressional district since 2013 and previously served as U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981.
+Time taken: 1225.6410686969757 seconds
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 4755.45it/s]
+Time taken: 0.0009777545928955078 seconds
+========================================New Item Start========================================
+Therefore, the answer is that Blythe Danner, who portrayed Corliss Archer in the film "Kiss and Tell," has held the position of U.S. Representative for Minnesota's 8th congressional district since 2013 and previously served as U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981.
+--------------------------------------------------------------------------------
+that Blythe Danner, who portrayed Corliss Archer in the film "Kiss and Tell," has held the position of U.S. Representative for Minnesota's 8th congressional district since 2013 and previously served as U.S. Representative for Minnesota's 6th congressional district from 1975 to 1981
+--------------------------------------------------------------------------------
+Chief of Protocol
+--------------------------------------------------------------------------------
+0.0
+========================================New Item End========================================
+ruler_hqa [400]
+f1: 44.03
+em: 28.12
+sub_em: 43.75
+Total: 128
+
+real	20m30.980s
+user	1m3.076s
+sys	0m4.286s

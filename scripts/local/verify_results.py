@@ -1,7 +1,9 @@
 # Check every result file listed in each results/<run>/manifest.json:
 #   1) it exists and its SHA-256 matches the manifest;
-#   2) it has exactly 128 lines whose _id values are 0-127 (no duplicates, no missing questions);
-#   3) the recomputed sub_em / strict / no_answer match the manifest and summary.txt.
+#   2) it has exactly 128 lines whose _id values are 0-127 (no duplicates, no missing questions); a manifest may set
+#      another count in "n_questions" (the 16-question smoke runs);
+#   3) the recomputed sub_em / strict / no_answer match the manifest and summary.txt;
+#   4) the reading trace, if the manifest lists one, matches its SHA-256.
 # Scoring uses normalize_answer from the authors' code (git submodule, unmodified).
 # Usage (repository root): python -I scripts/local/verify_results.py [results dir, default results]
 # Exit code 0 if every file passes, 1 otherwise.
@@ -43,11 +45,19 @@ for run in sorted(os.listdir(root)):
     if not os.path.isfile(mf):
         continue
     m = json.load(open(mf, encoding='utf-8'))
+    n_exp = m.get('n_questions', N)
     summary = {}
     sp = os.path.join(d, 'summary.txt')
     if os.path.isfile(sp):
+        # the first table only, its first six columns (improvement runs add more columns, and after a blank line
+        # a multi-head table and a closing line)
         for line in open(sp, encoding='utf-8').read().splitlines()[1:]:
-            name, L, n, sub_em, strict, no_ans = line.split()
+            if not line.strip():
+                break
+            p = line.split()
+            if len(p) < 6 or not p[1].isdigit():
+                continue
+            name, L, n, sub_em, strict, no_ans = p[:6]
             summary[(name, int(L))] = (int(n), float(sub_em), float(strict), int(no_ans))
     print(f'== {run}')
     for rel, exp in sorted(m['results'].items()):
@@ -61,10 +71,16 @@ for run in sorted(os.listdir(root)):
         errs = []
         if sha256(p) != exp['sha256']:
             errs.append('SHA-256 mismatch')
-        if s['n'] != N:
-            errs.append(f"{s['n']} lines, expected {N}")
-        if ids != list(range(N)):
-            errs.append(f'_id values are not 0-{N - 1} ({len(set(ids))} unique)')
+        if s['n'] != n_exp:
+            errs.append(f"{s['n']} lines, expected {n_exp}")
+        if ids != list(range(n_exp)):
+            errs.append(f'_id values are not 0-{n_exp - 1} ({len(set(ids))} unique)')
+        if 'trace_sha256' in exp:
+            tp = os.path.join(d, exp['trace'])
+            if not os.path.isfile(tp):
+                errs.append('trace file not found')
+            elif sha256(tp) != exp['trace_sha256']:
+                errs.append('trace SHA-256 mismatch')
         for k in ('n', 'sub_em', 'strict', 'no_answer'):
             if s[k] != exp[k]:
                 errs.append(f'{k}: recomputed {s[k]}, manifest {exp[k]}')

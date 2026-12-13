@@ -1,0 +1,27 @@
+[11-29 18:49:02] ===== Start full run 2026-11-29_A_mhm: groups A, lengths 400 200, configurations h4 q30h4 =====
+[11-29 18:49:08] Starting group A server: BytedTsinghua-SIA/RL-MemoryAgent-7B
+[11-29 18:49:58] Group A server ready
+[11-29 18:49:58] Group A probe: 16 fixed prompts, greedy, one at a time
+[11-29 18:50:25] Group A probe identical to the reference
+[11-29 18:50:25] Group A eval_400 h4: attempt 1 (0 results so far)
+[11-29 20:09:48] Group A eval_400 h4 done: 128/128 results
+[11-29 20:09:48] Group A eval_400 q30h4: attempt 1 (0 results so far)
+[11-29 20:56:45] Group A eval_400 q30h4 done: 128/128 results
+[11-29 20:56:45] Group A eval_200 h4: attempt 1 (0 results so far)
+[11-29 21:26:19] Group A eval_200 h4 done: 128/128 results
+[11-29 21:26:19] Group A eval_200 q30h4: attempt 1 (0 results so far)
+[11-29 21:44:34] Group A eval_200 q30h4 done: 128/128 results
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+MemoryAgent-7B-h4  200  128  75.0  67.97  0  6.05  6.05  0.0  7.05  33210  1308  1774
+MemoryAgent-7B-q30h4  200  128  76.56  67.97  0  6.05  4.05  33.0  5.05  21771  821  1095
+MemoryAgent-7B-h4  400  128  75.0  67.19  0  11.8  11.8  0.0  12.8  69761  3254  4763
+MemoryAgent-7B-q30h4  400  128  75.78  68.75  0  11.8  8.01  32.1  9.01  47727  1947  2817
+
+Multi-head files (truncated and tagged: % of updates; unused_head: questions with a head never written), format criteria applied:
+name  L  heads  head_tokens  updates  truncated  tagged  no_answer  median_update_tok  unused_head
+MemoryAgent-7B-h4  200  4  1024  775  0.9  0.0  0  182  0
+MemoryAgent-7B-q30h4  200  4  1024  519  0.2  0.0  0  178  0
+MemoryAgent-7B-h4  400  4  1024  1510  3.2  0.1  0  225.0  0
+MemoryAgent-7B-q30h4  400  4  1024  1025  1.1  0.0  0  209  0
+
+All checks passed (4 result files).

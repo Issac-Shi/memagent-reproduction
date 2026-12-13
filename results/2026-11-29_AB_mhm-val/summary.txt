@@ -1,0 +1,22 @@
+name  L  n  sub_em  strict  no_answer  chunks  read  skipped  calls  prompt_tok  completion_tok  wall_s
+MemoryAgent-7B-h4  200  16  87.5  81.25  0  6.0  6.0  0.0  7.0  33420  1327  228
+MemoryAgent-7B-q30h4  200  16  81.25  75.0  0  6.0  4.0  33.3  5.0  21768  806  137
+Qwen-7B-h4  200  16  50.0  43.75  0  6.0  6.0  0.0  7.0  30678  379  96
+Qwen-7B-q30h4  200  16  37.5  31.25  0  6.0  4.0  33.3  5.0  20497  243  74
+MemoryAgent-7B-h4  400  16  87.5  81.25  0  11.75  11.75  0.0  12.75  70112  3401  659
+MemoryAgent-7B-q30h4  400  16  75.0  62.5  0  11.75  8.0  31.9  9.0  47903  2054  368
+Qwen-7B-h4  400  16  43.75  37.5  0  11.75  11.75  0.0  12.75  61506  825  201
+Qwen-7B-q30h4  400  16  31.25  25.0  0  11.75  8.0  31.9  9.0  43102  475  132
+
+Multi-head files (truncated and tagged: % of updates; unused_head: questions with a head never written), format criteria applied:
+name  L  heads  head_tokens  updates  truncated  tagged  no_answer  median_update_tok  unused_head
+MemoryAgent-7B-h4  200  4  1024  96  0.0  0.0  0  187.0  0
+MemoryAgent-7B-q30h4  200  4  1024  64  0.0  0.0  0  178.0  0
+Qwen-7B-h4  200  4  1024  96  0.0  1.0  0  49.5  0
+Qwen-7B-q30h4  200  4  1024  64  0.0  0.0  0  56.0  0
+MemoryAgent-7B-h4  400  4  1024  188  6.4  0.0  0  208.0  0
+MemoryAgent-7B-q30h4  400  4  1024  128  7.0  0.0  0  174.5  0
+Qwen-7B-h4  400  4  1024  188  0.0  0.0  0  55.0  0
+Qwen-7B-q30h4  400  4  1024  128  0.0  0.0  0  47.0  0
+
+All checks passed (8 result files).

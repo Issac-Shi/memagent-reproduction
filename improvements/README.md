@@ -22,7 +22,7 @@ With the default options the loop sends byte-for-byte the same requests as the a
 
 | Option | Values | Meaning |
 | --- | --- | --- |
-| `--skip_query` | `none` (default), `q`, `qm` | Read every chunk; score with the question; score with the question and the current memory |
+| `--skip_query` | `none` (default), `q`, `qm` | `none`: read every chunk; `q`: BM25 query of the question; `qm`: BM25 query of the question and the current memory |
 | `--skip_rate` | 0 to 1 | Share of chunks to skip |
 | `--heads` | 1 (default), 2, … | Number of memory heads |
 | `--head_tokens` | 1024 (default) | Maximum tokens of one memory update |
@@ -41,4 +41,4 @@ RUN_GROUPS=A LENS=800 CONFIGS="full q30 q50 q70" bash run_skip.sh full    # A at
 
 Multi-head configurations (`h4`, `q30h4`) also need a passed format check on the validation set: build it with `scripts/improve/local/build_validation.py`, copy it to `/root/autodl-tmp/hotpotqa_val/`, and run `bash run_skip.sh val`.
 
-Configuration names: `q30` = question-only query, 30% skipped; `qm50` = question + memory query, 50% skipped; `h4` = four heads; `q30h4` = both.
+Configuration names: `q30` = BM25 query of the question only, 30% of the chunks skipped; `qm50` = BM25 query of the question and the current memory, 50% skipped; `h4` = four memory heads, every chunk read; `q30h4` = BM25 query of the question only, 30% skipped, with four memory heads.

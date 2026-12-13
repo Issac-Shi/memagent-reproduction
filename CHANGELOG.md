@@ -2,6 +2,15 @@
 
 One entry per merge into `main`, each with an annotated tag.
 
+## v1.2.0 — 2026-12-13
+
+- `README.md`: the link to the authors' code points to their repository at `ef4219b`; the link to the submodule returned 404.
+- `README.md`, `results/README.md`: the full read and the single head are marked as the original loop; the findings on skipped evidence and on the BM25 query are stated more directly.
+- `improvements/README.md`, `results/README.md`: configuration names and options spelled out, including the BM25 query.
+- `README.md`: the commands that check the results fit the page width.
+- `results/2026-11-29_AB_mhm-val/manifest.json`: corrected path of the script that builds the validation set.
+- Results are unchanged.
+
 ## v1.1.0 — 2026-12-13
 
 - Adds two training-free improvements to the reading loop, their results and analysis. The reproduction results are unchanged.

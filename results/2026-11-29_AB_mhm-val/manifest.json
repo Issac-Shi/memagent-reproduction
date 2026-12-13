@@ -169,7 +169,7 @@
     "probe_B_1129-162539.json": "6f37b19543dd0b11d09e723f4d410da2a5b2328d3821818bbb9c7cc6008f8ab7"
   },
   "notes": [
-    "Validation questions: downloads/hotpotqa_val (scripts/local/build_validation.py), the first 16 of eval_400.json and eval_200.json, copied into the run directory's data/.",
+    "Validation questions: downloads/hotpotqa_val (scripts/improve/local/build_validation.py), the first 16 of eval_400.json and eval_200.json, copied into the run directory's data/.",
     "Group A's fixed-prompt probe was recorded here as the reference for later group-A runs; group B's was identical to probe_842.json."
   ]
 }

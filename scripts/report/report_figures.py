@@ -171,18 +171,21 @@ def evidence():
     clean(ax)
     ax = axes[1]
     s, w = D["evidence_split"], 0.34
+    XB = (0, 1.2, 2.6, 3.8)                                  # bar-pair centres: A read, A skipped, B read, B skipped
     for i, (g, k) in enumerate((("A", "kept"), ("A", "missed"), ("B", "kept"), ("B", "missed"))):
-        x = i + (0.25 if i > 1 else 0)
+        x = XB[i]
         for j, (m, fc) in enumerate((("full", OFF), ("skip", COL[g]))):
             v = s[g][f"{k}_{m}_pct"]
             ax.bar(x + (j - 0.5) * (w + 0.03), v, w, color=fc, zorder=2)
             ax.text(x + (j - 0.5) * (w + 0.03), v + 1.5, f"{math.floor(v + 0.5):.0f}", ha="center", fontsize=7.5, color=INK)
-    ax.set_xticks([0, 1, 2.25, 3.25], ["read", "missed", "read", "missed"])
-    ax.text(0.5, -23, "A: evidence", ha="center", fontsize=8.5, color=INK)
-    ax.text(2.75, -23, "B: evidence", ha="center", fontsize=8.5, color=INK)
+    ax.set_xticks(XB, ["evidence\nread", "evidence\nskipped"] * 2)
+    ax.tick_params(axis="x", labelsize=7.5, length=0)
+    for x, label in (((XB[0] + XB[1]) / 2, "A (RL-trained)"), ((XB[2] + XB[3]) / 2, "B (no RL)")):
+        ax.annotate(label, xy=(x, 0), xycoords=("data", "axes fraction"), xytext=(0, -27), textcoords="offset points",
+                    ha="center", va="top", fontsize=8.5, color=INK, fontweight="bold")
     ax.set_ylim(0, 100)
     ax.set_ylabel("Accuracy (%)")
-    ax.set_title("(b) Evidence read or missed")
+    ax.set_title("(b) Accuracy, evidence read or skipped")
     ax.legend([Patch(fc=OFF), (Patch(fc=COL["A"]), Patch(fc=COL["B"]))], ["full read", "with skipping"], loc="upper right",
               frameon=False, fontsize=7.5, ncol=2, handlelength=1.6, columnspacing=1.0, borderaxespad=0.1, labelcolor=INK,
               handler_map={tuple: matplotlib.legend_handler.HandlerTuple(ndivide=None, pad=0.2)})
@@ -192,7 +195,7 @@ def evidence():
 
 # ------------------------------------------------------------------ 5. why multi-head memory does not help
 def multihead():
-    fig, axes = plt.subplots(1, 2, figsize=(5.5, 2.4), gridspec_kw=dict(width_ratios=[1.45, 1], wspace=0.28))
+    fig, axes = plt.subplots(1, 2, figsize=(5.5, 2.85), gridspec_kw=dict(width_ratios=[1.45, 1], wspace=0.28))
     ax, dec = axes[0], D["multi_head"]["decomposition"]
     part = [("retention", "#12396b", "retention"), ("capture", "#8a8984", "capture"), ("final_step", "#c64a17", "final answer")]
     keys = ["A-28K", "A-56K", "A-112K", "B-28K", "B-56K"]

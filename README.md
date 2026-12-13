@@ -11,7 +11,7 @@ This repository has two parts:
 
 | What | Where | Origin |
 | --- | --- | --- |
-| MemAgent evaluation code | [`third_party/MemAgent`](third_party/MemAgent) | Authors (submodule at `ef4219b`, unmodified) |
+| MemAgent evaluation code | [`third_party/MemAgent`](https://github.com/BytedTsinghua-SIA/MemAgent/tree/ef4219b23499a069cb00e5daff4c426d4c600851) | Authors (submodule at `ef4219b`, unmodified) |
 | Improved reading loop | [`improvements/`](improvements/README.md) | **Ours**; two files are modified copies of the authors' files, marked in their headers |
 | Run, analysis and report scripts, tests | `run_all.sh`, `scripts/`, `tests/` | **Ours** |
 | Model outputs and scores | [`results/`](results/README.md) | **Ours** |
@@ -60,7 +60,7 @@ Accuracy (%) on 128 questions per cell.
 | Relevance-gated reading | Before each chunk, BM25 scores it against the question, or against the question and the current memory. The lowest-scoring chunks are skipped: no model call, and the memory stays unchanged. The skip rate (30%, 50% or 70%) is fixed in advance. | **Ours** |
 | Multi-head memory | The memory is split into four heads of up to 1K tokens. Each call rewrites only the head that was updated least recently. | Idea and update rule from [MHM](https://arxiv.org/abs/2607.01523); adaptation to MemAgent ours |
 
-- **Baseline**: the *full read*, the same model and loop with every chunk read and one memory. It is run again with our loop, so its values differ from Part 1 by sampling.
+- **Baseline**: the *full read*, the original loop of the same model, with every chunk read and one memory. It is run again with our loop, so its values differ from Part 1 by sampling.
 - **Lengths**: A at 28K, 56K and 112K, B at 28K and 56K, on the same 128 questions as Part 1.
 - **Runs**: A is run once. B varies more between runs, so each B configuration is run twice and the two runs are averaged.
 - **Metric**: sub_em, as in Part 1. Changes are in points against the full read, tested on the same questions ([intervals and tests](results/README.md#part-2-improvements)).
@@ -69,7 +69,7 @@ Accuracy (%) on 128 questions per cell.
 
 Change in accuracy of A in points and, in parentheses, running time as a share of the full read:
 
-| Length | Full read | Skip 30% | Skip 50% | Skip 70% |
+| Length | Full read (original) | Skip 30% | Skip 50% | Skip 70% |
 | --- | ---: | ---: | ---: | ---: |
 | 28K | 75.0 | −0.8 (61%) | −6.3 (42%) | −8.6 (28%) |
 | 56K | 77.3 | 0.0 (64%) | −9.4 (40%) | −15.6 (23%) |
@@ -77,15 +77,15 @@ Change in accuracy of A in points and, in parentheses, running time as a share o
 
 - **Skipping 30% of the chunks causes no measurable loss** (A, all lengths): accuracy changes by −0.8 to +0.8 points, and the running time falls by 36–40%.
 - **At 112K, half of the chunks can be skipped** (A, 50% skipped): accuracy falls by 3.1 points (not significant, p = 0.50), and the running time by 60%.
-- **The loss comes from skipped evidence** (A): accuracy does not fall on questions whose evidence was read, and falls from 75% to 36% on the others. In our runs, skipping was safe when the number of chunks read roughly covered the chunks related to the question.
+- **The loss comes from skipped evidence** (A): accuracy does not fall on questions whose evidence was all read; on questions with skipped evidence, it falls from 75% in the full read to 36%. In our runs, skipping was safe when the number of chunks read roughly covered the chunks related to the question.
 - **The untrained agent loses nothing measurable** (B, up to 70% skipped): fewer updates also mean fewer chances to forget.
-- **Adding the memory to the query does not improve accuracy** (question vs. question + memory, A and B): none of the 12 differences is significant.
+- **Adding the memory to the BM25 query does not improve accuracy** (BM25 query: question only vs. question + memory; A and B at 28K and 56K): none of the 12 differences is significant.
 
 ### Results: multi-head memory
 
 Four heads of 1K tokens against one, every chunk read. *Forgotten*: share of questions whose answer entered the memory but is missing at the end.
 
-| Setting | One head | Four heads | Change | Forgotten (%) |
+| Setting | One head (original) | Four heads | Change | Forgotten (%) |
 | --- | ---: | ---: | ---: | ---: |
 | A, 28K | 75.0 | 75.0 | 0.0 | 1.6 → 0.0 |
 | A, 56K | 77.3 | 75.0 | −2.3 | 6.3 → 3.1 |
@@ -125,8 +125,8 @@ See [`improvements/README.md`](improvements/README.md#run).
 ### Check the results without a GPU
 
 ```bash
-python -I scripts/local/verify_results.py    # re-scores every stored answer, checks counts and checksums
-python -m unittest discover -s tests         # tests of the gate and the loop against a mock server
+python -I scripts/local/verify_results.py    # re-scores every answer, checks the manifests
+python -m unittest discover -s tests         # gate and loop tests against a mock server
 ```
 
 [`scripts/report/`](scripts/report/README.md) recomputes every number, table and figure of the final report.
@@ -139,7 +139,7 @@ python -m unittest discover -s tests         # tests of the gate and the loop ag
 | `results/` | One directory per run: per-question outputs, reading traces, summary, manifest |
 | `run_all.sh`, `scripts/server/` | Reproduction runs on the GPU server (Part 1) |
 | `scripts/improve/` | Improvement runs (`server/`) and their analysis (`local/`) |
-| `scripts/local/` | Re-checks every result file against its manifest |
+| `scripts/local/` | Re-scores every stored answer and checks each result file against its manifest; needs no GPU |
 | `scripts/report/` | Numbers, tables and figures of the final report |
 | `tests/` | Tests that need no GPU |
 | `requirements-lock.txt` | Locked dependencies (Python 3.12, Linux x86_64) |
@@ -150,7 +150,8 @@ python -m unittest discover -s tests         # tests of the gate and the loop ag
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| **v1.1.0 (latest)** | **2026-12-13** | **Improvements to the reading loop, their results and analysis** |
+| **v1.2.0 (latest)** | **2026-12-13** | **Clearer wording of the improvement results; working link to the authors' code** |
+| v1.1.0 | 2026-12-13 | Improvements to the reading loop, their results and analysis |
 | v1.0.0 | 2026-11-13 | Version submitted with the HW3 report |
 | v0.2.6 | 2026-11-12 | Findings worded as conclusions; why our numbers differ slightly from the paper |
 | v0.2.5 | 2026-11-12 | Clearer setup, comparisons and notes |

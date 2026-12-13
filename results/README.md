@@ -87,14 +87,15 @@ The paper's training template asks for the answer in `\boxed{}` (ICLR version, T
 
 ## Part 2: Improvements
 
-The methods are described in [`improvements/`](../improvements/README.md). Every configuration is compared with the **full read** (every chunk read, one memory) of the same group and length, on the same 128 questions.
+The methods are described in [`improvements/`](../improvements/README.md). Every configuration is compared with the **full read**, the original loop (every chunk read, one memory), of the same group and length, on the same 128 questions.
 
 - **Change**: difference in sub_em in points, with a 95% paired bootstrap interval over questions; **p**: exact two-sided sign-flip test (for one run, the exact McNemar test).
 - **Runs**: A is run once. B varies more between runs, so each B configuration is run twice and the two results of each question are averaged.
 - **Reads**: chunks read per question. **Prompt tokens** and **time** are relative to the full read.
 - **Evidence read**: share of questions whose supporting sentences (annotated by HotpotQA) all lie in chunks that were read.
 - **Forgotten**: share of questions whose answer was in the memory after some update but not at the end (yes/no questions left out).
-- **File**: the method part of the file name, e.g. `MemoryAgent-7B-q30.jsonl`. Percentages after the query are skip rates.
+- **Configuration**: the BM25 query (the question, or the question and the current memory) and the share of chunks skipped; or the number of memory heads.
+- **File**: the method part of the file name, e.g. `MemoryAgent-7B-q30.jsonl`.
 
 ### A: RL-MemoryAgent-7B, 28K
 

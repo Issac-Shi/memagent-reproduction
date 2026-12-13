@@ -17,12 +17,12 @@ python -I scripts/local/verify_results.py
 
 Contents: [Part 1: Reproduction](#part-1-reproduction) · [Part 2: Improvements](#part-2-improvements)
 
-# Part 1: Reproduction
+## Part 1: Reproduction
 
-## Accuracy (%)
+### Accuracy (%)
 
 - **sub_em** (main metric): the authors' metric. A prediction is correct if, after normalization, it contains the gold answer or is contained in it.
-- **strict** (paper, Appendix A.4): a prediction is correct only if it contains the gold answer.
+- **strict** (paper, ICLR version, Appendix A.4): a prediction is correct only if it contains the gold answer.
 
 | Group | Source | 7K | 14K | 28K | 56K |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -40,7 +40,7 @@ Contents: [Part 1: Reproduction](#part-1-reproduction) · [Part 2: Improvements]
 
 Each cell has 128 questions. C was run up to 28K. Questions where the code could not extract an answer count as wrong: A has 0 at every length, B has 0 / 2 / 0 / 0, and C has 1 / 3 / 1.
 
-## Comparison with the paper
+### Comparison with the paper
 
 **Our results agree with the paper.** Every cell is within 3.13 points of the paper's value (at most 4 of 128 questions), the differences go in both directions, and the gaps between groups support the same conclusions as the paper.
 
@@ -70,22 +70,22 @@ All differences below are in percentage points.
 - **RL training makes the memory effective** (A vs. B): A is 21–29 points above B; the paper's gap is 23–30. B declines with length, from 57.81 to 50.00 (paper: 59.38 to 47.66).
 - **The gaps do not depend on the scoring rule** (strict scoring): both gaps stay between 20 and 27 points.
 
-### Sources of the small differences
+#### Sources of the small differences
 
 - **Sampling**: answers are sampled (temperature 0.7, top_p 0.95), so two runs of the same model give slightly different answers. Our single-GPU vLLM server also batches requests differently from the authors' multi-GPU Ray Serve deployment.
 - **Sample size**: with 128 questions per cell, one question is worth 0.78 points. The standard error of a single cell is about 3.5 points near 80% accuracy and 4.4 points near 50%; every difference from the paper is smaller than that.
 - **Independent evaluation**: PI-Mem ([arXiv:2608.03048](https://arxiv.org/abs/2608.03048), Table 1) reports 75.00–82.81 at 7K–56K for the officially released MemAgent checkpoint. Our A (75.78–79.69) lies in the same range.
 
-## Answer format (A, 7K)
+### Answer format (A, 7K)
 
-The paper's training template asks for the answer in `\boxed{}` (Table 5). The evaluation code instead expects "the answer is" (Appendix A.4). We ran both formats at 7K:
+The paper's training template asks for the answer in `\boxed{}` (ICLR version, Table 5), while the evaluation code and Appendix A.4 use "the answer is". We ran both formats at 7K:
 
 | Answer format | sub_em | strict |
 | --- | ---: | ---: |
 | "the answer is" (`--api recurrent`, used for all results above) | 78.91 | 72.66 |
 | `\boxed{}` (`--api recurrent-boxed`) | 78.91 | 67.97 |
 
-# Part 2: Improvements
+## Part 2: Improvements
 
 The methods are described in [`improvements/`](../improvements/README.md). Every configuration is compared with the **full read** (every chunk read, one memory) of the same group and length, on the same 128 questions.
 

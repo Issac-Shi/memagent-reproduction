@@ -30,7 +30,7 @@ With the default options the loop sends byte-for-byte the same requests as the a
 
 ## Run
 
-The server needs the reproduction environment (steps 1 and 2 of the [main README](../README.md#run-the-reproduction)). Copy `improvements/*.py` to `/root/autodl-tmp/improvements/` and `scripts/improve/server/` to `/root/autodl-tmp/scripts/improve/`. Then run:
+The server needs the reproduction environment (steps 1 and 2 of the [main README](../README.md#reproduction-part-1)). Copy `improvements/*.py` to `/root/autodl-tmp/improvements/` and `scripts/improve/server/` to `/root/autodl-tmp/scripts/improve/`. Then run:
 
 ```bash
 cd /root/autodl-tmp/scripts/improve

@@ -53,9 +53,19 @@ Accuracy (%) on 128 questions per cell.
 
 ## Part 2: Improvements
 
-All changes are measured against the *full read*: the same model and loop, every chunk read, one memory. A runs at 28K, 56K and 112K, B at 28K and 56K. The full read is run again with our loop, so its values differ from Part 1 by sampling. B values are means of two runs.
+### Setup
 
-### Relevance-gated reading
+| Method | What changes in the loop | Origin |
+| --- | --- | --- |
+| Relevance-gated reading | Before each chunk, BM25 scores it against the question, or against the question and the current memory. The lowest-scoring chunks are skipped: no model call, and the memory stays unchanged. The skip rate (30%, 50% or 70%) is fixed in advance. | **Ours** |
+| Multi-head memory | The memory is split into four heads of up to 1K tokens. Each call rewrites only the head that was updated least recently. | Idea and update rule from [MHM](https://arxiv.org/abs/2607.01523); adaptation to MemAgent ours |
+
+- **Baseline**: the *full read*, the same model and loop with every chunk read and one memory. It is run again with our loop, so its values differ from Part 1 by sampling.
+- **Lengths**: A at 28K, 56K and 112K, B at 28K and 56K, on the same 128 questions as Part 1.
+- **Runs**: A is run once. B varies more between runs, so each B configuration is run twice and the two runs are averaged.
+- **Metric**: sub_em, as in Part 1. Changes are in points against the full read, tested on the same questions ([intervals and tests](results/README.md#part-2-improvements)).
+
+### Results: relevance-gated reading
 
 Change in accuracy of A in points and, in parentheses, running time as a share of the full read:
 
@@ -65,13 +75,13 @@ Change in accuracy of A in points and, in parentheses, running time as a share o
 | 56K | 77.3 | 0.0 (64%) | −9.4 (40%) | −15.6 (23%) |
 | 112K | 77.3 | **+0.8 (60%)** | **−3.1 (40%)** | −7.8 (21%) |
 
-- **Skipping 30% of the chunks causes no measurable loss** (A, all lengths) and saves 36–40% of the running time.
-- **At 112K, half of the chunks can be skipped** for 3.1 points (not significant, p = 0.50) and 60% less time.
+- **Skipping 30% of the chunks causes no measurable loss** (A, all lengths): accuracy changes by −0.8 to +0.8 points, and the running time falls by 36–40%.
+- **At 112K, half of the chunks can be skipped** (A, 50% skipped): accuracy falls by 3.1 points (not significant, p = 0.50), and the running time by 60%.
 - **The loss comes from skipped evidence** (A): accuracy does not fall on questions whose evidence was read, and falls from 75% to 36% on the others. In our runs, skipping was safe when the number of chunks read roughly covered the chunks related to the question.
 - **The untrained agent loses nothing measurable** (B, up to 70% skipped): fewer updates also mean fewer chances to forget.
-- **Adding the memory to the query does not improve accuracy** (question vs. question + memory, A and B).
+- **Adding the memory to the query does not improve accuracy** (question vs. question + memory, A and B): none of the 12 differences is significant.
 
-### Multi-head memory
+### Results: multi-head memory
 
 Four heads of 1K tokens against one, every chunk read. *Forgotten*: share of questions whose answer entered the memory but is missing at the end.
 
@@ -88,11 +98,13 @@ Four heads of 1K tokens against one, every chunk read. *Forgotten*: share of que
 
 All configurations with confidence intervals are in [`results/`](results/README.md#part-2-improvements).
 
-## Run the reproduction
+## Reproduce
 
 ```bash
 git clone --recursive https://github.com/Issac-Shi/memagent-reproduction.git
 ```
+
+### Reproduction (Part 1)
 
 The scripts assume an AutoDL GPU instance (Python 3.12, CUDA ≥ 12.4, 24 GB GPU) with the data disk at `/root/autodl-tmp`. Copy `requirements-lock.txt` and `run_all.sh` to `/root/autodl-tmp/`, and the contents of `scripts/server/` to `/root/autodl-tmp/scripts/`. Then run:
 
@@ -106,11 +118,11 @@ bash /root/autodl-tmp/run_all.sh                  # groups A → C → B at all 
 
 `run_all.sh` writes the accuracy table to `/root/autodl-tmp/logs/summary.txt`.
 
-## Run the improvements
+### Improvements (Part 2)
 
 See [`improvements/README.md`](improvements/README.md#run).
 
-## Check the results without a GPU
+### Check the results without a GPU
 
 ```bash
 python -I scripts/local/verify_results.py    # re-scores every stored answer, checks counts and checksums

@@ -4,20 +4,12 @@ One entry per merge into `main`, each with an annotated tag.
 
 ## v1.1.0 — 2026-12-13
 
-Adds the improvements to the reading loop, their results and analysis. The reproduction results are unchanged.
-
-- `improvements/`: a modified copy of the authors' reading loop with two training-free options, relevance-gated reading (BM25 chunk skipping) and multi-head memory. With the default options it sends the same requests as the authors' code.
-- `results/`: the improvement runs with per-question reading traces: A at 28K, 56K and 112K, B at 28K and 56K (two runs). Change in accuracy of A when chunks are skipped, in points:
-
-  | Length | Skip 30% | Skip 50% | Skip 70% |
-  | --- | ---: | ---: | ---: |
-  | 28K | −0.8 | −6.3 | −8.6 |
-  | 56K | 0.0 | −9.4 | −15.6 |
-  | 112K | +0.8 | −3.1 | −7.8 |
-
+- Adds two training-free improvements to the reading loop, their results and analysis. The reproduction results are unchanged.
+- `improvements/`: a modified copy of the authors' reading loop with relevance-gated reading (BM25 chunk skipping) and multi-head memory. With the default options it sends the same requests as the authors' code.
+- `results/`: the improvement runs with per-question reading traces: A at 28K, 56K and 112K, B at 28K and 56K (two runs).
 - `scripts/improve/`: runs on the GPU server and their analysis. `scripts/report/`: numbers, tables and figures of the final report.
 - `tests/`: tests of the scorer and the loop against mock servers.
-- `docs/scorer_comparison.txt`: comparison of the BM25 variants on the validation set.
+- `docs/scorer_comparison.txt`: comparison of the BM25 variants on the validation set. `docs/AI_USAGE.md`: updated for the final project.
 - `README.md`, `results/README.md`: split into reproduction and improvements.
 
 ## v1.0.0 — 2026-11-13

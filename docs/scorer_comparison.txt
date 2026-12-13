@@ -1,3 +1,9 @@
+Comparison of the BM25 scorer variants on the validation set: 128 HotpotQA development questions that do not occur
+in the test set, in documents of 28K, 56K and 112K tokens. Computed with scripts/improve/local/compare_scorers.py;
+no model is run. Used for both queries: stem+title3. For the question + memory query the two scores are added
+(sum). Joining question and memory into one query (concat) scores one point higher here, but the simulated memory
+is much shorter than a real one, and in a joint query a long memory would outweigh the question.
+
 == question only: sentence recall / all-evidence rate (%)
 variant                 28K 30%        28K 50%        28K 70%        56K 30%        56K 50%        56K 70%       112K 30%       112K 50%       112K 70%
 bm25                96.9 / 93.8    90.3 / 80.5    75.9 / 57.0    98.1 / 96.1    86.2 / 71.9    78.4 / 60.9    98.7 / 97.7    94.7 / 89.1    81.8 / 62.5

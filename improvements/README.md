@@ -39,6 +39,10 @@ bash run_skip.sh full     # A and B at 28K and 56K, all skipping configurations
 RUN_GROUPS=A LENS=800 CONFIGS="full q30 q50 q70" bash run_skip.sh full    # A at 112K
 ```
 
-Multi-head configurations (`h4`, `q30h4`) also need a passed format check on the validation set: build it with `scripts/improve/local/build_validation.py`, copy it to `/root/autodl-tmp/hotpotqa_val/`, and run `bash run_skip.sh val`.
+Multi-head configurations (`h4`, `q30h4`) also need a passed format check on the validation set: build it with `scripts/improve/local/build_validation.py`, copy it to `/root/autodl-tmp/hotpotqa_val/`, and run `bash run_skip.sh val`. Then `run_mhm.sh` runs the multi-head stages in order: B twice, A at 28K and 56K, and A at 112K (full read and `h4`). `DEADMAN_MIN` shuts the machine down after that many minutes in any case:
+
+```bash
+DATE=2026-11-29 DEADMAN_MIN=1040 setsid nohup bash run_mhm.sh > run_mhm.out 2>&1 &
+```
 
 Configuration names: `q30` = BM25 query of the question only, 30% of the chunks skipped; `qm50` = BM25 query of the question and the current memory, 50% skipped; `h4` = four memory heads, every chunk read; `q30h4` = BM25 query of the question only, 30% skipped, with four memory heads.

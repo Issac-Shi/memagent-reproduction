@@ -9,6 +9,8 @@ Each run has its own directory, `<date>_<group>_<description>/`, containing:
 
 Improvement runs also contain `ruler_hqa_<length>/traces/<method>.jsonl`: for every question, the chunks read, the memory after each update, and the tokens and time of each model call.
 
+Most improvement runs also contain `env_info.json` (software versions, GPU, the authors' commit and the SHA-256 of our loop's files). Runs with the probe check contain `probe_*.json`: the output of a fixed prompt with greedy decoding, which must match a reference byte for byte before any evaluation, so that all runs of a group use a server that behaves identically.
+
 To check every result file against its manifest (128 questions, SHA-256, recomputed scores):
 
 ```bash
@@ -94,7 +96,7 @@ The methods are described in [`improvements/`](../improvements/README.md). Every
 - **Reads**: chunks read per question. **Prompt tokens** and **time** are relative to the full read.
 - **Evidence read**: share of questions whose supporting sentences (annotated by HotpotQA) all lie in chunks that were read.
 - **Forgotten**: share of questions whose answer was in the memory after some update but not at the end (yes/no questions left out).
-- **Configuration**: the BM25 query (the question, or the question and the current memory) and the share of chunks skipped; or the number of memory heads.
+- **Configuration**: the BM25 query (the question, or the question and the current memory) with the share of chunks skipped, the number of memory heads, or both.
 - **File**: the method part of the file name, e.g. `MemoryAgent-7B-q30.jsonl`.
 
 ### A: RL-MemoryAgent-7B, 28K

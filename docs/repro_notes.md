@@ -32,7 +32,7 @@ Answers are sampled, not decoded greedily. Every request in all three groups use
 
 ## Group C context length
 
-The paper configures the full-context baseline for 120K input and 10K output tokens (Table 6). A 24 GB GPU cannot hold that context, so we set `--max-model-len 42000`: the longest 28K document (30,832 tokens) plus 1,000 tokens for the question and template and 10,000 for the output, rounded up to the next 1,000. Every request fits. Above 32K tokens vLLM enables chunked prefill automatically.
+The paper configures the full-context baseline for 120K input and 10K output tokens (ICLR version, Table 6). A 24 GB GPU cannot hold that context, so we set `--max-model-len 42000`: the longest 28K document (30,832 tokens) plus 1,000 tokens for the question and template and 10,000 for the output, rounded up to the next 1,000. Every request fits. Above 32K tokens vLLM enables chunked prefill automatically.
 
 ## Scope
 

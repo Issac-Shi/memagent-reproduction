@@ -5,7 +5,7 @@
   "our_repo": {
     "url": "https://github.com/Issac-Shi/memagent-reproduction",
     "branch": "repro/baseline",
-    "commit": "104b795"
+    "commit": "8667825"
   },
   "commands": {
     "cwd": "MemAgent/taskutils/memory_eval",

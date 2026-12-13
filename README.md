@@ -150,18 +150,19 @@ python -m unittest discover -s tests         # gate and loop tests against a moc
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| **v1.2.1 (latest)** | **2026-12-13** | **Public commit IDs in the reproduction manifests; the multi-head runs and the scorer choice documented** |
-| v1.2.0 | 2026-12-13 | Clearer wording of the improvement results; working link to the authors' code |
-| v1.1.0 | 2026-12-13 | Improvements to the reading loop, their results and analysis |
-| v1.0.0 | 2026-11-13 | Version submitted with the HW3 report |
-| v0.2.6 | 2026-11-12 | Findings worded as conclusions; why our numbers differ slightly from the paper |
-| v0.2.5 | 2026-11-12 | Clearer setup, comparisons and notes |
-| v0.2.4 | 2026-11-12 | Changelog wording |
-| v0.2.3 | 2026-11-12 | Local tool settings no longer tracked |
-| v0.2.2 | 2026-11-12 | Whole repository in English |
-| v0.2.1 | 2026-11-12 | README and results summary in English |
-| v0.2.0 | 2026-11-12 | Baseline reproduction results |
-| v0.1.0 | 2026-11-12 | Repository setup |
+| **v2.0.0 (latest)** | **2026‑12‑13** | **Version submitted with the final report** |
+| v1.2.1 | 2026‑12‑13 | Public commit IDs in the reproduction manifests; the multi-head runs and the scorer choice documented |
+| v1.2.0 | 2026‑12‑13 | Clearer wording of the improvement results; working link to the authors' code |
+| v1.1.0 | 2026‑12‑13 | Improvements to the reading loop, their results and analysis |
+| v1.0.0 | 2026‑11‑13 | Version submitted with the HW3 report |
+| v0.2.6 | 2026‑11‑12 | Findings worded as conclusions; why our numbers differ slightly from the paper |
+| v0.2.5 | 2026‑11‑12 | Clearer setup, comparisons and notes |
+| v0.2.4 | 2026‑11‑12 | Changelog wording |
+| v0.2.3 | 2026‑11‑12 | Local tool settings no longer tracked |
+| v0.2.2 | 2026‑11‑12 | Whole repository in English |
+| v0.2.1 | 2026‑11‑12 | README and results summary in English |
+| v0.2.0 | 2026‑11‑12 | Baseline reproduction results |
+| v0.1.0 | 2026‑11‑12 | Repository setup |
 
 Details: [CHANGELOG.md](CHANGELOG.md).
 

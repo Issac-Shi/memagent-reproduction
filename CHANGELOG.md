@@ -2,6 +2,10 @@
 
 One entry per merge into `main`, each with an annotated tag.
 
+## v2.0.0 — 2026-12-13
+
+- The version submitted with the final report. Results, scripts and documentation are unchanged since v1.2.1, except that the dates in the version list of `README.md` no longer wrap.
+
 ## v1.2.1 — 2026-12-13
 
 - `results/2026-11-12_*/manifest.json`: the commits of the three reproduction runs are given by their IDs in the public history; the code is unchanged.

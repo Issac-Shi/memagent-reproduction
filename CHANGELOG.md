@@ -2,6 +2,15 @@
 
 One entry per merge into `main`, each with an annotated tag.
 
+## v1.2.1 — 2026-12-13
+
+- `results/2026-11-12_*/manifest.json`: the commits of the three reproduction runs are given by their IDs in the public history; the code is unchanged.
+- `improvements/README.md`: the command that runs the multi-head stages (`run_mhm.sh`).
+- `docs/scorer_comparison.txt`: what is compared, on which questions, and which scorer is used.
+- `docs/repro_notes.md`: names the paper version of the full-context settings (ICLR version, Table 6).
+- `results/README.md`: describes the environment and probe files of the improvement runs; the description of the configurations covers runs with both skipping and multi-head memory.
+- Results are unchanged.
+
 ## v1.2.0 — 2026-12-13
 
 - `README.md`: the link to the authors' code points to their repository at `ef4219b`; the link to the submodule returned 404.

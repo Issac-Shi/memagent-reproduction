@@ -150,7 +150,8 @@ python -m unittest discover -s tests         # gate and loop tests against a moc
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| **v1.2.0 (latest)** | **2026-12-13** | **Clearer wording of the improvement results; working link to the authors' code** |
+| **v1.2.1 (latest)** | **2026-12-13** | **Public commit IDs in the reproduction manifests; the multi-head runs and the scorer choice documented** |
+| v1.2.0 | 2026-12-13 | Clearer wording of the improvement results; working link to the authors' code |
 | v1.1.0 | 2026-12-13 | Improvements to the reading loop, their results and analysis |
 | v1.0.0 | 2026-11-13 | Version submitted with the HW3 report |
 | v0.2.6 | 2026-11-12 | Findings worded as conclusions; why our numbers differ slightly from the paper |
